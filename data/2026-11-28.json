@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated": "2026-11-28T20:01:09+00:00",
+  "generated": "2026-11-28T20:31:37+00:00",
   "races": [
     {
       "time": "11:40",
@@ -1011,10 +1011,10 @@
           "reason": "3-app medal",
           "score": 205.13,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.44,
-          "ret": null,
-          "bank_after": 14.53
+          "ret": 0.0,
+          "bank_after": 14.09
         },
         {
           "horse": "Toolatetonegotiate",
@@ -1026,11 +1026,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 119.0,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.15,
-          "ret": null,
-          "bank_after": 14.53
+          "ret": 0.0,
+          "bank_after": 13.94
         }
       ]
     },
@@ -1051,28 +1051,28 @@
           "score": 135.32999999999998,
           "pos": 0,
           "res": null,
-          "stake": 0.29,
+          "stake": 0.28,
           "ret": null,
-          "bank_after": 14.53
+          "bank_after": 13.94
         }
       ]
     }
   ],
   "score": {
     "bets": 55,
-    "settled": 52,
+    "settled": 54,
     "won": 10,
     "placed": 14,
-    "lost": 28,
-    "pending": 3
+    "lost": 30,
+    "pending": 1
   },
-  "staked": 9.41,
+  "staked": 10.0,
   "returned": 9.93,
   "bank": {
     "start": 14.01,
-    "end": 14.53,
-    "next_stake": 0.15,
+    "end": 13.94,
+    "next_stake": 0.14,
     "season_start": 10.0,
-    "season_end": 14.53
+    "season_end": 13.94
   }
 }
