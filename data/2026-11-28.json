@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated": "2026-11-28T15:32:28+00:00",
+  "generated": "2026-11-28T16:01:35+00:00",
   "races": [
     {
       "time": "11:40",
@@ -764,10 +764,10 @@
           "reason": "banker ≥100",
           "score": 114.67,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.14,
-          "ret": null,
-          "bank_after": 14.25
+          "ret": 0.0,
+          "bank_after": 14.11
         },
         {
           "horse": "City Chief",
@@ -779,11 +779,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 112.0,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.14,
-          "ret": null,
-          "bank_after": 14.25
+          "ret": 2.94,
+          "bank_after": 16.91
         }
       ]
     },
@@ -801,11 +801,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 136.12,
-          "pos": 0,
-          "res": null,
-          "stake": 0.14,
-          "ret": null,
-          "bank_after": 14.25
+          "pos": 5,
+          "res": "LOSE",
+          "stake": 0.17,
+          "ret": 0.0,
+          "bank_after": 16.74
         },
         {
           "horse": "Un Sens A La Vie",
@@ -818,10 +818,10 @@
           "reason": "banker ≥100",
           "score": 114.49,
           "pos": 0,
-          "res": null,
-          "stake": 0.14,
-          "ret": null,
-          "bank_after": 14.25
+          "res": "LOSE",
+          "stake": 0.17,
+          "ret": 0.0,
+          "bank_after": 16.57
         }
       ]
     },
@@ -840,11 +840,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 79.22,
-          "pos": 0,
-          "res": null,
-          "stake": 0.29,
-          "ret": null,
-          "bank_after": 14.25
+          "pos": 3,
+          "res": "PLACE",
+          "stake": 0.33,
+          "ret": 0.0,
+          "bank_after": 16.24
         }
       ]
     },
@@ -865,9 +865,9 @@
           "score": 116.88,
           "pos": 0,
           "res": null,
-          "stake": 0.29,
+          "stake": 0.32,
           "ret": null,
-          "bank_after": 14.25
+          "bank_after": 16.24
         }
       ]
     },
@@ -887,9 +887,9 @@
           "score": 211.67,
           "pos": 0,
           "res": null,
-          "stake": 0.14,
+          "stake": 0.16,
           "ret": null,
-          "bank_after": 14.25
+          "bank_after": 16.24
         },
         {
           "horse": "Red Hat Eagle",
@@ -903,9 +903,9 @@
           "score": 114.09,
           "pos": 0,
           "res": null,
-          "stake": 0.14,
+          "stake": 0.16,
           "ret": null,
-          "bank_after": 14.25
+          "bank_after": 16.24
         }
       ]
     },
@@ -925,9 +925,9 @@
           "score": 165.13,
           "pos": 0,
           "res": null,
-          "stake": 0.14,
+          "stake": 0.16,
           "ret": null,
-          "bank_after": 14.25
+          "bank_after": 16.24
         }
       ]
     },
@@ -948,9 +948,9 @@
           "score": 69.50999999999999,
           "pos": 0,
           "res": null,
-          "stake": 0.29,
+          "stake": 0.32,
           "ret": null,
-          "bank_after": 14.25
+          "bank_after": 16.24
         }
       ]
     },
@@ -971,9 +971,9 @@
           "score": 132.0,
           "pos": 0,
           "res": null,
-          "stake": 0.29,
+          "stake": 0.32,
           "ret": null,
-          "bank_after": 14.25
+          "bank_after": 16.24
         },
         {
           "horse": "Henley On Thames",
@@ -988,9 +988,9 @@
           "score": 122.15,
           "pos": 0,
           "res": null,
-          "stake": 0.29,
+          "stake": 0.32,
           "ret": null,
-          "bank_after": 14.25
+          "bank_after": 16.24
         }
       ]
     },
@@ -1012,9 +1012,9 @@
           "score": 205.13,
           "pos": 0,
           "res": null,
-          "stake": 0.43,
+          "stake": 0.49,
           "ret": null,
-          "bank_after": 14.25
+          "bank_after": 16.24
         },
         {
           "horse": "Toolatetonegotiate",
@@ -1028,9 +1028,9 @@
           "score": 119.0,
           "pos": 0,
           "res": null,
-          "stake": 0.14,
+          "stake": 0.16,
           "ret": null,
-          "bank_after": 14.25
+          "bank_after": 16.24
         }
       ]
     },
@@ -1051,28 +1051,28 @@
           "score": 135.32999999999998,
           "pos": 0,
           "res": null,
-          "stake": 0.29,
+          "stake": 0.32,
           "ret": null,
-          "bank_after": 14.25
+          "bank_after": 16.24
         }
       ]
     }
   ],
   "score": {
     "bets": 55,
-    "settled": 40,
-    "won": 9,
-    "placed": 11,
-    "lost": 20,
-    "pending": 15
+    "settled": 45,
+    "won": 10,
+    "placed": 12,
+    "lost": 23,
+    "pending": 10
   },
-  "staked": 6.75,
-  "returned": 6.99,
+  "staked": 7.7,
+  "returned": 9.93,
   "bank": {
     "start": 14.01,
-    "end": 14.25,
-    "next_stake": 0.14,
+    "end": 16.24,
+    "next_stake": 0.16,
     "season_start": 10.0,
-    "season_end": 14.25
+    "season_end": 16.24
   }
 }
