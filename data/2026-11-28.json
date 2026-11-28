@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated": "2026-11-28T18:31:12+00:00",
+  "generated": "2026-11-28T19:02:40+00:00",
   "races": [
     {
       "time": "11:40",
@@ -946,11 +946,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 69.50999999999999,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.31,
-          "ret": null,
-          "bank_after": 15.44
+          "ret": 0.0,
+          "bank_after": 15.13
         }
       ]
     },
@@ -971,9 +971,9 @@
           "score": 132.0,
           "pos": 0,
           "res": null,
-          "stake": 0.31,
+          "stake": 0.3,
           "ret": null,
-          "bank_after": 15.44
+          "bank_after": 15.13
         },
         {
           "horse": "Henley On Thames",
@@ -988,9 +988,9 @@
           "score": 122.15,
           "pos": 0,
           "res": null,
-          "stake": 0.31,
+          "stake": 0.3,
           "ret": null,
-          "bank_after": 15.44
+          "bank_after": 15.13
         }
       ]
     },
@@ -1012,9 +1012,9 @@
           "score": 205.13,
           "pos": 0,
           "res": null,
-          "stake": 0.46,
+          "stake": 0.45,
           "ret": null,
-          "bank_after": 15.44
+          "bank_after": 15.13
         },
         {
           "horse": "Toolatetonegotiate",
@@ -1030,7 +1030,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.44
+          "bank_after": 15.13
         }
       ]
     },
@@ -1051,28 +1051,28 @@
           "score": 135.32999999999998,
           "pos": 0,
           "res": null,
-          "stake": 0.31,
+          "stake": 0.3,
           "ret": null,
-          "bank_after": 15.44
+          "bank_after": 15.13
         }
       ]
     }
   ],
   "score": {
     "bets": 55,
-    "settled": 49,
+    "settled": 50,
     "won": 10,
-    "placed": 13,
+    "placed": 14,
     "lost": 26,
-    "pending": 6
+    "pending": 5
   },
-  "staked": 8.5,
+  "staked": 8.81,
   "returned": 9.93,
   "bank": {
     "start": 14.01,
-    "end": 15.44,
+    "end": 15.13,
     "next_stake": 0.15,
     "season_start": 10.0,
-    "season_end": 15.44
+    "season_end": 15.13
   }
 }
