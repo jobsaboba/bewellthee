@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated": "2026-11-28T14:01:17+00:00",
+  "generated": "2026-11-28T14:31:12+00:00",
   "races": [
     {
       "time": "11:40",
@@ -433,10 +433,10 @@
           "reason": "banker ≥100",
           "score": 121.44,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.15,
-          "ret": null,
-          "bank_after": 15.39
+          "ret": 0.0,
+          "bank_after": 15.24
         },
         {
           "horse": "Minella Yoga",
@@ -449,10 +449,10 @@
           "reason": "banker ≥100",
           "score": 114.49,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.15,
-          "ret": null,
-          "bank_after": 15.39
+          "ret": 0.0,
+          "bank_after": 15.09
         },
         {
           "horse": "La Conquiere",
@@ -464,11 +464,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 105.51,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.15,
-          "ret": null,
-          "bank_after": 15.39
+          "ret": 0.0,
+          "bank_after": 14.94
         }
       ]
     },
@@ -490,7 +490,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         },
         {
           "horse": "The Kalooki Kid",
@@ -506,7 +506,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         },
         {
           "horse": "Las Canals",
@@ -522,7 +522,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         }
       ]
     },
@@ -544,7 +544,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         },
         {
           "horse": "Cristal Clere",
@@ -560,7 +560,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         }
       ]
     },
@@ -582,7 +582,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         }
       ]
     },
@@ -604,7 +604,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         },
         {
           "horse": "Wendigo",
@@ -620,7 +620,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         },
         {
           "horse": "Road To Home",
@@ -636,7 +636,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         }
       ]
     },
@@ -658,7 +658,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         },
         {
           "horse": "Duke Of Leggagh",
@@ -674,7 +674,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         },
         {
           "horse": "Kilt Ecossais",
@@ -690,7 +690,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         }
       ]
     },
@@ -712,7 +712,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         },
         {
           "horse": "Glory And Honour",
@@ -727,9 +727,9 @@
           "score": 214.9,
           "pos": 0,
           "res": null,
-          "stake": 0.31,
+          "stake": 0.3,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         },
         {
           "horse": "Looking Splendid",
@@ -745,7 +745,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         }
       ]
     },
@@ -767,7 +767,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         },
         {
           "horse": "City Chief",
@@ -783,7 +783,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         }
       ]
     },
@@ -805,7 +805,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         },
         {
           "horse": "Un Sens A La Vie",
@@ -821,7 +821,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         }
       ]
     },
@@ -842,9 +842,9 @@
           "score": 79.22,
           "pos": 0,
           "res": null,
-          "stake": 0.31,
+          "stake": 0.3,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         }
       ]
     },
@@ -865,9 +865,9 @@
           "score": 116.88,
           "pos": 0,
           "res": null,
-          "stake": 0.31,
+          "stake": 0.3,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         }
       ]
     },
@@ -889,7 +889,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         },
         {
           "horse": "Red Hat Eagle",
@@ -905,7 +905,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         }
       ]
     },
@@ -927,7 +927,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         }
       ]
     },
@@ -948,9 +948,9 @@
           "score": 69.50999999999999,
           "pos": 0,
           "res": null,
-          "stake": 0.31,
+          "stake": 0.3,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         }
       ]
     },
@@ -971,9 +971,9 @@
           "score": 132.0,
           "pos": 0,
           "res": null,
-          "stake": 0.31,
+          "stake": 0.3,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         },
         {
           "horse": "Henley On Thames",
@@ -988,9 +988,9 @@
           "score": 122.15,
           "pos": 0,
           "res": null,
-          "stake": 0.31,
+          "stake": 0.3,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         }
       ]
     },
@@ -1012,9 +1012,9 @@
           "score": 205.13,
           "pos": 0,
           "res": null,
-          "stake": 0.46,
+          "stake": 0.45,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         },
         {
           "horse": "Toolatetonegotiate",
@@ -1030,7 +1030,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         }
       ]
     },
@@ -1051,28 +1051,28 @@
           "score": 135.32999999999998,
           "pos": 0,
           "res": null,
-          "stake": 0.31,
+          "stake": 0.3,
           "ret": null,
-          "bank_after": 15.39
+          "bank_after": 14.94
         }
       ]
     }
   ],
   "score": {
     "bets": 55,
-    "settled": 22,
+    "settled": 25,
     "won": 6,
-    "placed": 6,
-    "lost": 10,
-    "pending": 33
+    "placed": 7,
+    "lost": 12,
+    "pending": 30
   },
-  "staked": 3.9,
+  "staked": 4.35,
   "returned": 5.28,
   "bank": {
     "start": 14.01,
-    "end": 15.39,
+    "end": 14.94,
     "next_stake": 0.15,
     "season_start": 10.0,
-    "season_end": 15.39
+    "season_end": 14.94
   }
 }
