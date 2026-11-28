@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated": "2026-11-28T19:02:40+00:00",
+  "generated": "2026-11-28T19:31:21+00:00",
   "races": [
     {
       "time": "11:40",
@@ -969,11 +969,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 132.0,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.3,
-          "ret": null,
-          "bank_after": 15.13
+          "ret": 0.0,
+          "bank_after": 14.83
         },
         {
           "horse": "Henley On Thames",
@@ -986,11 +986,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 122.15,
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.3,
-          "ret": null,
-          "bank_after": 15.13
+          "ret": 0.0,
+          "bank_after": 14.53
         }
       ]
     },
@@ -1012,9 +1012,9 @@
           "score": 205.13,
           "pos": 0,
           "res": null,
-          "stake": 0.45,
+          "stake": 0.44,
           "ret": null,
-          "bank_after": 15.13
+          "bank_after": 14.53
         },
         {
           "horse": "Toolatetonegotiate",
@@ -1030,7 +1030,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 15.13
+          "bank_after": 14.53
         }
       ]
     },
@@ -1051,28 +1051,28 @@
           "score": 135.32999999999998,
           "pos": 0,
           "res": null,
-          "stake": 0.3,
+          "stake": 0.29,
           "ret": null,
-          "bank_after": 15.13
+          "bank_after": 14.53
         }
       ]
     }
   ],
   "score": {
     "bets": 55,
-    "settled": 50,
+    "settled": 52,
     "won": 10,
     "placed": 14,
-    "lost": 26,
-    "pending": 5
+    "lost": 28,
+    "pending": 3
   },
-  "staked": 8.81,
+  "staked": 9.41,
   "returned": 9.93,
   "bank": {
     "start": 14.01,
-    "end": 15.13,
+    "end": 14.53,
     "next_stake": 0.15,
     "season_start": 10.0,
-    "season_end": 15.13
+    "season_end": 14.53
   }
 }
