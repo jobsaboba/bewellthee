@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated": "2026-11-29T13:30:43+00:00",
+  "generated": "2026-11-29T14:00:43+00:00",
   "races": [
     {
       "time": "12:00",
@@ -270,11 +270,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 158.82999999999998,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.11,
-          "ret": null,
-          "bank_after": 11.49
+          "ret": 0.0,
+          "bank_after": 11.38
         },
         {
           "horse": "Guard Duty",
@@ -286,11 +286,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 112.68,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.11,
-          "ret": null,
-          "bank_after": 11.49
+          "ret": 0.0,
+          "bank_after": 11.27
         },
         {
           "horse": "Dalston Lad",
@@ -302,11 +302,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 110.87,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.11,
-          "ret": null,
-          "bank_after": 11.49
+          "ret": 0.49,
+          "bank_after": 11.65
         }
       ]
     },
@@ -326,9 +326,9 @@
           "score": 266.06,
           "pos": 0,
           "res": null,
-          "stake": 0.11,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         },
         {
           "horse": "Love Me Tender",
@@ -342,9 +342,9 @@
           "score": 229.01,
           "pos": 0,
           "res": null,
-          "stake": 0.11,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         },
         {
           "horse": "Bowensonfire",
@@ -358,9 +358,9 @@
           "score": 100.56,
           "pos": 0,
           "res": null,
-          "stake": 0.11,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         }
       ]
     },
@@ -380,9 +380,9 @@
           "score": 263.57,
           "pos": 0,
           "res": null,
-          "stake": 0.11,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         },
         {
           "horse": "Just Golden",
@@ -396,9 +396,9 @@
           "score": 183.6,
           "pos": 0,
           "res": null,
-          "stake": 0.11,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         },
         {
           "horse": "Hudson De Grugy",
@@ -415,7 +415,7 @@
           "res": null,
           "stake": 0.23,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         }
       ]
     },
@@ -438,7 +438,7 @@
           "res": null,
           "stake": 0.23,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         }
       ]
     },
@@ -446,22 +446,6 @@
       "time": "14:43",
       "meeting": "Carlisle",
       "picks": [
-        {
-          "horse": "No Regrets",
-          "stars": 3,
-          "odds": "8/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 175.57,
-          "pos": 0,
-          "res": null,
-          "stake": 0.11,
-          "ret": null,
-          "bank_after": 11.49
-        },
         {
           "horse": "Super Citizen",
           "stars": 4,
@@ -474,9 +458,9 @@
           "score": 145.84,
           "pos": 0,
           "res": null,
-          "stake": 0.11,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         },
         {
           "horse": "Croagh Patrick",
@@ -490,9 +474,9 @@
           "score": 101.88,
           "pos": 0,
           "res": null,
-          "stake": 0.11,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         }
       ]
     },
@@ -512,9 +496,9 @@
           "score": 127.0,
           "pos": 0,
           "res": null,
-          "stake": 0.11,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         },
         {
           "horse": "Inishcorker",
@@ -528,9 +512,9 @@
           "score": 103.74,
           "pos": 0,
           "res": null,
-          "stake": 0.11,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         }
       ]
     },
@@ -550,9 +534,9 @@
           "score": 177.01,
           "pos": 0,
           "res": null,
-          "stake": 0.11,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         },
         {
           "horse": "Helvic Dream",
@@ -566,9 +550,9 @@
           "score": 144.43,
           "pos": 0,
           "res": null,
-          "stake": 0.11,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         },
         {
           "horse": "Jabbar",
@@ -582,9 +566,9 @@
           "score": 125.82,
           "pos": 0,
           "res": null,
-          "stake": 0.11,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         }
       ]
     },
@@ -604,9 +588,9 @@
           "score": 151.0,
           "pos": 0,
           "res": null,
-          "stake": 0.11,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         },
         {
           "horse": "No Boundaries",
@@ -623,7 +607,7 @@
           "res": null,
           "stake": 0.23,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         },
         {
           "horse": "Inion Tiogair",
@@ -637,9 +621,9 @@
           "score": 105.78999999999999,
           "pos": 0,
           "res": null,
-          "stake": 0.11,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         }
       ]
     },
@@ -662,26 +646,26 @@
           "res": null,
           "stake": 0.23,
           "ret": null,
-          "bank_after": 11.49
+          "bank_after": 11.65
         }
       ]
     }
   ],
   "score": {
-    "bets": 35,
-    "settled": 13,
-    "won": 0,
-    "placed": 6,
-    "lost": 7,
-    "pending": 22
+    "bets": 34,
+    "settled": 16,
+    "won": 1,
+    "placed": 7,
+    "lost": 8,
+    "pending": 18
   },
-  "staked": 2.17,
-  "returned": 0.0,
+  "staked": 2.5,
+  "returned": 0.49,
   "bank": {
     "start": 13.66,
-    "end": 11.49,
-    "next_stake": 0.11,
+    "end": 11.65,
+    "next_stake": 0.12,
     "season_start": 10.0,
-    "season_end": 11.49
+    "season_end": 11.65
   }
 }
