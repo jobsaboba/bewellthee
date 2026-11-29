@@ -1,0 +1,709 @@
+{
+  "date": "2026-11-29",
+  "generated": "2026-11-29T05:35:02+00:00",
+  "races": [
+    {
+      "time": "12:00",
+      "meeting": "Fairyhouse",
+      "picks": [
+        {
+          "horse": "Kobalt St Georges",
+          "stars": 4,
+          "odds": "3/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 102.09,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        }
+      ]
+    },
+    {
+      "time": "12:20",
+      "meeting": "Ffos Las",
+      "picks": [
+        {
+          "horse": "Matiwo",
+          "stars": 4,
+          "odds": "6/1",
+          "apps": [
+            "G",
+            "J"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 119.87,
+          "pos": 0,
+          "res": null,
+          "stake": 0.27,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Moises Has A Boat",
+          "stars": 4,
+          "odds": "5/2",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 110.78999999999999,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Old Clayesmorian",
+          "stars": 2,
+          "odds": "8/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 106.81,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        }
+      ]
+    },
+    {
+      "time": "12:30",
+      "meeting": "Fairyhouse",
+      "picks": [
+        {
+          "horse": "Interstellar",
+          "stars": 4,
+          "odds": "7/4",
+          "apps": [
+            "D",
+            "G"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 216.06,
+          "pos": 0,
+          "res": null,
+          "stake": 0.27,
+          "ret": null,
+          "bank_after": 13.66
+        }
+      ]
+    },
+    {
+      "time": "12:50",
+      "meeting": "Ffos Las",
+      "picks": [
+        {
+          "horse": "Merry Wood",
+          "stars": 5,
+          "odds": "9/4",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 176.82999999999998,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Crimson Ocean",
+          "stars": 2,
+          "odds": "16/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 134.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Mourne Maid",
+          "stars": 3,
+          "odds": "4/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 101.81,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        }
+      ]
+    },
+    {
+      "time": "13:00",
+      "meeting": "Fairyhouse",
+      "picks": [
+        {
+          "horse": "Captain Cody",
+          "stars": 3,
+          "odds": "11/2",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 228.06,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Quai De Bourbon",
+          "stars": 3,
+          "odds": "13/2",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 141.2,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Favori De Champdou",
+          "stars": 3,
+          "odds": "14/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 130.71,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        }
+      ]
+    },
+    {
+      "time": "13:10",
+      "meeting": "Carlisle",
+      "picks": [
+        {
+          "horse": "Keops Des Bordes",
+          "stars": 4,
+          "odds": "1/1",
+          "apps": [
+            "D",
+            "G"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 159.6,
+          "pos": 0,
+          "res": null,
+          "stake": 0.27,
+          "ret": null,
+          "bank_after": 13.66
+        }
+      ]
+    },
+    {
+      "time": "13:20",
+      "meeting": "Ffos Las",
+      "picks": [
+        {
+          "horse": "Up To Trix",
+          "stars": 5,
+          "odds": "4/1",
+          "apps": [
+            "D",
+            "G"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 173.82999999999998,
+          "pos": 0,
+          "res": null,
+          "stake": 0.27,
+          "ret": null,
+          "bank_after": 13.66
+        }
+      ]
+    },
+    {
+      "time": "13:40",
+      "meeting": "Carlisle",
+      "picks": [
+        {
+          "horse": "Summergrounds",
+          "stars": 3,
+          "odds": "3/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 159.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        }
+      ]
+    },
+    {
+      "time": "13:50",
+      "meeting": "Ffos Las",
+      "picks": [
+        {
+          "horse": "Gee Force Flyer",
+          "stars": 3,
+          "odds": "7/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 158.82999999999998,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Guard Duty",
+          "stars": 3,
+          "odds": "11/4",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 112.68,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Dalston Lad",
+          "stars": 5,
+          "odds": "7/2",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 110.87,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        }
+      ]
+    },
+    {
+      "time": "14:00",
+      "meeting": "Fairyhouse",
+      "picks": [
+        {
+          "horse": "King Alexander",
+          "stars": 3,
+          "odds": "10/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 266.06,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Love Me Tender",
+          "stars": 5,
+          "odds": "6/4",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 229.01,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Bowensonfire",
+          "stars": 3,
+          "odds": "16/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 100.56,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        }
+      ]
+    },
+    {
+      "time": "14:10",
+      "meeting": "Carlisle",
+      "picks": [
+        {
+          "horse": "Hello Judge",
+          "stars": 3,
+          "odds": "4/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 263.57,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Just Golden",
+          "stars": 5,
+          "odds": "3/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 183.6,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Hudson De Grugy",
+          "stars": 2,
+          "odds": "7/1",
+          "apps": [
+            "G",
+            "J"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 173.35,
+          "pos": 0,
+          "res": null,
+          "stake": 0.27,
+          "ret": null,
+          "bank_after": 13.66
+        }
+      ]
+    },
+    {
+      "time": "14:20",
+      "meeting": "Ffos Las",
+      "picks": [
+        {
+          "horse": "Sea Warrior",
+          "stars": 4,
+          "odds": "2/1",
+          "apps": [
+            "G",
+            "J"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 133.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.27,
+          "ret": null,
+          "bank_after": 13.66
+        }
+      ]
+    },
+    {
+      "time": "14:43",
+      "meeting": "Carlisle",
+      "picks": [
+        {
+          "horse": "No Regrets",
+          "stars": 3,
+          "odds": "8/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 175.57,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Super Citizen",
+          "stars": 4,
+          "odds": "7/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 145.84,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Croagh Patrick",
+          "stars": 2,
+          "odds": "25/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 101.88,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        }
+      ]
+    },
+    {
+      "time": "14:55",
+      "meeting": "Ffos Las",
+      "picks": [
+        {
+          "horse": "Doctor Kildare",
+          "stars": 5,
+          "odds": "7/2",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 127.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Inishcorker",
+          "stars": 3,
+          "odds": "8/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 103.74,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        }
+      ]
+    },
+    {
+      "time": "15:07",
+      "meeting": "Fairyhouse",
+      "picks": [
+        {
+          "horse": "Venusienne",
+          "stars": 3,
+          "odds": "8/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 177.01,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Helvic Dream",
+          "stars": 3,
+          "odds": "12/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 144.43,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Jabbar",
+          "stars": 2,
+          "odds": "25/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 125.82,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        }
+      ]
+    },
+    {
+      "time": "15:30",
+      "meeting": "Ffos Las",
+      "picks": [
+        {
+          "horse": "October Hill",
+          "stars": 4,
+          "odds": "8/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 151.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "No Boundaries",
+          "stars": 3,
+          "odds": "7/1",
+          "apps": [
+            "G",
+            "J"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 108.87,
+          "pos": 0,
+          "res": null,
+          "stake": 0.27,
+          "ret": null,
+          "bank_after": 13.66
+        },
+        {
+          "horse": "Inion Tiogair",
+          "stars": 4,
+          "odds": "7/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 105.78999999999999,
+          "pos": 0,
+          "res": null,
+          "stake": 0.14,
+          "ret": null,
+          "bank_after": 13.66
+        }
+      ]
+    },
+    {
+      "time": "15:41",
+      "meeting": "Fairyhouse",
+      "picks": [
+        {
+          "horse": "Monzon Sport",
+          "stars": 4,
+          "odds": "11/4",
+          "apps": [
+            "D",
+            "G"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 186.2,
+          "pos": 0,
+          "res": null,
+          "stake": 0.27,
+          "ret": null,
+          "bank_after": 13.66
+        }
+      ]
+    }
+  ],
+  "score": {
+    "bets": 36,
+    "settled": 0,
+    "won": 0,
+    "placed": 0,
+    "lost": 0,
+    "pending": 36
+  },
+  "staked": 0,
+  "returned": 0,
+  "bank": {
+    "start": 13.66,
+    "end": 13.66,
+    "next_stake": 0.14,
+    "season_start": 10.0,
+    "season_end": 13.66
+  }
+}
