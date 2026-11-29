@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated": "2026-11-29T15:30:44+00:00",
+  "generated": "2026-11-29T16:01:01+00:00",
   "races": [
     {
       "time": "12:00",
@@ -586,11 +586,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 151.0,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.1,
-          "ret": null,
-          "bank_after": 9.9
+          "ret": 0.0,
+          "bank_after": 9.8
         },
         {
           "horse": "No Boundaries",
@@ -603,11 +603,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 108.87,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.2,
-          "ret": null,
-          "bank_after": 9.9
+          "ret": 0.0,
+          "bank_after": 9.6
         },
         {
           "horse": "Inion Tiogair",
@@ -619,11 +619,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 105.78999999999999,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.1,
-          "ret": null,
-          "bank_after": 9.9
+          "ret": 0.0,
+          "bank_after": 9.5
         }
       ]
     },
@@ -642,30 +642,30 @@
           "napps": 2,
           "reason": "medal",
           "score": 186.2,
-          "pos": 0,
-          "res": null,
-          "stake": 0.2,
-          "ret": null,
-          "bank_after": 9.9
+          "pos": 2,
+          "res": "PLACE",
+          "stake": 0.19,
+          "ret": 0.0,
+          "bank_after": 9.31
         }
       ]
     }
   ],
   "score": {
     "bets": 34,
-    "settled": 30,
+    "settled": 34,
     "won": 1,
-    "placed": 8,
-    "lost": 21,
-    "pending": 4
+    "placed": 10,
+    "lost": 23,
+    "pending": 0
   },
-  "staked": 4.25,
+  "staked": 4.84,
   "returned": 0.49,
   "bank": {
     "start": 13.66,
-    "end": 9.9,
-    "next_stake": 0.1,
+    "end": 9.31,
+    "next_stake": 0.09,
     "season_start": 10.0,
-    "season_end": 9.9
+    "season_end": 9.31
   }
 }
