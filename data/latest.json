@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated": "2026-11-30T13:30:55+00:00",
+  "generated": "2026-11-30T14:01:04+00:00",
   "races": [
     {
       "time": "12:00",
@@ -92,11 +92,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 213.04,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.09,
-          "ret": null,
-          "bank_after": 9.04
+          "ret": 0.0,
+          "bank_after": 8.95
         },
         {
           "horse": "A Real Banter",
@@ -108,11 +108,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 143.35,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.09,
-          "ret": null,
-          "bank_after": 9.04
+          "ret": 0.0,
+          "bank_after": 8.86
         }
       ]
     },
@@ -134,7 +134,7 @@
           "res": null,
           "stake": 0.09,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         },
         {
           "horse": "Miss Ayala",
@@ -150,7 +150,7 @@
           "res": null,
           "stake": 0.09,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         }
       ]
     },
@@ -172,7 +172,7 @@
           "res": null,
           "stake": 0.09,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         },
         {
           "horse": "Aj's Diamond",
@@ -188,7 +188,7 @@
           "res": null,
           "stake": 0.09,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         }
       ]
     },
@@ -210,7 +210,7 @@
           "res": null,
           "stake": 0.09,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         }
       ]
     },
@@ -233,7 +233,7 @@
           "res": null,
           "stake": 0.18,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         },
         {
           "horse": "Spirit Of Gold",
@@ -249,7 +249,7 @@
           "res": null,
           "stake": 0.09,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         }
       ]
     },
@@ -271,7 +271,7 @@
           "res": null,
           "stake": 0.09,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         },
         {
           "horse": "Havana Touch",
@@ -287,7 +287,7 @@
           "res": null,
           "stake": 0.09,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         },
         {
           "horse": "Gincident",
@@ -303,7 +303,7 @@
           "res": null,
           "stake": 0.09,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         }
       ]
     },
@@ -326,7 +326,7 @@
           "res": null,
           "stake": 0.18,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         },
         {
           "horse": "Alafdhal",
@@ -342,7 +342,7 @@
           "res": null,
           "stake": 0.09,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         },
         {
           "horse": "Neptune Legend",
@@ -358,7 +358,7 @@
           "res": null,
           "stake": 0.09,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         }
       ]
     },
@@ -381,7 +381,7 @@
           "res": null,
           "stake": 0.18,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         },
         {
           "horse": "Tyger Bay",
@@ -397,7 +397,7 @@
           "res": null,
           "stake": 0.09,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         },
         {
           "horse": "Kiniro",
@@ -413,7 +413,7 @@
           "res": null,
           "stake": 0.09,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         }
       ]
     },
@@ -436,7 +436,7 @@
           "res": null,
           "stake": 0.18,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         }
       ]
     },
@@ -459,7 +459,7 @@
           "res": null,
           "stake": 0.18,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         },
         {
           "horse": "Macarone",
@@ -475,7 +475,7 @@
           "res": null,
           "stake": 0.09,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         }
       ]
     },
@@ -498,7 +498,7 @@
           "res": null,
           "stake": 0.18,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         },
         {
           "horse": "Beaming Light",
@@ -515,7 +515,7 @@
           "res": null,
           "stake": 0.18,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         }
       ]
     },
@@ -537,7 +537,7 @@
           "res": null,
           "stake": 0.09,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         },
         {
           "horse": "City Escape",
@@ -553,7 +553,7 @@
           "res": null,
           "stake": 0.09,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         },
         {
           "horse": "Gert Lush",
@@ -569,26 +569,26 @@
           "res": null,
           "stake": 0.09,
           "ret": null,
-          "bank_after": 9.04
+          "bank_after": 8.86
         }
       ]
     }
   ],
   "score": {
     "bets": 30,
-    "settled": 3,
+    "settled": 5,
     "won": 0,
-    "placed": 1,
+    "placed": 3,
     "lost": 2,
-    "pending": 27
+    "pending": 25
   },
-  "staked": 0.27,
+  "staked": 0.45,
   "returned": 0.0,
   "bank": {
     "start": 9.31,
-    "end": 9.04,
+    "end": 8.86,
     "next_stake": 0.09,
     "season_start": 10.0,
-    "season_end": 9.04
+    "season_end": 8.86
   }
 }
