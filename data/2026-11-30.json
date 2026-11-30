@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated": "2026-11-30T05:35:01+00:00",
+  "generated": "2026-11-30T13:00:56+00:00",
   "races": [
     {
       "time": "12:00",
@@ -11,107 +11,13 @@
           "stars": 4,
           "odds": "5/2",
           "apps": [
-            "D",
-            "G"
+            "D"
           ],
-          "napps": 2,
-          "reason": "medal",
+          "napps": 1,
+          "reason": "banker ≥100",
           "score": 106.18,
           "pos": 0,
-          "res": null,
-          "stake": 0.19,
-          "ret": null,
-          "bank_after": 9.31
-        }
-      ]
-    },
-    {
-      "time": "12:30",
-      "meeting": "Ayr",
-      "picks": [
-        {
-          "horse": "Brecharnon",
-          "stars": 5,
-          "odds": "15/8",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 185.79,
-          "pos": 0,
-          "res": null,
-          "stake": 0.09,
-          "ret": null,
-          "bank_after": 9.31
-        },
-        {
-          "horse": "Tyson Fury",
-          "stars": 3,
-          "odds": "9/4",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 146.57,
-          "pos": 0,
-          "res": null,
-          "stake": 0.09,
-          "ret": null,
-          "bank_after": 9.31
-        },
-        {
-          "horse": "Pride Hill",
-          "stars": 4,
-          "odds": "13/2",
-          "apps": [
-            "G",
-            "J"
-          ],
-          "napps": 2,
-          "reason": "medal",
-          "score": 79.18,
-          "pos": 0,
-          "res": null,
-          "stake": 0.19,
-          "ret": null,
-          "bank_after": 9.31
-        }
-      ]
-    },
-    {
-      "time": "13:00",
-      "meeting": "Ayr",
-      "picks": [
-        {
-          "horse": "Seanchai",
-          "stars": 4,
-          "odds": "6/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 206.91,
-          "pos": 0,
-          "res": null,
-          "stake": 0.09,
-          "ret": null,
-          "bank_after": 9.31
-        },
-        {
-          "horse": "A Sight To Sea",
-          "stars": 5,
-          "odds": "4/9",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 180.79,
-          "pos": 0,
-          "res": null,
+          "res": "?",
           "stake": 0.09,
           "ret": null,
           "bank_after": 9.31
@@ -164,44 +70,6 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 108.91,
-          "pos": 0,
-          "res": null,
-          "stake": 0.09,
-          "ret": null,
-          "bank_after": 9.31
-        }
-      ]
-    },
-    {
-      "time": "13:30",
-      "meeting": "Ayr",
-      "picks": [
-        {
-          "horse": "Le Grand Vert",
-          "stars": 3,
-          "odds": "12/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 175.0,
-          "pos": 0,
-          "res": null,
-          "stake": 0.09,
-          "ret": null,
-          "bank_after": 9.31
-        },
-        {
-          "horse": "Secret Secret",
-          "stars": 3,
-          "odds": "10/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 122.59,
           "pos": 0,
           "res": null,
           "stake": 0.09,
@@ -325,60 +193,6 @@
       ]
     },
     {
-      "time": "14:30",
-      "meeting": "Ayr",
-      "picks": [
-        {
-          "horse": "Westin Pimpernel",
-          "stars": 4,
-          "odds": "7/2",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 166.18,
-          "pos": 0,
-          "res": null,
-          "stake": 0.09,
-          "ret": null,
-          "bank_after": 9.31
-        },
-        {
-          "horse": "El Jefe",
-          "stars": 3,
-          "odds": "16/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 115.0,
-          "pos": 0,
-          "res": null,
-          "stake": 0.09,
-          "ret": null,
-          "bank_after": 9.31
-        },
-        {
-          "horse": "Galahad Threepwood",
-          "stars": 4,
-          "odds": "10/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 113.09,
-          "pos": 0,
-          "res": null,
-          "stake": 0.09,
-          "ret": null,
-          "bank_after": 9.31
-        }
-      ]
-    },
-    {
       "time": "14:42",
       "meeting": "Kempton",
       "picks": [
@@ -392,67 +206,6 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 128.65,
-          "pos": 0,
-          "res": null,
-          "stake": 0.09,
-          "ret": null,
-          "bank_after": 9.31
-        }
-      ]
-    },
-    {
-      "time": "15:00",
-      "meeting": "Ayr",
-      "picks": [
-        {
-          "horse": "Kap Boy",
-          "stars": 5,
-          "odds": "5/1",
-          "apps": [
-            "G",
-            "J"
-          ],
-          "napps": 2,
-          "reason": "medal",
-          "score": 116.18,
-          "pos": 0,
-          "res": null,
-          "stake": 0.19,
-          "ret": null,
-          "bank_after": 9.31
-        }
-      ]
-    },
-    {
-      "time": "15:30",
-      "meeting": "Ayr",
-      "picks": [
-        {
-          "horse": "Crystal Spectre",
-          "stars": 4,
-          "odds": "9/4",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 170.79,
-          "pos": 0,
-          "res": null,
-          "stake": 0.09,
-          "ret": null,
-          "bank_after": 9.31
-        },
-        {
-          "horse": "Cool Companion",
-          "stars": 5,
-          "odds": "5/2",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 140.18,
           "pos": 0,
           "res": null,
           "stake": 0.09,
@@ -822,12 +575,12 @@
     }
   ],
   "score": {
-    "bets": 43,
+    "bets": 30,
     "settled": 0,
     "won": 0,
     "placed": 0,
     "lost": 0,
-    "pending": 43
+    "pending": 30
   },
   "staked": 0,
   "returned": 0,
