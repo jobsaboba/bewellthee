@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated": "2026-11-30T18:00:54+00:00",
+  "generated": "2026-11-30T18:31:10+00:00",
   "races": [
     {
       "time": "12:00",
@@ -377,7 +377,7 @@
           "napps": 2,
           "reason": "medal",
           "score": 191.29,
-          "pos": 0,
+          "pos": 10,
           "res": "LOSE",
           "stake": 0.17,
           "ret": 0.0,
@@ -432,11 +432,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 32.56,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.16,
-          "ret": null,
-          "bank_after": 8.1
+          "ret": 0.0,
+          "bank_after": 7.94
         }
       ]
     },
@@ -456,10 +456,10 @@
           "reason": "medal",
           "score": 92.33,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.16,
-          "ret": null,
-          "bank_after": 8.1
+          "ret": 0.0,
+          "bank_after": 7.78
         },
         {
           "horse": "Macarone",
@@ -471,11 +471,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 150.32999999999998,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.08,
-          "ret": null,
-          "bank_after": 8.1
+          "ret": 0.0,
+          "bank_after": 7.7
         }
       ]
     },
@@ -496,9 +496,9 @@
           "score": 118.0,
           "pos": 0,
           "res": null,
-          "stake": 0.16,
+          "stake": 0.15,
           "ret": null,
-          "bank_after": 8.1
+          "bank_after": 7.7
         },
         {
           "horse": "Beaming Light",
@@ -513,9 +513,9 @@
           "score": 104.11,
           "pos": 0,
           "res": null,
-          "stake": 0.16,
+          "stake": 0.15,
           "ret": null,
-          "bank_after": 8.1
+          "bank_after": 7.7
         }
       ]
     },
@@ -537,7 +537,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 8.1
+          "bank_after": 7.7
         },
         {
           "horse": "City Escape",
@@ -553,7 +553,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 8.1
+          "bank_after": 7.7
         },
         {
           "horse": "Gert Lush",
@@ -569,26 +569,26 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 8.1
+          "bank_after": 7.7
         }
       ]
     }
   ],
   "score": {
     "bets": 30,
-    "settled": 21,
+    "settled": 24,
     "won": 2,
     "placed": 6,
-    "lost": 13,
-    "pending": 9
+    "lost": 16,
+    "pending": 6
   },
-  "staked": 2.12,
+  "staked": 2.52,
   "returned": 0.91,
   "bank": {
     "start": 9.31,
-    "end": 8.1,
+    "end": 7.7,
     "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 8.1
+    "season_end": 7.7
   }
 }
