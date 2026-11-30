@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated": "2026-11-30T19:30:50+00:00",
+  "generated": "2026-11-30T20:01:05+00:00",
   "races": [
     {
       "time": "12:00",
@@ -495,10 +495,10 @@
           "reason": "medal",
           "score": 118.0,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.15,
-          "ret": null,
-          "bank_after": 7.7
+          "ret": 0.0,
+          "bank_after": 7.55
         },
         {
           "horse": "Beaming Light",
@@ -511,11 +511,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 104.11,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.15,
-          "ret": null,
-          "bank_after": 7.7
+          "ret": 0.0,
+          "bank_after": 7.4
         }
       ]
     },
@@ -535,9 +535,9 @@
           "score": 204.0,
           "pos": 0,
           "res": null,
-          "stake": 0.08,
+          "stake": 0.07,
           "ret": null,
-          "bank_after": 7.7
+          "bank_after": 7.4
         },
         {
           "horse": "City Escape",
@@ -551,9 +551,9 @@
           "score": 168,
           "pos": 0,
           "res": null,
-          "stake": 0.08,
+          "stake": 0.07,
           "ret": null,
-          "bank_after": 7.7
+          "bank_after": 7.4
         },
         {
           "horse": "Gert Lush",
@@ -567,28 +567,28 @@
           "score": 113.56,
           "pos": 0,
           "res": null,
-          "stake": 0.08,
+          "stake": 0.07,
           "ret": null,
-          "bank_after": 7.7
+          "bank_after": 7.4
         }
       ]
     }
   ],
   "score": {
     "bets": 30,
-    "settled": 24,
+    "settled": 26,
     "won": 2,
     "placed": 6,
-    "lost": 16,
-    "pending": 6
+    "lost": 18,
+    "pending": 4
   },
-  "staked": 2.52,
+  "staked": 2.82,
   "returned": 0.91,
   "bank": {
     "start": 9.31,
-    "end": 7.7,
-    "next_stake": 0.08,
+    "end": 7.4,
+    "next_stake": 0.07,
     "season_start": 10.0,
-    "season_end": 7.7
+    "season_end": 7.4
   }
 }
