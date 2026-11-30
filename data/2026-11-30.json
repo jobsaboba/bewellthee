@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated": "2026-11-30T20:32:11+00:00",
+  "generated": "2026-11-30T21:00:54+00:00",
   "races": [
     {
       "time": "12:00",
@@ -533,11 +533,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 204.0,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.07,
-          "ret": null,
-          "bank_after": 7.4
+          "ret": 0.32,
+          "bank_after": 7.65
         },
         {
           "horse": "City Escape",
@@ -549,11 +549,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 168,
-          "pos": 0,
-          "res": null,
+          "pos": 11,
+          "res": "LOSE",
           "stake": 0.07,
-          "ret": null,
-          "bank_after": 7.4
+          "ret": 0.0,
+          "bank_after": 7.58
         },
         {
           "horse": "Gert Lush",
@@ -565,30 +565,30 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 113.56,
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 0.07,
-          "ret": null,
-          "bank_after": 7.4
+          "ret": 0.0,
+          "bank_after": 7.51
         }
       ]
     }
   ],
   "score": {
     "bets": 30,
-    "settled": 26,
-    "won": 2,
+    "settled": 29,
+    "won": 3,
     "placed": 6,
-    "lost": 18,
-    "pending": 4
+    "lost": 20,
+    "pending": 1
   },
-  "staked": 2.82,
-  "returned": 0.91,
+  "staked": 3.03,
+  "returned": 1.23,
   "bank": {
     "start": 9.31,
-    "end": 7.4,
-    "next_stake": 0.07,
+    "end": 7.51,
+    "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 7.4
+    "season_end": 7.51
   }
 }
