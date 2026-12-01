@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated": "2026-12-01T19:01:31+00:00",
+  "generated": "2026-12-01T19:31:19+00:00",
   "races": [
     {
       "time": "12:10",
@@ -630,7 +630,7 @@
           "napps": 3,
           "reason": "3-app medal",
           "score": 247.0,
-          "pos": 0,
+          "pos": 4,
           "res": "LOSE",
           "stake": 0.22,
           "ret": 0.0,
@@ -670,10 +670,10 @@
           "reason": "medal",
           "score": 125.5,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.14,
-          "ret": null,
-          "bank_after": 6.9
+          "ret": 0.0,
+          "bank_after": 6.76
         },
         {
           "horse": "Chalk Mountain",
@@ -687,10 +687,10 @@
           "reason": "medal",
           "score": 152.11,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.14,
-          "ret": null,
-          "bank_after": 6.9
+          "ret": 0.0,
+          "bank_after": 6.62
         },
         {
           "horse": "Sergeant Pep",
@@ -702,11 +702,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 166.13,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.07,
-          "ret": null,
-          "bank_after": 6.9
+          "ret": 0.0,
+          "bank_after": 6.55
         }
       ]
     },
@@ -727,9 +727,9 @@
           "score": 172.5,
           "pos": 0,
           "res": null,
-          "stake": 0.14,
+          "stake": 0.13,
           "ret": null,
-          "bank_after": 6.9
+          "bank_after": 6.55
         },
         {
           "horse": "The Sweet Escape",
@@ -745,26 +745,26 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.9
+          "bank_after": 6.55
         }
       ]
     }
   ],
   "score": {
     "bets": 39,
-    "settled": 34,
+    "settled": 37,
     "won": 6,
-    "placed": 6,
-    "lost": 22,
-    "pending": 5
+    "placed": 7,
+    "lost": 24,
+    "pending": 2
   },
-  "staked": 2.93,
+  "staked": 3.28,
   "returned": 2.32,
   "bank": {
     "start": 7.51,
-    "end": 6.9,
+    "end": 6.55,
     "next_stake": 0.07,
     "season_start": 10.0,
-    "season_end": 6.9
+    "season_end": 6.55
   }
 }
