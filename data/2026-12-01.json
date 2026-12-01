@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated": "2026-12-01T13:30:53+00:00",
+  "generated": "2026-12-01T14:01:18+00:00",
   "races": [
     {
       "time": "12:10",
@@ -93,11 +93,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 212.94,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.15,
-          "ret": null,
-          "bank_after": 7.41
+          "ret": 0.53,
+          "bank_after": 7.79
         }
       ]
     },
@@ -115,11 +115,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 108.0,
-          "pos": 0,
-          "res": null,
-          "stake": 0.07,
-          "ret": null,
-          "bank_after": 7.41
+          "pos": 7,
+          "res": "LOSE",
+          "stake": 0.08,
+          "ret": 0.0,
+          "bank_after": 7.71
         },
         {
           "horse": "Custodium",
@@ -132,11 +132,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 47.29,
-          "pos": 0,
-          "res": null,
-          "stake": 0.15,
-          "ret": null,
-          "bank_after": 7.41
+          "pos": 4,
+          "res": "LOSE",
+          "stake": 0.16,
+          "ret": 0.0,
+          "bank_after": 7.55
         }
       ]
     },
@@ -155,10 +155,10 @@
           "reason": "banker ≥100",
           "score": 140.69,
           "pos": 0,
-          "res": null,
-          "stake": 0.07,
-          "ret": null,
-          "bank_after": 7.41
+          "res": "LOSE",
+          "stake": 0.08,
+          "ret": 0.0,
+          "bank_after": 7.47
         },
         {
           "horse": "Lord De Choisel",
@@ -170,11 +170,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 125.78999999999999,
-          "pos": 0,
-          "res": null,
-          "stake": 0.07,
-          "ret": null,
-          "bank_after": 7.41
+          "pos": 2,
+          "res": "PLACE",
+          "stake": 0.08,
+          "ret": 0.0,
+          "bank_after": 7.39
         }
       ]
     },
@@ -196,7 +196,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         },
         {
           "horse": "Loveable Reprobate",
@@ -212,7 +212,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         },
         {
           "horse": "De Inovator",
@@ -228,7 +228,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         }
       ]
     },
@@ -250,7 +250,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         },
         {
           "horse": "Spellacy's Cross",
@@ -266,7 +266,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         }
       ]
     },
@@ -288,7 +288,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         },
         {
           "horse": "Zamond",
@@ -304,7 +304,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         }
       ]
     },
@@ -327,7 +327,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         }
       ]
     },
@@ -349,7 +349,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         },
         {
           "horse": "Jaytee",
@@ -365,7 +365,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         },
         {
           "horse": "Court Cian",
@@ -381,7 +381,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         }
       ]
     },
@@ -403,7 +403,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         }
       ]
     },
@@ -425,7 +425,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         },
         {
           "horse": "Bajan Bandit",
@@ -441,7 +441,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         },
         {
           "horse": "Ernie's Valentine",
@@ -457,7 +457,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         }
       ]
     },
@@ -480,7 +480,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         },
         {
           "horse": "Dion Baker",
@@ -496,7 +496,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         }
       ]
     },
@@ -518,7 +518,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         },
         {
           "horse": "Albus Anne",
@@ -534,7 +534,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         }
       ]
     },
@@ -556,7 +556,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         },
         {
           "horse": "Lessay",
@@ -572,7 +572,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         },
         {
           "horse": "Court Of Session",
@@ -588,7 +588,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         }
       ]
     },
@@ -610,7 +610,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         }
       ]
     },
@@ -634,7 +634,7 @@
           "res": null,
           "stake": 0.22,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         },
         {
           "horse": "Midnight's Dream",
@@ -650,7 +650,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         }
       ]
     },
@@ -673,7 +673,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         },
         {
           "horse": "Chalk Mountain",
@@ -690,7 +690,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         },
         {
           "horse": "Sergeant Pep",
@@ -706,7 +706,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         }
       ]
     },
@@ -729,7 +729,7 @@
           "res": null,
           "stake": 0.15,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         },
         {
           "horse": "The Sweet Escape",
@@ -745,26 +745,26 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.41
+          "bank_after": 7.39
         }
       ]
     }
   ],
   "score": {
     "bets": 39,
-    "settled": 4,
-    "won": 1,
-    "placed": 0,
-    "lost": 3,
-    "pending": 35
+    "settled": 9,
+    "won": 2,
+    "placed": 1,
+    "lost": 6,
+    "pending": 30
   },
-  "staked": 0.31,
-  "returned": 0.21,
+  "staked": 0.86,
+  "returned": 0.74,
   "bank": {
     "start": 7.51,
-    "end": 7.41,
+    "end": 7.39,
     "next_stake": 0.07,
     "season_start": 10.0,
-    "season_end": 7.41
+    "season_end": 7.39
   }
 }
