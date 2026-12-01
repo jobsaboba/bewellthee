@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated": "2026-12-01T18:31:12+00:00",
+  "generated": "2026-12-01T19:01:31+00:00",
   "races": [
     {
       "time": "12:10",
@@ -606,11 +606,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 111.88,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.07,
-          "ret": null,
-          "bank_after": 7.26
+          "ret": 0.0,
+          "bank_after": 7.19
         }
       ]
     },
@@ -631,10 +631,10 @@
           "reason": "3-app medal",
           "score": 247.0,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.22,
-          "ret": null,
-          "bank_after": 7.26
+          "ret": 0.0,
+          "bank_after": 6.97
         },
         {
           "horse": "Midnight's Dream",
@@ -646,11 +646,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 122.51,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.07,
-          "ret": null,
-          "bank_after": 7.26
+          "ret": 0.0,
+          "bank_after": 6.9
         }
       ]
     },
@@ -671,9 +671,9 @@
           "score": 125.5,
           "pos": 0,
           "res": null,
-          "stake": 0.15,
+          "stake": 0.14,
           "ret": null,
-          "bank_after": 7.26
+          "bank_after": 6.9
         },
         {
           "horse": "Chalk Mountain",
@@ -688,9 +688,9 @@
           "score": 152.11,
           "pos": 0,
           "res": null,
-          "stake": 0.15,
+          "stake": 0.14,
           "ret": null,
-          "bank_after": 7.26
+          "bank_after": 6.9
         },
         {
           "horse": "Sergeant Pep",
@@ -706,7 +706,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.26
+          "bank_after": 6.9
         }
       ]
     },
@@ -727,9 +727,9 @@
           "score": 172.5,
           "pos": 0,
           "res": null,
-          "stake": 0.15,
+          "stake": 0.14,
           "ret": null,
-          "bank_after": 7.26
+          "bank_after": 6.9
         },
         {
           "horse": "The Sweet Escape",
@@ -745,26 +745,26 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.26
+          "bank_after": 6.9
         }
       ]
     }
   ],
   "score": {
     "bets": 39,
-    "settled": 31,
+    "settled": 34,
     "won": 6,
     "placed": 6,
-    "lost": 19,
-    "pending": 8
+    "lost": 22,
+    "pending": 5
   },
-  "staked": 2.57,
+  "staked": 2.93,
   "returned": 2.32,
   "bank": {
     "start": 7.51,
-    "end": 7.26,
+    "end": 6.9,
     "next_stake": 0.07,
     "season_start": 10.0,
-    "season_end": 7.26
+    "season_end": 6.9
   }
 }
