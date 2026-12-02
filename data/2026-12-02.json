@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T17:01:13+00:00",
+  "generated": "2026-12-02T17:31:19+00:00",
   "races": [
     {
       "time": "12:50",
@@ -623,11 +623,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 106.5,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.08,
-          "ret": null,
-          "bank_after": 7.77
+          "ret": 0.48,
+          "bank_after": 8.17
         },
         {
           "horse": "Ransom",
@@ -639,11 +639,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 104.0,
-          "pos": 0,
-          "res": null,
+          "pos": 12,
+          "res": "LOSE",
           "stake": 0.08,
-          "ret": null,
-          "bank_after": 7.77
+          "ret": 0.0,
+          "bank_after": 8.09
         }
       ]
     },
@@ -666,7 +666,7 @@
           "res": null,
           "stake": 0.16,
           "ret": null,
-          "bank_after": 7.77
+          "bank_after": 8.09
         },
         {
           "horse": "Marching Mac",
@@ -682,7 +682,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 7.77
+          "bank_after": 8.09
         },
         {
           "horse": "Annaf",
@@ -698,7 +698,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 7.77
+          "bank_after": 8.09
         }
       ]
     },
@@ -721,7 +721,7 @@
           "res": null,
           "stake": 0.16,
           "ret": null,
-          "bank_after": 7.77
+          "bank_after": 8.09
         },
         {
           "horse": "Hero Of The Hour",
@@ -737,7 +737,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 7.77
+          "bank_after": 8.09
         }
       ]
     },
@@ -759,7 +759,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 7.77
+          "bank_after": 8.09
         },
         {
           "horse": "The Gay Blade",
@@ -775,7 +775,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 7.77
+          "bank_after": 8.09
         },
         {
           "horse": "Roaring Ralph",
@@ -791,7 +791,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 7.77
+          "bank_after": 8.09
         }
       ]
     },
@@ -814,7 +814,7 @@
           "res": null,
           "stake": 0.16,
           "ret": null,
-          "bank_after": 7.77
+          "bank_after": 8.09
         }
       ]
     },
@@ -837,7 +837,7 @@
           "res": null,
           "stake": 0.16,
           "ret": null,
-          "bank_after": 7.77
+          "bank_after": 8.09
         }
       ]
     },
@@ -860,7 +860,7 @@
           "res": null,
           "stake": 0.16,
           "ret": null,
-          "bank_after": 7.77
+          "bank_after": 8.09
         }
       ]
     },
@@ -882,7 +882,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 7.77
+          "bank_after": 8.09
         },
         {
           "horse": "Harry's Halo",
@@ -898,7 +898,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 7.77
+          "bank_after": 8.09
         }
       ]
     },
@@ -921,7 +921,7 @@
           "res": null,
           "stake": 0.16,
           "ret": null,
-          "bank_after": 7.77
+          "bank_after": 8.09
         },
         {
           "horse": "Lord Abama",
@@ -937,7 +937,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 7.77
+          "bank_after": 8.09
         },
         {
           "horse": "Tickets",
@@ -953,26 +953,26 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 7.77
+          "bank_after": 8.09
         }
       ]
     }
   ],
   "score": {
     "bets": 50,
-    "settled": 31,
-    "won": 7,
+    "settled": 33,
+    "won": 8,
     "placed": 8,
-    "lost": 16,
-    "pending": 19
+    "lost": 17,
+    "pending": 17
   },
-  "staked": 2.49,
-  "returned": 3.56,
+  "staked": 2.65,
+  "returned": 4.04,
   "bank": {
     "start": 6.7,
-    "end": 7.77,
+    "end": 8.09,
     "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 7.77
+    "season_end": 8.09
   }
 }
