@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T15:31:11+00:00",
+  "generated": "2026-12-03T16:01:23+00:00",
   "races": [
     {
       "time": "11:30",
@@ -330,11 +330,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 123.52,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.08,
-          "ret": null,
-          "bank_after": 8.01
+          "ret": 0.0,
+          "bank_after": 7.93
         }
       ]
     },
@@ -356,7 +356,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         },
         {
           "horse": "Jax Edge",
@@ -372,7 +372,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         }
       ]
     },
@@ -395,7 +395,7 @@
           "res": null,
           "stake": 0.16,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         }
       ]
     },
@@ -418,7 +418,7 @@
           "res": null,
           "stake": 0.16,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         },
         {
           "horse": "Golspie",
@@ -434,7 +434,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         },
         {
           "horse": "Meet Me In Meraki",
@@ -450,7 +450,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         }
       ]
     },
@@ -474,7 +474,7 @@
           "res": null,
           "stake": 0.24,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         }
       ]
     },
@@ -497,7 +497,7 @@
           "res": null,
           "stake": 0.16,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         }
       ]
     },
@@ -519,7 +519,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         },
         {
           "horse": "Imola",
@@ -535,7 +535,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         },
         {
           "horse": "King Of York",
@@ -551,7 +551,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         }
       ]
     },
@@ -574,7 +574,7 @@
           "res": null,
           "stake": 0.16,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         },
         {
           "horse": "Soames Forsyte",
@@ -590,7 +590,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         },
         {
           "horse": "Wilde And Dandy",
@@ -606,7 +606,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         }
       ]
     },
@@ -628,7 +628,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         },
         {
           "horse": "Commander Of Life",
@@ -644,7 +644,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         }
       ]
     },
@@ -667,7 +667,7 @@
           "res": null,
           "stake": 0.16,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         }
       ]
     },
@@ -690,7 +690,7 @@
           "res": null,
           "stake": 0.16,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         },
         {
           "horse": "Jesse Luc",
@@ -706,7 +706,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         },
         {
           "horse": "Our Planet",
@@ -722,26 +722,26 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 8.01
+          "bank_after": 7.93
         }
       ]
     }
   ],
   "score": {
     "bets": 38,
-    "settled": 17,
+    "settled": 18,
     "won": 3,
     "placed": 6,
-    "lost": 8,
-    "pending": 21
+    "lost": 9,
+    "pending": 20
   },
-  "staked": 1.39,
+  "staked": 1.47,
   "returned": 1.08,
   "bank": {
     "start": 8.32,
-    "end": 8.01,
+    "end": 7.93,
     "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 8.01
+    "season_end": 7.93
   }
 }
