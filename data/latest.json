@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T18:31:21+00:00",
+  "generated": "2026-12-03T19:01:10+00:00",
   "races": [
     {
       "time": "11:30",
@@ -515,11 +515,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 153.56,
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.07,
-          "ret": null,
-          "bank_after": 7.18
+          "ret": 0.0,
+          "bank_after": 7.11
         },
         {
           "horse": "Imola",
@@ -531,11 +531,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 135.93,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.07,
-          "ret": null,
-          "bank_after": 7.18
+          "ret": 0.0,
+          "bank_after": 7.04
         },
         {
           "horse": "King Of York",
@@ -547,11 +547,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 125,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.07,
-          "ret": null,
-          "bank_after": 7.18
+          "ret": 1.05,
+          "bank_after": 8.02
         }
       ]
     },
@@ -572,9 +572,9 @@
           "score": 209.32999999999998,
           "pos": 0,
           "res": null,
-          "stake": 0.14,
+          "stake": 0.16,
           "ret": null,
-          "bank_after": 7.18
+          "bank_after": 8.02
         },
         {
           "horse": "Soames Forsyte",
@@ -588,9 +588,9 @@
           "score": 200.0,
           "pos": 0,
           "res": null,
-          "stake": 0.07,
+          "stake": 0.08,
           "ret": null,
-          "bank_after": 7.18
+          "bank_after": 8.02
         },
         {
           "horse": "Wilde And Dandy",
@@ -604,9 +604,9 @@
           "score": 147.89,
           "pos": 0,
           "res": null,
-          "stake": 0.07,
+          "stake": 0.08,
           "ret": null,
-          "bank_after": 7.18
+          "bank_after": 8.02
         }
       ]
     },
@@ -626,9 +626,9 @@
           "score": 151.67,
           "pos": 0,
           "res": null,
-          "stake": 0.07,
+          "stake": 0.08,
           "ret": null,
-          "bank_after": 7.18
+          "bank_after": 8.02
         },
         {
           "horse": "Commander Of Life",
@@ -642,9 +642,9 @@
           "score": 144.41,
           "pos": 0,
           "res": null,
-          "stake": 0.07,
+          "stake": 0.08,
           "ret": null,
-          "bank_after": 7.18
+          "bank_after": 8.02
         }
       ]
     },
@@ -665,9 +665,9 @@
           "score": 59.89,
           "pos": 0,
           "res": null,
-          "stake": 0.14,
+          "stake": 0.16,
           "ret": null,
-          "bank_after": 7.18
+          "bank_after": 8.02
         }
       ]
     },
@@ -688,9 +688,9 @@
           "score": 183.76,
           "pos": 0,
           "res": null,
-          "stake": 0.14,
+          "stake": 0.16,
           "ret": null,
-          "bank_after": 7.18
+          "bank_after": 8.02
         },
         {
           "horse": "Jesse Luc",
@@ -704,9 +704,9 @@
           "score": 165.5,
           "pos": 0,
           "res": null,
-          "stake": 0.07,
+          "stake": 0.08,
           "ret": null,
-          "bank_after": 7.18
+          "bank_after": 8.02
         },
         {
           "horse": "Our Planet",
@@ -720,28 +720,28 @@
           "score": 160.18,
           "pos": 0,
           "res": null,
-          "stake": 0.07,
+          "stake": 0.08,
           "ret": null,
-          "bank_after": 7.18
+          "bank_after": 8.02
         }
       ]
     }
   ],
   "score": {
     "bets": 38,
-    "settled": 26,
-    "won": 4,
+    "settled": 29,
+    "won": 5,
     "placed": 7,
-    "lost": 15,
-    "pending": 12
+    "lost": 17,
+    "pending": 9
   },
-  "staked": 2.48,
-  "returned": 1.34,
+  "staked": 2.69,
+  "returned": 2.39,
   "bank": {
     "start": 8.32,
-    "end": 7.18,
-    "next_stake": 0.07,
+    "end": 8.02,
+    "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 7.18
+    "season_end": 8.02
   }
 }
