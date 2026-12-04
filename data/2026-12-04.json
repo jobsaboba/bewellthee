@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated": "2026-12-04T13:30:56+00:00",
+  "generated": "2026-12-04T14:01:02+00:00",
   "races": [
     {
       "time": "12:30",
@@ -169,11 +169,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 148.67000000000002,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.07,
-          "ret": null,
-          "bank_after": 6.96
+          "ret": 0.0,
+          "bank_after": 6.89
         },
         {
           "horse": "New Order",
@@ -185,11 +185,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 119.05,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.07,
-          "ret": null,
-          "bank_after": 6.96
+          "ret": 0.39,
+          "bank_after": 7.21
         }
       ]
     },
@@ -212,7 +212,7 @@
           "res": null,
           "stake": 0.14,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         }
       ]
     },
@@ -234,7 +234,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         }
       ]
     },
@@ -256,7 +256,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         },
         {
           "horse": "Clansman",
@@ -272,7 +272,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         },
         {
           "horse": "Fleurman",
@@ -288,7 +288,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         }
       ]
     },
@@ -310,7 +310,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         },
         {
           "horse": "Top Guy",
@@ -326,7 +326,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         },
         {
           "horse": "Welcom To Cartries",
@@ -342,7 +342,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         }
       ]
     },
@@ -364,7 +364,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         }
       ]
     },
@@ -386,7 +386,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         },
         {
           "horse": "Crooked Path",
@@ -402,7 +402,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         }
       ]
     },
@@ -424,7 +424,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         },
         {
           "horse": "Ashford Breeze",
@@ -441,7 +441,7 @@
           "res": null,
           "stake": 0.14,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         }
       ]
     },
@@ -464,7 +464,7 @@
           "res": null,
           "stake": 0.14,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         },
         {
           "horse": "Oriental Prince",
@@ -480,7 +480,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         }
       ]
     },
@@ -503,7 +503,7 @@
           "res": null,
           "stake": 0.14,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         },
         {
           "horse": "Cuban Grey",
@@ -520,7 +520,7 @@
           "res": null,
           "stake": 0.14,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         },
         {
           "horse": "Clonmacash",
@@ -536,7 +536,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         }
       ]
     },
@@ -558,7 +558,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         },
         {
           "horse": "Mercurius Power",
@@ -574,7 +574,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         },
         {
           "horse": "Victory Sound",
@@ -590,7 +590,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         }
       ]
     },
@@ -613,7 +613,7 @@
           "res": null,
           "stake": 0.14,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         },
         {
           "horse": "Hale Bopp",
@@ -629,7 +629,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         },
         {
           "horse": "Book Of Life",
@@ -645,7 +645,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         }
       ]
     },
@@ -668,7 +668,7 @@
           "res": null,
           "stake": 0.14,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         },
         {
           "horse": "Water Of Leith",
@@ -685,7 +685,7 @@
           "res": null,
           "stake": 0.14,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         },
         {
           "horse": "Showtime Mahomes",
@@ -701,7 +701,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         }
       ]
     },
@@ -724,7 +724,7 @@
           "res": null,
           "stake": 0.14,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         }
       ]
     },
@@ -746,7 +746,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         },
         {
           "horse": "Blazing Son",
@@ -762,7 +762,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         },
         {
           "horse": "Eldeyaar",
@@ -778,7 +778,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         }
       ]
     },
@@ -800,7 +800,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         }
       ]
     },
@@ -822,26 +822,26 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 6.96
+          "bank_after": 7.21
         }
       ]
     }
   ],
   "score": {
     "bets": 43,
-    "settled": 8,
-    "won": 1,
-    "placed": 4,
+    "settled": 10,
+    "won": 2,
+    "placed": 5,
     "lost": 3,
-    "pending": 35
+    "pending": 33
   },
-  "staked": 0.63,
-  "returned": 0.49,
+  "staked": 0.77,
+  "returned": 0.88,
   "bank": {
     "start": 7.1,
-    "end": 6.96,
+    "end": 7.21,
     "next_stake": 0.07,
     "season_start": 10.0,
-    "season_end": 6.96
+    "season_end": 7.21
   }
 }
