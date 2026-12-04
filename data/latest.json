@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated": "2026-12-04T17:31:01+00:00",
+  "generated": "2026-12-04T18:01:05+00:00",
   "races": [
     {
       "time": "12:30",
@@ -516,7 +516,7 @@
           "napps": 2,
           "reason": "medal",
           "score": 166.53,
-          "pos": 0,
+          "pos": 7,
           "res": "LOSE",
           "stake": 0.14,
           "ret": 0.0,
@@ -594,10 +594,10 @@
           "reason": "medal",
           "score": 213.76,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.13,
-          "ret": null,
-          "bank_after": 6.47
+          "ret": 0.0,
+          "bank_after": 6.34
         },
         {
           "horse": "Hale Bopp",
@@ -609,11 +609,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 163.53,
-          "pos": 0,
-          "res": null,
+          "pos": 12,
+          "res": "LOSE",
           "stake": 0.06,
-          "ret": null,
-          "bank_after": 6.47
+          "ret": 0.0,
+          "bank_after": 6.28
         },
         {
           "horse": "Book Of Life",
@@ -625,11 +625,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 129.25,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.06,
-          "ret": null,
-          "bank_after": 6.47
+          "ret": 0.0,
+          "bank_after": 6.22
         }
       ]
     },
@@ -650,9 +650,9 @@
           "score": 143.0,
           "pos": 0,
           "res": null,
-          "stake": 0.13,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 6.47
+          "bank_after": 6.22
         },
         {
           "horse": "Water Of Leith",
@@ -667,9 +667,9 @@
           "score": 213.0,
           "pos": 0,
           "res": null,
-          "stake": 0.13,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 6.47
+          "bank_after": 6.22
         },
         {
           "horse": "Showtime Mahomes",
@@ -685,7 +685,7 @@
           "res": null,
           "stake": 0.06,
           "ret": null,
-          "bank_after": 6.47
+          "bank_after": 6.22
         }
       ]
     },
@@ -706,9 +706,9 @@
           "score": 104.0,
           "pos": 0,
           "res": null,
-          "stake": 0.13,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 6.47
+          "bank_after": 6.22
         }
       ]
     },
@@ -730,7 +730,7 @@
           "res": null,
           "stake": 0.06,
           "ret": null,
-          "bank_after": 6.47
+          "bank_after": 6.22
         },
         {
           "horse": "Blazing Son",
@@ -746,7 +746,7 @@
           "res": null,
           "stake": 0.06,
           "ret": null,
-          "bank_after": 6.47
+          "bank_after": 6.22
         },
         {
           "horse": "Eldeyaar",
@@ -762,7 +762,7 @@
           "res": null,
           "stake": 0.06,
           "ret": null,
-          "bank_after": 6.47
+          "bank_after": 6.22
         }
       ]
     },
@@ -784,7 +784,7 @@
           "res": null,
           "stake": 0.06,
           "ret": null,
-          "bank_after": 6.47
+          "bank_after": 6.22
         }
       ]
     },
@@ -806,26 +806,26 @@
           "res": null,
           "stake": 0.06,
           "ret": null,
-          "bank_after": 6.47
+          "bank_after": 6.22
         }
       ]
     }
   ],
   "score": {
     "bets": 42,
-    "settled": 30,
+    "settled": 33,
     "won": 3,
     "placed": 11,
-    "lost": 16,
-    "pending": 12
+    "lost": 19,
+    "pending": 9
   },
-  "staked": 2.56,
+  "staked": 2.81,
   "returned": 1.93,
   "bank": {
     "start": 7.1,
-    "end": 6.47,
+    "end": 6.22,
     "next_stake": 0.06,
     "season_start": 10.0,
-    "season_end": 6.47
+    "season_end": 6.22
   }
 }
