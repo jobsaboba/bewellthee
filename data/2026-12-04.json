@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated": "2026-12-04T16:30:54+00:00",
+  "generated": "2026-12-04T17:01:03+00:00",
   "races": [
     {
       "time": "12:30",
@@ -461,10 +461,10 @@
           "reason": "medal",
           "score": 183.11,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.14,
-          "ret": null,
-          "bank_after": 7.17
+          "ret": 0.0,
+          "bank_after": 7.03
         },
         {
           "horse": "Oriental Prince",
@@ -476,11 +476,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 163.0,
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.07,
-          "ret": null,
-          "bank_after": 7.17
+          "ret": 0.0,
+          "bank_after": 6.96
         }
       ]
     },
@@ -500,10 +500,10 @@
           "reason": "medal",
           "score": 236.09,
           "pos": 0,
-          "res": null,
+          "res": "PLACE",
           "stake": 0.14,
-          "ret": null,
-          "bank_after": 7.17
+          "ret": 0.0,
+          "bank_after": 6.82
         },
         {
           "horse": "Cuban Grey",
@@ -517,10 +517,10 @@
           "reason": "medal",
           "score": 166.53,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.14,
-          "ret": null,
-          "bank_after": 7.17
+          "ret": 0.0,
+          "bank_after": 6.68
         },
         {
           "horse": "Clonmacash",
@@ -533,10 +533,10 @@
           "reason": "banker ≥100",
           "score": 148.0,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.07,
-          "ret": null,
-          "bank_after": 7.17
+          "ret": 0.0,
+          "bank_after": 6.61
         }
       ]
     },
@@ -558,7 +558,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.17
+          "bank_after": 6.61
         },
         {
           "horse": "Mercurius Power",
@@ -574,23 +574,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.17
-        },
-        {
-          "horse": "Victory Sound",
-          "stars": 3,
-          "odds": "5/2",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 125.50999999999999,
-          "pos": 0,
-          "res": null,
-          "stake": 0.07,
-          "ret": null,
-          "bank_after": 7.17
+          "bank_after": 6.61
         }
       ]
     },
@@ -611,9 +595,9 @@
           "score": 213.76,
           "pos": 0,
           "res": null,
-          "stake": 0.14,
+          "stake": 0.13,
           "ret": null,
-          "bank_after": 7.17
+          "bank_after": 6.61
         },
         {
           "horse": "Hale Bopp",
@@ -629,7 +613,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.17
+          "bank_after": 6.61
         },
         {
           "horse": "Book Of Life",
@@ -645,7 +629,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.17
+          "bank_after": 6.61
         }
       ]
     },
@@ -666,9 +650,9 @@
           "score": 143.0,
           "pos": 0,
           "res": null,
-          "stake": 0.14,
+          "stake": 0.13,
           "ret": null,
-          "bank_after": 7.17
+          "bank_after": 6.61
         },
         {
           "horse": "Water Of Leith",
@@ -683,9 +667,9 @@
           "score": 213.0,
           "pos": 0,
           "res": null,
-          "stake": 0.14,
+          "stake": 0.13,
           "ret": null,
-          "bank_after": 7.17
+          "bank_after": 6.61
         },
         {
           "horse": "Showtime Mahomes",
@@ -701,7 +685,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.17
+          "bank_after": 6.61
         }
       ]
     },
@@ -722,9 +706,9 @@
           "score": 104.0,
           "pos": 0,
           "res": null,
-          "stake": 0.14,
+          "stake": 0.13,
           "ret": null,
-          "bank_after": 7.17
+          "bank_after": 6.61
         }
       ]
     },
@@ -746,7 +730,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.17
+          "bank_after": 6.61
         },
         {
           "horse": "Blazing Son",
@@ -762,7 +746,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.17
+          "bank_after": 6.61
         },
         {
           "horse": "Eldeyaar",
@@ -778,7 +762,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.17
+          "bank_after": 6.61
         }
       ]
     },
@@ -800,7 +784,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.17
+          "bank_after": 6.61
         }
       ]
     },
@@ -822,26 +806,26 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 7.17
+          "bank_after": 6.61
         }
       ]
     }
   ],
   "score": {
-    "bets": 43,
-    "settled": 23,
+    "bets": 42,
+    "settled": 28,
     "won": 3,
-    "placed": 9,
-    "lost": 11,
-    "pending": 20
+    "placed": 10,
+    "lost": 15,
+    "pending": 14
   },
-  "staked": 1.86,
+  "staked": 2.42,
   "returned": 1.93,
   "bank": {
     "start": 7.1,
-    "end": 7.17,
+    "end": 6.61,
     "next_stake": 0.07,
     "season_start": 10.0,
-    "season_end": 7.17
+    "season_end": 6.61
   }
 }
