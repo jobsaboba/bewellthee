@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T19:01:17+00:00",
+  "generated": "2026-12-05T19:31:13+00:00",
   "races": [
     {
       "time": "11:31",
@@ -1038,7 +1038,7 @@
           "napps": 2,
           "reason": "medal",
           "score": 129.0,
-          "pos": 0,
+          "pos": 7,
           "res": "LOSE",
           "stake": 0.12,
           "ret": 0.0,
@@ -1076,11 +1076,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 140.0,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.06,
-          "ret": null,
-          "bank_after": 6.03
+          "ret": 0.0,
+          "bank_after": 5.97
         },
         {
           "horse": "King Of War",
@@ -1092,30 +1092,30 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 117.0,
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 0.06,
-          "ret": null,
-          "bank_after": 6.03
+          "ret": 0.0,
+          "bank_after": 5.91
         }
       ]
     }
   ],
   "score": {
     "bets": 57,
-    "settled": 55,
+    "settled": 57,
     "won": 8,
     "placed": 14,
-    "lost": 33,
-    "pending": 2
+    "lost": 35,
+    "pending": 0
   },
-  "staked": 4.49,
+  "staked": 4.61,
   "returned": 3.22,
   "bank": {
     "start": 7.3,
-    "end": 6.03,
+    "end": 5.91,
     "next_stake": 0.06,
     "season_start": 10.0,
-    "season_end": 6.03
+    "season_end": 5.91
   }
 }
