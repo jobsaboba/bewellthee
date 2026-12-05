@@ -1,6 +1,6 @@
 {
   "date": "2026-11-15",
-  "generated": "2026-12-05T05:35:02+00:00",
+  "generated": "2026-12-05T13:01:14+00:00",
   "races": [
     {
       "time": "12:10",
@@ -19,9 +19,9 @@
           "score": 219.6,
           "pos": 3,
           "res": "PLACE",
-          "stake": 1.48,
+          "stake": 1.51,
           "ret": 0.0,
-          "bank_after": 72.55
+          "bank_after": 74.07
         }
       ]
     },
@@ -42,9 +42,9 @@
           "score": 98.0,
           "pos": 5,
           "res": "LOSE",
-          "stake": 1.45,
+          "stake": 1.48,
           "ret": 0.0,
-          "bank_after": 71.1
+          "bank_after": 72.59
         }
       ]
     },
@@ -64,9 +64,9 @@
           "score": 150.3,
           "pos": 3,
           "res": "PLACE",
-          "stake": 0.71,
+          "stake": 0.73,
           "ret": 0.0,
-          "bank_after": 70.39
+          "bank_after": 71.86
         },
         {
           "horse": "Mask Of Zorro",
@@ -80,9 +80,9 @@
           "score": 130.22,
           "pos": 0,
           "res": "LOSE",
-          "stake": 0.71,
+          "stake": 0.73,
           "ret": 0.0,
-          "bank_after": 69.68
+          "bank_after": 71.13
         }
       ]
     },
@@ -102,9 +102,9 @@
           "score": 102.0,
           "pos": 0,
           "res": "LOSE",
-          "stake": 0.7,
+          "stake": 0.71,
           "ret": 0.0,
-          "bank_after": 68.98
+          "bank_after": 70.42
         }
       ]
     },
@@ -124,9 +124,9 @@
           "score": 141.22,
           "pos": 11,
           "res": "LOSE",
-          "stake": 0.69,
+          "stake": 0.7,
           "ret": 0.0,
-          "bank_after": 68.29
+          "bank_after": 69.72
         },
         {
           "horse": "Sequoiaspirit",
@@ -140,9 +140,9 @@
           "score": 137.33,
           "pos": 7,
           "res": "LOSE",
-          "stake": 0.69,
+          "stake": 0.7,
           "ret": 0.0,
-          "bank_after": 67.6
+          "bank_after": 69.02
         },
         {
           "horse": "You Make Me Smile",
@@ -156,9 +156,9 @@
           "score": 126.86,
           "pos": 10,
           "res": "LOSE",
-          "stake": 0.69,
+          "stake": 0.7,
           "ret": 0.0,
-          "bank_after": 66.91
+          "bank_after": 68.32
         }
       ]
     },
@@ -178,9 +178,9 @@
           "score": 150.65,
           "pos": 0,
           "res": "LOSE",
-          "stake": 0.67,
+          "stake": 0.68,
           "ret": 0.0,
-          "bank_after": 66.24
+          "bank_after": 67.64
         },
         {
           "horse": "Highlands Legacy",
@@ -194,9 +194,9 @@
           "score": 123.45,
           "pos": 6,
           "res": "LOSE",
-          "stake": 0.67,
+          "stake": 0.68,
           "ret": 0.0,
-          "bank_after": 65.57
+          "bank_after": 66.96
         },
         {
           "horse": "Classic Maestro",
@@ -210,9 +210,9 @@
           "score": 119.28999999999999,
           "pos": 3,
           "res": "PLACE",
-          "stake": 0.67,
+          "stake": 0.68,
           "ret": 0.0,
-          "bank_after": 64.9
+          "bank_after": 66.28
         }
       ]
     },
@@ -233,9 +233,9 @@
           "score": 106.05,
           "pos": 2,
           "res": "PLACE",
-          "stake": 1.3,
+          "stake": 1.33,
           "ret": 0.0,
-          "bank_after": 63.6
+          "bank_after": 64.95
         }
       ]
     },
@@ -255,9 +255,9 @@
           "score": 146.64,
           "pos": 5,
           "res": "LOSE",
-          "stake": 0.64,
+          "stake": 0.65,
           "ret": 0.0,
-          "bank_after": 62.96
+          "bank_after": 64.3
         },
         {
           "horse": "Hens Tooth",
@@ -271,9 +271,9 @@
           "score": 145.46,
           "pos": 6,
           "res": "LOSE",
-          "stake": 0.64,
+          "stake": 0.65,
           "ret": 0.0,
-          "bank_after": 62.32
+          "bank_after": 63.65
         }
       ]
     },
@@ -293,9 +293,9 @@
           "score": 141.62,
           "pos": 1,
           "res": "WIN",
-          "stake": 0.62,
-          "ret": 6.82,
-          "bank_after": 68.52
+          "stake": 0.64,
+          "ret": 7.04,
+          "bank_after": 70.05
         },
         {
           "horse": "Resplendent Grey",
@@ -309,9 +309,9 @@
           "score": 125.85,
           "pos": 2,
           "res": "PLACE",
-          "stake": 0.62,
+          "stake": 0.64,
           "ret": 0.0,
-          "bank_after": 67.9
+          "bank_after": 69.41
         }
       ]
     },
@@ -331,9 +331,9 @@
           "score": 169.22,
           "pos": 1,
           "res": "WIN",
-          "stake": 0.68,
-          "ret": 4.08,
-          "bank_after": 71.3
+          "stake": 0.69,
+          "ret": 4.14,
+          "bank_after": 72.86
         },
         {
           "horse": "Sportinthepark",
@@ -348,9 +348,9 @@
           "score": 116.65,
           "pos": 0,
           "res": "LOSE",
-          "stake": 1.36,
+          "stake": 1.39,
           "ret": 0.0,
-          "bank_after": 69.94
+          "bank_after": 71.47
         },
         {
           "horse": "Intense Raffles",
@@ -364,9 +364,9 @@
           "score": 109.65,
           "pos": 0,
           "res": "LOSE",
-          "stake": 0.68,
+          "stake": 0.69,
           "ret": 0.0,
-          "bank_after": 69.26
+          "bank_after": 70.78
         }
       ]
     },
@@ -386,9 +386,9 @@
           "score": 171.91,
           "pos": 14,
           "res": "LOSE",
-          "stake": 0.69,
+          "stake": 0.71,
           "ret": 0.0,
-          "bank_after": 68.57
+          "bank_after": 70.07
         },
         {
           "horse": "Let It Rain",
@@ -402,9 +402,9 @@
           "score": 132.65,
           "pos": 4,
           "res": "PLACE",
-          "stake": 0.69,
+          "stake": 0.71,
           "ret": 0.0,
-          "bank_after": 67.88
+          "bank_after": 69.36
         },
         {
           "horse": "Iberico Lord",
@@ -418,9 +418,9 @@
           "score": 116.76,
           "pos": 9,
           "res": "LOSE",
-          "stake": 0.69,
+          "stake": 0.71,
           "ret": 0.0,
-          "bank_after": 67.19
+          "bank_after": 68.65
         }
       ]
     },
@@ -441,9 +441,9 @@
           "score": 178.11,
           "pos": 2,
           "res": "PLACE",
-          "stake": 1.34,
+          "stake": 1.37,
           "ret": 0.0,
-          "bank_after": 65.85
+          "bank_after": 67.28
         },
         {
           "horse": "New Grange",
@@ -457,9 +457,9 @@
           "score": 133.54,
           "pos": 8,
           "res": "LOSE",
-          "stake": 0.67,
+          "stake": 0.69,
           "ret": 0.0,
-          "bank_after": 65.18
+          "bank_after": 66.59
         }
       ]
     }
@@ -472,13 +472,13 @@
     "lost": 15,
     "pending": 0
   },
-  "staked": 19.75,
-  "returned": 10.9,
+  "staked": 20.17,
+  "returned": 11.18,
   "bank": {
-    "start": 74.03,
-    "end": 65.18,
-    "next_stake": 0.65,
+    "start": 75.58,
+    "end": 66.59,
+    "next_stake": 0.67,
     "season_start": 10.0,
-    "season_end": 5.5
+    "season_end": 7.19
   }
 }

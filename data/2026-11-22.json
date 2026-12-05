@@ -1,6 +1,6 @@
 {
   "date": "2026-11-22",
-  "generated": "2026-12-05T05:35:02+00:00",
+  "generated": "2026-12-05T13:01:14+00:00",
   "races": [
     {
       "time": "11:25",
@@ -18,9 +18,9 @@
           "score": 139.0,
           "pos": 7,
           "res": "LOSE",
-          "stake": 0.22,
+          "stake": 0.24,
           "ret": 0.0,
-          "bank_after": 22.26
+          "bank_after": 23.45
         },
         {
           "horse": "Mister Mojito",
@@ -34,9 +34,9 @@
           "score": 113.0,
           "pos": 5,
           "res": "LOSE",
-          "stake": 0.22,
+          "stake": 0.24,
           "ret": 0.0,
-          "bank_after": 22.04
+          "bank_after": 23.21
         }
       ]
     },
@@ -57,9 +57,9 @@
           "score": 123.69,
           "pos": 4,
           "res": "LOSE",
-          "stake": 0.44,
+          "stake": 0.46,
           "ret": 0.0,
-          "bank_after": 21.6
+          "bank_after": 22.75
         },
         {
           "horse": "Rey De Vega",
@@ -74,9 +74,9 @@
           "score": 87.26,
           "pos": 2,
           "res": "PLACE",
-          "stake": 0.44,
+          "stake": 0.46,
           "ret": 0.0,
-          "bank_after": 21.16
+          "bank_after": 22.29
         }
       ]
     },
@@ -96,9 +96,9 @@
           "score": 166.54,
           "pos": 4,
           "res": "LOSE",
-          "stake": 0.21,
+          "stake": 0.22,
           "ret": 0.0,
-          "bank_after": 20.95
+          "bank_after": 22.07
         },
         {
           "horse": "Busselton",
@@ -112,9 +112,9 @@
           "score": 151.65,
           "pos": 8,
           "res": "LOSE",
-          "stake": 0.21,
+          "stake": 0.22,
           "ret": 0.0,
-          "bank_after": 20.74
+          "bank_after": 21.85
         },
         {
           "horse": "Fakir D'Oudairies",
@@ -128,9 +128,9 @@
           "score": 137.64,
           "pos": 6,
           "res": "LOSE",
-          "stake": 0.21,
+          "stake": 0.22,
           "ret": 0.0,
-          "bank_after": 20.53
+          "bank_after": 21.63
         }
       ]
     },
@@ -151,9 +151,9 @@
           "score": 93.0,
           "pos": 2,
           "res": "PLACE",
-          "stake": 0.41,
+          "stake": 0.43,
           "ret": 0.0,
-          "bank_after": 20.12
+          "bank_after": 21.2
         }
       ]
     },
@@ -173,9 +173,9 @@
           "score": 159.77,
           "pos": 6,
           "res": "LOSE",
-          "stake": 0.2,
+          "stake": 0.21,
           "ret": 0.0,
-          "bank_after": 19.92
+          "bank_after": 20.99
         }
       ]
     },
@@ -196,9 +196,9 @@
           "score": 118.75,
           "pos": 2,
           "res": "PLACE",
-          "stake": 0.4,
+          "stake": 0.42,
           "ret": 0.0,
-          "bank_after": 19.52
+          "bank_after": 20.57
         }
       ]
     },
@@ -219,9 +219,9 @@
           "score": 69.43,
           "pos": 1,
           "res": "WIN",
-          "stake": 0.39,
-          "ret": 1.17,
-          "bank_after": 20.3
+          "stake": 0.41,
+          "ret": 1.23,
+          "bank_after": 21.39
         }
       ]
     },
@@ -241,9 +241,9 @@
           "score": 159.71,
           "pos": 1,
           "res": "WIN",
-          "stake": 0.2,
-          "ret": 0.9,
-          "bank_after": 21.0
+          "stake": 0.21,
+          "ret": 0.94,
+          "bank_after": 22.12
         },
         {
           "horse": "Ragmans Corner",
@@ -257,9 +257,9 @@
           "score": 115.64,
           "pos": 3,
           "res": "PLACE",
-          "stake": 0.2,
+          "stake": 0.21,
           "ret": 0.0,
-          "bank_after": 20.8
+          "bank_after": 21.91
         }
       ]
     },
@@ -279,9 +279,9 @@
           "score": 133.75,
           "pos": 4,
           "res": "LOSE",
-          "stake": 0.21,
+          "stake": 0.22,
           "ret": 0.0,
-          "bank_after": 20.59
+          "bank_after": 21.69
         }
       ]
     },
@@ -289,6 +289,23 @@
       "time": "13:25",
       "meeting": "Lingfield",
       "picks": [
+        {
+          "horse": "Duke's Command",
+          "stars": 4,
+          "odds": "10/3",
+          "apps": [
+            "G",
+            "S"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 87.26,
+          "pos": 2,
+          "res": "PLACE",
+          "stake": 0.43,
+          "ret": 0.0,
+          "bank_after": 21.26
+        },
         {
           "horse": "Francesi",
           "stars": 1,
@@ -301,9 +318,9 @@
           "score": 151.0,
           "pos": 8,
           "res": "LOSE",
-          "stake": 0.21,
+          "stake": 0.22,
           "ret": 0.0,
-          "bank_after": 20.38
+          "bank_after": 21.04
         }
       ]
     },
@@ -324,9 +341,9 @@
           "score": 166.77,
           "pos": 2,
           "res": "PLACE",
-          "stake": 0.41,
+          "stake": 0.42,
           "ret": 0.0,
-          "bank_after": 19.97
+          "bank_after": 20.62
         }
       ]
     },
@@ -346,9 +363,9 @@
           "score": 180.1,
           "pos": 5,
           "res": "LOSE",
-          "stake": 0.2,
+          "stake": 0.21,
           "ret": 0.0,
-          "bank_after": 19.77
+          "bank_after": 20.41
         },
         {
           "horse": "Place De La Nation",
@@ -362,9 +379,9 @@
           "score": 164.75,
           "pos": 3,
           "res": "PLACE",
-          "stake": 0.2,
+          "stake": 0.21,
           "ret": 0.0,
-          "bank_after": 19.57
+          "bank_after": 20.2
         },
         {
           "horse": "Carrigmoornaspruce",
@@ -378,9 +395,9 @@
           "score": 129.1,
           "pos": 2,
           "res": "PLACE",
-          "stake": 0.2,
+          "stake": 0.21,
           "ret": 0.0,
-          "bank_after": 19.37
+          "bank_after": 19.99
         }
       ]
     },
@@ -400,9 +417,9 @@
           "score": 158.0,
           "pos": 0,
           "res": "LOSE",
-          "stake": 0.19,
+          "stake": 0.2,
           "ret": 0.0,
-          "bank_after": 19.18
+          "bank_after": 19.79
         },
         {
           "horse": "Watch The Weather",
@@ -416,9 +433,9 @@
           "score": 136.81,
           "pos": 3,
           "res": "PLACE",
-          "stake": 0.19,
+          "stake": 0.2,
           "ret": 0.0,
-          "bank_after": 18.99
+          "bank_after": 19.59
         },
         {
           "horse": "El Champo",
@@ -432,9 +449,9 @@
           "score": 113.0,
           "pos": 2,
           "res": "PLACE",
-          "stake": 0.19,
+          "stake": 0.2,
           "ret": 0.0,
-          "bank_after": 18.8
+          "bank_after": 19.39
         }
       ]
     },
@@ -455,9 +472,9 @@
           "score": 123.28999999999999,
           "pos": 3,
           "res": "PLACE",
-          "stake": 0.38,
+          "stake": 0.39,
           "ret": 0.0,
-          "bank_after": 18.42
+          "bank_after": 19.0
         }
       ]
     },
@@ -477,9 +494,9 @@
           "score": 139.15,
           "pos": 3,
           "res": "PLACE",
-          "stake": 0.18,
+          "stake": 0.19,
           "ret": 0.0,
-          "bank_after": 18.24
+          "bank_after": 18.81
         },
         {
           "horse": "He Knows Better",
@@ -494,9 +511,9 @@
           "score": 105.9,
           "pos": 4,
           "res": "LOSE",
-          "stake": 0.37,
+          "stake": 0.38,
           "ret": 0.0,
-          "bank_after": 17.87
+          "bank_after": 18.43
         }
       ]
     },
@@ -518,7 +535,7 @@
           "res": "LOSE",
           "stake": 0.18,
           "ret": 0.0,
-          "bank_after": 17.69
+          "bank_after": 18.25
         },
         {
           "horse": "Uzincso",
@@ -534,7 +551,7 @@
           "res": "PLACE",
           "stake": 0.18,
           "ret": 0.0,
-          "bank_after": 17.51
+          "bank_after": 18.07
         },
         {
           "horse": "Manton Road",
@@ -550,7 +567,7 @@
           "res": "WIN",
           "stake": 0.18,
           "ret": 0.81,
-          "bank_after": 18.14
+          "bank_after": 18.7
         }
       ]
     },
@@ -570,9 +587,9 @@
           "score": 327.77,
           "pos": 3,
           "res": "PLACE",
-          "stake": 0.18,
+          "stake": 0.19,
           "ret": 0.0,
-          "bank_after": 17.96
+          "bank_after": 18.51
         },
         {
           "horse": "Fact To File",
@@ -586,9 +603,9 @@
           "score": 193.76999999999998,
           "pos": 2,
           "res": "PLACE",
-          "stake": 0.18,
+          "stake": 0.19,
           "ret": 0.0,
-          "bank_after": 17.78
+          "bank_after": 18.32
         },
         {
           "horse": "Impaire Et Passe",
@@ -602,9 +619,9 @@
           "score": 184.75,
           "pos": 7,
           "res": "LOSE",
-          "stake": 0.18,
+          "stake": 0.19,
           "ret": 0.0,
-          "bank_after": 17.6
+          "bank_after": 18.13
         }
       ]
     },
@@ -626,7 +643,7 @@
           "res": "LOSE",
           "stake": 0.18,
           "ret": 0.0,
-          "bank_after": 17.42
+          "bank_after": 17.95
         },
         {
           "horse": "Noble Grace",
@@ -641,9 +658,9 @@
           "score": 87.68,
           "pos": 5,
           "res": "LOSE",
-          "stake": 0.35,
+          "stake": 0.36,
           "ret": 0.0,
-          "bank_after": 17.07
+          "bank_after": 17.59
         }
       ]
     },
@@ -664,9 +681,9 @@
           "score": 120.6,
           "pos": 1,
           "res": "WIN",
-          "stake": 0.34,
-          "ret": 0.75,
-          "bank_after": 17.48
+          "stake": 0.35,
+          "ret": 0.77,
+          "bank_after": 18.01
         },
         {
           "horse": "Doctor Grimwig",
@@ -681,9 +698,9 @@
           "score": 56.0,
           "pos": 6,
           "res": "LOSE",
-          "stake": 0.34,
+          "stake": 0.35,
           "ret": 0.0,
-          "bank_after": 17.14
+          "bank_after": 17.66
         }
       ]
     },
@@ -703,9 +720,9 @@
           "score": 158.26,
           "pos": 0,
           "res": "LOSE",
-          "stake": 0.17,
+          "stake": 0.18,
           "ret": 0.0,
-          "bank_after": 16.97
+          "bank_after": 17.48
         }
       ]
     },
@@ -727,7 +744,7 @@
           "res": "LOSE",
           "stake": 0.17,
           "ret": 0.0,
-          "bank_after": 16.8
+          "bank_after": 17.31
         },
         {
           "horse": "King Of The Greys",
@@ -742,9 +759,9 @@
           "score": 166.92000000000002,
           "pos": 10,
           "res": "LOSE",
-          "stake": 0.34,
+          "stake": 0.35,
           "ret": 0.0,
-          "bank_after": 16.46
+          "bank_after": 16.96
         },
         {
           "horse": "Big Debates",
@@ -760,26 +777,26 @@
           "res": "LOSE",
           "stake": 0.17,
           "ret": 0.0,
-          "bank_after": 16.29
+          "bank_after": 16.79
         }
       ]
     }
   ],
   "score": {
-    "bets": 39,
-    "settled": 39,
+    "bets": 40,
+    "settled": 40,
     "won": 4,
-    "placed": 14,
+    "placed": 15,
     "lost": 21,
     "pending": 0
   },
-  "staked": 9.82,
-  "returned": 3.63,
+  "staked": 10.65,
+  "returned": 3.75,
   "bank": {
-    "start": 22.48,
-    "end": 16.29,
-    "next_stake": 0.16,
+    "start": 23.69,
+    "end": 16.79,
+    "next_stake": 0.17,
     "season_start": 10.0,
-    "season_end": 5.5
+    "season_end": 7.19
   }
 }

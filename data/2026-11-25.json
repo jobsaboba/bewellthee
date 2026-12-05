@@ -1,6 +1,6 @@
 {
   "date": "2026-11-25",
-  "generated": "2026-12-05T05:35:02+00:00",
+  "generated": "2026-12-05T13:01:14+00:00",
   "races": [
     {
       "time": "12:16",
@@ -18,9 +18,9 @@
           "score": 185.53,
           "pos": 1,
           "res": "WIN",
-          "stake": 0.14,
-          "ret": 0.17,
-          "bank_after": 14.52
+          "stake": 0.15,
+          "ret": 0.18,
+          "bank_after": 15.46
         },
         {
           "horse": "Marie D'altalinara",
@@ -34,9 +34,9 @@
           "score": 141.64,
           "pos": 2,
           "res": "PLACE",
-          "stake": 0.14,
+          "stake": 0.15,
           "ret": 0.0,
-          "bank_after": 14.38
+          "bank_after": 15.31
         }
       ]
     },
@@ -57,9 +57,9 @@
           "score": 165.53,
           "pos": 1,
           "res": "WIN",
-          "stake": 0.29,
-          "ret": 0.76,
-          "bank_after": 14.85
+          "stake": 0.31,
+          "ret": 0.81,
+          "bank_after": 15.81
         }
       ]
     },
@@ -79,9 +79,9 @@
           "score": 108,
           "pos": 3,
           "res": "PLACE",
-          "stake": 0.15,
+          "stake": 0.16,
           "ret": 0.0,
-          "bank_after": 14.7
+          "bank_after": 15.65
         },
         {
           "horse": "Saint Argente",
@@ -96,9 +96,9 @@
           "score": 97.96000000000001,
           "pos": 2,
           "res": "PLACE",
-          "stake": 0.3,
+          "stake": 0.32,
           "ret": 0.0,
-          "bank_after": 14.4
+          "bank_after": 15.33
         }
       ]
     },
@@ -118,9 +118,9 @@
           "score": 167.27,
           "pos": 0,
           "res": "LOSE",
-          "stake": 0.14,
+          "stake": 0.15,
           "ret": 0.0,
-          "bank_after": 14.26
+          "bank_after": 15.18
         },
         {
           "horse": "In The Age",
@@ -134,9 +134,9 @@
           "score": 155.53,
           "pos": 2,
           "res": "PLACE",
-          "stake": 0.14,
+          "stake": 0.15,
           "ret": 0.0,
-          "bank_after": 14.12
+          "bank_after": 15.03
         },
         {
           "horse": "Jeteye",
@@ -151,9 +151,9 @@
           "score": 136.69,
           "pos": 1,
           "res": "WIN",
-          "stake": 0.29,
-          "ret": 1.16,
-          "bank_after": 14.99
+          "stake": 0.31,
+          "ret": 1.24,
+          "bank_after": 15.96
         }
       ]
     },
@@ -173,9 +173,9 @@
           "score": 194.53,
           "pos": 5,
           "res": "LOSE",
-          "stake": 0.15,
+          "stake": 0.16,
           "ret": 0.0,
-          "bank_after": 14.84
+          "bank_after": 15.8
         },
         {
           "horse": "Kefir D'oudairies",
@@ -189,9 +189,31 @@
           "score": 176.26999999999998,
           "pos": 1,
           "res": "WIN",
-          "stake": 0.15,
-          "ret": 0.38,
-          "bank_after": 15.07
+          "stake": 0.16,
+          "ret": 0.4,
+          "bank_after": 16.04
+        }
+      ]
+    },
+    {
+      "time": "14:01",
+      "meeting": "Dundalk",
+      "picks": [
+        {
+          "horse": "Collective Power",
+          "stars": 3,
+          "odds": "12/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 225.33,
+          "pos": 3,
+          "res": "PLACE",
+          "stake": 0.16,
+          "ret": 0.0,
+          "bank_after": 15.88
         }
       ]
     },
@@ -211,9 +233,9 @@
           "score": 123.14,
           "pos": 4,
           "res": "LOSE",
-          "stake": 0.15,
+          "stake": 0.16,
           "ret": 0.0,
-          "bank_after": 14.92
+          "bank_after": 15.72
         },
         {
           "horse": "Cawthorne Cracker",
@@ -227,9 +249,9 @@
           "score": 122.03999999999999,
           "pos": 6,
           "res": "LOSE",
-          "stake": 0.15,
+          "stake": 0.16,
           "ret": 0.0,
-          "bank_after": 14.77
+          "bank_after": 15.56
         }
       ]
     },
@@ -249,9 +271,9 @@
           "score": 140.53,
           "pos": 6,
           "res": "LOSE",
-          "stake": 0.15,
+          "stake": 0.16,
           "ret": 0.0,
-          "bank_after": 14.62
+          "bank_after": 15.4
         },
         {
           "horse": "Theatre Tom",
@@ -265,9 +287,9 @@
           "score": 140.27,
           "pos": 1,
           "res": "WIN",
-          "stake": 0.15,
-          "ret": 0.67,
-          "bank_after": 15.14
+          "stake": 0.16,
+          "ret": 0.72,
+          "bank_after": 15.96
         },
         {
           "horse": "Hay Max",
@@ -281,9 +303,9 @@
           "score": 138.32999999999998,
           "pos": 2,
           "res": "PLACE",
-          "stake": 0.15,
+          "stake": 0.16,
           "ret": 0.0,
-          "bank_after": 14.99
+          "bank_after": 15.8
         }
       ]
     },
@@ -304,9 +326,9 @@
           "score": 107.55,
           "pos": 3,
           "res": "PLACE",
-          "stake": 0.3,
+          "stake": 0.32,
           "ret": 0.0,
-          "bank_after": 14.69
+          "bank_after": 15.48
         },
         {
           "horse": "Always Happy",
@@ -321,9 +343,9 @@
           "score": 163.26999999999998,
           "pos": 1,
           "res": "WIN",
-          "stake": 0.3,
-          "ret": 1.5,
-          "bank_after": 15.89
+          "stake": 0.32,
+          "ret": 1.6,
+          "bank_after": 16.76
         },
         {
           "horse": "Triple Force",
@@ -337,9 +359,9 @@
           "score": 104.38,
           "pos": 0,
           "res": "LOSE",
-          "stake": 0.15,
+          "stake": 0.16,
           "ret": 0.0,
-          "bank_after": 15.74
+          "bank_after": 16.6
         }
       ]
     },
@@ -359,9 +381,9 @@
           "score": 114.0,
           "pos": 7,
           "res": "LOSE",
-          "stake": 0.16,
+          "stake": 0.17,
           "ret": 0.0,
-          "bank_after": 15.58
+          "bank_after": 16.43
         },
         {
           "horse": "Red Glory",
@@ -376,9 +398,9 @@
           "score": 110.0,
           "pos": 2,
           "res": "PLACE",
-          "stake": 0.31,
+          "stake": 0.33,
           "ret": 0.0,
-          "bank_after": 15.27
+          "bank_after": 16.1
         },
         {
           "horse": "Duke Otto",
@@ -392,9 +414,9 @@
           "score": 106.71000000000001,
           "pos": 13,
           "res": "LOSE",
-          "stake": 0.16,
+          "stake": 0.17,
           "ret": 0.0,
-          "bank_after": 15.11
+          "bank_after": 15.93
         }
       ]
     },
@@ -414,9 +436,9 @@
           "score": 185.53,
           "pos": 0,
           "res": "?",
-          "stake": 0.15,
+          "stake": 0.16,
           "ret": null,
-          "bank_after": 15.11
+          "bank_after": 15.93
         }
       ]
     },
@@ -437,9 +459,9 @@
           "score": 83.12,
           "pos": 0,
           "res": "LOSE",
-          "stake": 0.3,
+          "stake": 0.32,
           "ret": 0.0,
-          "bank_after": 14.81
+          "bank_after": 15.61
         }
       ]
     },
@@ -459,9 +481,9 @@
           "score": 105.0,
           "pos": 0,
           "res": "LOSE",
-          "stake": 0.15,
+          "stake": 0.16,
           "ret": 0.0,
-          "bank_after": 14.66
+          "bank_after": 15.45
         },
         {
           "horse": "Quavo",
@@ -476,9 +498,9 @@
           "score": 72.26,
           "pos": 4,
           "res": "LOSE",
-          "stake": 0.3,
+          "stake": 0.31,
           "ret": 0.0,
-          "bank_after": 14.36
+          "bank_after": 15.14
         }
       ]
     },
@@ -499,9 +521,9 @@
           "score": 148.69,
           "pos": 12,
           "res": "LOSE",
-          "stake": 0.29,
+          "stake": 0.3,
           "ret": 0.0,
-          "bank_after": 14.07
+          "bank_after": 14.84
         }
       ]
     },
@@ -522,9 +544,9 @@
           "score": 207.26999999999998,
           "pos": 6,
           "res": "LOSE",
-          "stake": 0.28,
+          "stake": 0.3,
           "ret": 0.0,
-          "bank_after": 13.79
+          "bank_after": 14.54
         },
         {
           "horse": "Lighting Thunder",
@@ -538,9 +560,9 @@
           "score": 137.0,
           "pos": 11,
           "res": "LOSE",
-          "stake": 0.14,
+          "stake": 0.15,
           "ret": 0.0,
-          "bank_after": 13.65
+          "bank_after": 14.39
         }
       ]
     },
@@ -562,25 +584,9 @@
           "score": 261.22,
           "pos": 12,
           "res": "LOSE",
-          "stake": 0.41,
+          "stake": 0.43,
           "ret": 0.0,
-          "bank_after": 13.24
-        },
-        {
-          "horse": "Chavajod",
-          "stars": 3,
-          "odds": "14/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 151.32999999999998,
-          "pos": 9,
-          "res": "LOSE",
-          "stake": 0.14,
-          "ret": 0.0,
-          "bank_after": 13.1
+          "bank_after": 13.96
         },
         {
           "horse": "May Night",
@@ -596,7 +602,7 @@
           "res": "LOSE",
           "stake": 0.14,
           "ret": 0.0,
-          "bank_after": 12.96
+          "bank_after": 13.82
         }
       ]
     },
@@ -618,9 +624,9 @@
           "score": 110.26,
           "pos": 0,
           "res": "LOSE",
-          "stake": 0.39,
+          "stake": 0.41,
           "ret": 0.0,
-          "bank_after": 12.57
+          "bank_after": 13.41
         }
       ]
     },
@@ -642,7 +648,7 @@
           "res": "WIN",
           "stake": 0.13,
           "ret": 1.43,
-          "bank_after": 13.87
+          "bank_after": 14.71
         },
         {
           "horse": "Yorkshire Glory",
@@ -658,7 +664,7 @@
           "res": "LOSE",
           "stake": 0.13,
           "ret": 0.0,
-          "bank_after": 13.74
+          "bank_after": 14.58
         },
         {
           "horse": "Massimo Blue",
@@ -674,7 +680,7 @@
           "res": "LOSE",
           "stake": 0.13,
           "ret": 0.0,
-          "bank_after": 13.61
+          "bank_after": 14.45
         }
       ]
     },
@@ -696,9 +702,9 @@
           "score": 170.22,
           "pos": 7,
           "res": "LOSE",
-          "stake": 0.41,
+          "stake": 0.43,
           "ret": 0.0,
-          "bank_after": 13.2
+          "bank_after": 14.02
         }
       ]
     },
@@ -718,9 +724,9 @@
           "score": 134.0,
           "pos": 2,
           "res": "PLACE",
-          "stake": 0.13,
+          "stake": 0.14,
           "ret": 0.0,
-          "bank_after": 13.07
+          "bank_after": 13.88
         }
       ]
     },
@@ -742,9 +748,9 @@
           "score": 192.26,
           "pos": 1,
           "res": "WIN",
-          "stake": 0.39,
-          "ret": 0.88,
-          "bank_after": 13.56
+          "stake": 0.42,
+          "ret": 0.94,
+          "bank_after": 14.4
         }
       ]
     },
@@ -766,7 +772,7 @@
           "res": "LOSE",
           "stake": 0.14,
           "ret": 0.0,
-          "bank_after": 13.42
+          "bank_after": 14.26
         },
         {
           "horse": "Henery Hawk",
@@ -782,7 +788,7 @@
           "res": "LOSE",
           "stake": 0.14,
           "ret": 0.0,
-          "bank_after": 13.28
+          "bank_after": 14.12
         }
       ]
     },
@@ -802,9 +808,9 @@
           "score": 108.11,
           "pos": 2,
           "res": "PLACE",
-          "stake": 0.13,
+          "stake": 0.14,
           "ret": 0.0,
-          "bank_after": 13.15
+          "bank_after": 13.98
         }
       ]
     },
@@ -825,9 +831,9 @@
           "score": 147.7,
           "pos": 1,
           "res": "WIN",
-          "stake": 0.26,
-          "ret": 1.3,
-          "bank_after": 14.19
+          "stake": 0.28,
+          "ret": 1.4,
+          "bank_after": 15.1
         },
         {
           "horse": "Diligent Henry",
@@ -841,9 +847,31 @@
           "score": 115.0,
           "pos": 2,
           "res": "PLACE",
-          "stake": 0.13,
+          "stake": 0.14,
           "ret": 0.0,
-          "bank_after": 14.06
+          "bank_after": 14.96
+        }
+      ]
+    },
+    {
+      "time": "18:30",
+      "meeting": "Newcastle",
+      "picks": [
+        {
+          "horse": "Yaahobby",
+          "stars": 3,
+          "odds": "14/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 178.0,
+          "pos": 7,
+          "res": "LOSE",
+          "stake": 0.15,
+          "ret": 0.0,
+          "bank_after": 14.81
         }
       ]
     },
@@ -864,9 +892,9 @@
           "score": 249.26,
           "pos": 2,
           "res": "PLACE",
-          "stake": 0.28,
+          "stake": 0.3,
           "ret": 0.0,
-          "bank_after": 13.78
+          "bank_after": 14.51
         },
         {
           "horse": "Constitution Hill",
@@ -880,9 +908,9 @@
           "score": 243.53,
           "pos": 4,
           "res": "LOSE",
-          "stake": 0.14,
+          "stake": 0.15,
           "ret": 0.0,
-          "bank_after": 13.64
+          "bank_after": 14.36
         }
       ]
     },
@@ -890,22 +918,6 @@
       "time": "19:30",
       "meeting": "Kempton",
       "picks": [
-        {
-          "horse": "King's Code",
-          "stars": 4,
-          "odds": "33/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 202.36,
-          "pos": 9,
-          "res": "LOSE",
-          "stake": 0.14,
-          "ret": 0.0,
-          "bank_after": 13.5
-        },
         {
           "horse": "Haku",
           "stars": 2,
@@ -920,7 +932,7 @@
           "res": "LOSE",
           "stake": 0.14,
           "ret": 0.0,
-          "bank_after": 13.36
+          "bank_after": 14.22
         },
         {
           "horse": "Paradias",
@@ -936,7 +948,7 @@
           "res": "LOSE",
           "stake": 0.14,
           "ret": 0.0,
-          "bank_after": 13.22
+          "bank_after": 14.08
         }
       ]
     },
@@ -956,9 +968,9 @@
           "score": 109.26,
           "pos": 1,
           "res": "WIN",
-          "stake": 0.13,
-          "ret": 0.65,
-          "bank_after": 13.74
+          "stake": 0.14,
+          "ret": 0.7,
+          "bank_after": 14.64
         },
         {
           "horse": "Midnight Media",
@@ -972,9 +984,9 @@
           "score": 102.65,
           "pos": 4,
           "res": "LOSE",
-          "stake": 0.13,
+          "stake": 0.14,
           "ret": 0.0,
-          "bank_after": 13.61
+          "bank_after": 14.5
         }
       ]
     },
@@ -987,17 +999,16 @@
           "stars": 4,
           "odds": "10/3",
           "apps": [
-            "G",
-            "S"
+            "G"
           ],
-          "napps": 2,
-          "reason": "medal",
+          "napps": 1,
+          "reason": "banker ≥100",
           "score": 326.26,
           "pos": 1,
           "res": "WIN",
-          "stake": 0.27,
-          "ret": 1.17,
-          "bank_after": 14.51
+          "stake": 0.14,
+          "ret": 0.61,
+          "bank_after": 14.97
         },
         {
           "horse": "Billy Mill",
@@ -1013,7 +1024,7 @@
           "res": "LOSE",
           "stake": 0.14,
           "ret": 0.0,
-          "bank_after": 14.37
+          "bank_after": 14.83
         },
         {
           "horse": "Arctician",
@@ -1029,7 +1040,7 @@
           "res": "PLACE",
           "stake": 0.14,
           "ret": 0.0,
-          "bank_after": 14.23
+          "bank_after": 14.69
         }
       ]
     }
@@ -1038,17 +1049,17 @@
     "bets": 53,
     "settled": 52,
     "won": 11,
-    "placed": 12,
-    "lost": 29,
+    "placed": 13,
+    "lost": 28,
     "pending": 1
   },
-  "staked": 10.33,
-  "returned": 10.07,
+  "staked": 10.77,
+  "returned": 10.03,
   "bank": {
-    "start": 14.49,
-    "end": 14.23,
-    "next_stake": 0.14,
+    "start": 15.43,
+    "end": 14.69,
+    "next_stake": 0.15,
     "season_start": 10.0,
-    "season_end": 5.5
+    "season_end": 7.19
   }
 }

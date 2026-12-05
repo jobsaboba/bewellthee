@@ -1,6 +1,6 @@
 {
   "date": "2026-11-06",
-  "generated": "2026-12-05T05:35:02+00:00",
+  "generated": "2026-12-05T13:01:14+00:00",
   "races": [
     {
       "time": "12:50",
@@ -162,17 +162,17 @@
       "meeting": "Newcastle",
       "picks": [
         {
-          "horse": "Jenever",
-          "stars": 4,
-          "odds": "7/2",
+          "horse": "Lion's House",
+          "stars": 3,
+          "odds": "11/2",
           "apps": [
             "G",
             "S"
           ],
           "napps": 2,
           "reason": "medal",
-          "score": 57,
-          "pos": 9,
+          "score": 39,
+          "pos": 4,
           "res": "LOSE",
           "stake": 1.1,
           "ret": 0.0,
@@ -249,23 +249,6 @@
       "meeting": "Dundalk",
       "picks": [
         {
-          "horse": "Autocrat",
-          "stars": 3,
-          "odds": "9/1",
-          "apps": [
-            "G",
-            "S"
-          ],
-          "napps": 2,
-          "reason": "medal",
-          "score": 30,
-          "pos": 5,
-          "res": "LOSE",
-          "stake": 1.19,
-          "ret": 0.0,
-          "bank_after": 58.45
-        },
-        {
           "horse": "Soaring Sun",
           "stars": 5,
           "odds": "9/4",
@@ -280,7 +263,7 @@
           "res": "LOSE",
           "stake": 1.19,
           "ret": 0.0,
-          "bank_after": 57.26
+          "bank_after": 58.45
         }
       ]
     },
@@ -301,9 +284,9 @@
           "score": 33,
           "pos": 5,
           "res": "LOSE",
-          "stake": 1.15,
+          "stake": 1.17,
           "ret": 0.0,
-          "bank_after": 56.11
+          "bank_after": 57.28
         }
       ]
     },
@@ -324,9 +307,9 @@
           "score": 46,
           "pos": 6,
           "res": "LOSE",
-          "stake": 1.12,
+          "stake": 1.15,
           "ret": 0.0,
-          "bank_after": 54.99
+          "bank_after": 56.13
         }
       ]
     },
@@ -347,7 +330,24 @@
           "score": 33,
           "pos": 4,
           "res": "LOSE",
-          "stake": 1.1,
+          "stake": 1.12,
+          "ret": 0.0,
+          "bank_after": 55.01
+        },
+        {
+          "horse": "Sugar Baby",
+          "stars": 2,
+          "odds": "10/1",
+          "apps": [
+            "G",
+            "S"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 35,
+          "pos": 6,
+          "res": "LOSE",
+          "stake": 1.12,
           "ret": 0.0,
           "bank_after": 53.89
         }
@@ -392,6 +392,6 @@
     "end": 52.81,
     "next_stake": 0.53,
     "season_start": 10.0,
-    "season_end": 5.5
+    "season_end": 7.19
   }
 }
