@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T18:01:17+00:00",
+  "generated": "2026-12-05T18:31:14+00:00",
   "races": [
     {
       "time": "11:31",
@@ -976,7 +976,7 @@
           "napps": 2,
           "reason": "medal",
           "score": 112.0,
-          "pos": 0,
+          "pos": 4,
           "res": "LOSE",
           "stake": 0.13,
           "ret": 0.0,
@@ -1000,10 +1000,10 @@
           "reason": "medal",
           "score": 86.09,
           "pos": 0,
-          "res": null,
+          "res": "PLACE",
           "stake": 0.13,
-          "ret": null,
-          "bank_after": 6.4
+          "ret": 0.0,
+          "bank_after": 6.27
         },
         {
           "horse": "King's Crown",
@@ -1015,11 +1015,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 200.89,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.06,
-          "ret": null,
-          "bank_after": 6.4
+          "ret": 0.0,
+          "bank_after": 6.21
         }
       ]
     },
@@ -1040,9 +1040,9 @@
           "score": 129.0,
           "pos": 0,
           "res": null,
-          "stake": 0.13,
+          "stake": 0.12,
           "ret": null,
-          "bank_after": 6.4
+          "bank_after": 6.21
         },
         {
           "horse": "Tomorrow Day",
@@ -1058,7 +1058,7 @@
           "res": null,
           "stake": 0.06,
           "ret": null,
-          "bank_after": 6.4
+          "bank_after": 6.21
         }
       ]
     },
@@ -1080,7 +1080,7 @@
           "res": null,
           "stake": 0.06,
           "ret": null,
-          "bank_after": 6.4
+          "bank_after": 6.21
         },
         {
           "horse": "King Of War",
@@ -1096,26 +1096,26 @@
           "res": null,
           "stake": 0.06,
           "ret": null,
-          "bank_after": 6.4
+          "bank_after": 6.21
         }
       ]
     }
   ],
   "score": {
     "bets": 57,
-    "settled": 51,
+    "settled": 53,
     "won": 8,
-    "placed": 12,
-    "lost": 31,
-    "pending": 6
+    "placed": 13,
+    "lost": 32,
+    "pending": 4
   },
-  "staked": 4.12,
+  "staked": 4.31,
   "returned": 3.22,
   "bank": {
     "start": 7.3,
-    "end": 6.4,
+    "end": 6.21,
     "next_stake": 0.06,
     "season_start": 10.0,
-    "season_end": 6.4
+    "season_end": 6.21
   }
 }
