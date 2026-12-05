@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T18:31:14+00:00",
+  "generated": "2026-12-05T19:01:17+00:00",
   "races": [
     {
       "time": "11:31",
@@ -999,7 +999,7 @@
           "napps": 2,
           "reason": "medal",
           "score": 86.09,
-          "pos": 0,
+          "pos": 2,
           "res": "PLACE",
           "stake": 0.13,
           "ret": 0.0,
@@ -1039,10 +1039,10 @@
           "reason": "medal",
           "score": 129.0,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.12,
-          "ret": null,
-          "bank_after": 6.21
+          "ret": 0.0,
+          "bank_after": 6.09
         },
         {
           "horse": "Tomorrow Day",
@@ -1054,11 +1054,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 179.0,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.06,
-          "ret": null,
-          "bank_after": 6.21
+          "ret": 0.0,
+          "bank_after": 6.03
         }
       ]
     },
@@ -1080,7 +1080,7 @@
           "res": null,
           "stake": 0.06,
           "ret": null,
-          "bank_after": 6.21
+          "bank_after": 6.03
         },
         {
           "horse": "King Of War",
@@ -1096,26 +1096,26 @@
           "res": null,
           "stake": 0.06,
           "ret": null,
-          "bank_after": 6.21
+          "bank_after": 6.03
         }
       ]
     }
   ],
   "score": {
     "bets": 57,
-    "settled": 53,
+    "settled": 55,
     "won": 8,
-    "placed": 13,
-    "lost": 32,
-    "pending": 4
+    "placed": 14,
+    "lost": 33,
+    "pending": 2
   },
-  "staked": 4.31,
+  "staked": 4.49,
   "returned": 3.22,
   "bank": {
     "start": 7.3,
-    "end": 6.21,
+    "end": 6.03,
     "next_stake": 0.06,
     "season_start": 10.0,
-    "season_end": 6.21
+    "season_end": 6.03
   }
 }
