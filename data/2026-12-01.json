@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated": "2026-12-05T17:01:15+00:00",
+  "generated": "2026-12-05T17:31:10+00:00",
   "races": [
     {
       "time": "12:10",
@@ -748,6 +748,6 @@
     "end": 8.55,
     "next_stake": 0.09,
     "season_start": 10.0,
-    "season_end": 6.74
+    "season_end": 6.53
   }
 }
