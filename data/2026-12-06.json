@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated": "2026-12-06T15:00:49+00:00",
+  "generated": "2026-12-06T15:31:03+00:00",
   "races": [
     {
       "time": "12:05",
@@ -370,11 +370,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 143.0,
-          "pos": 0,
-          "res": null,
+          "pos": 16,
+          "res": "LOSE",
           "stake": 0.06,
-          "ret": null,
-          "bank_after": 5.87
+          "ret": 0.0,
+          "bank_after": 5.81
         },
         {
           "horse": "Ellaat",
@@ -386,11 +386,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 129,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "PLACE",
           "stake": 0.06,
-          "ret": null,
-          "bank_after": 5.87
+          "ret": 0.0,
+          "bank_after": 5.75
         },
         {
           "horse": "Happy Dreams",
@@ -402,11 +402,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 108.76,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.06,
-          "ret": null,
-          "bank_after": 5.87
+          "ret": 0.0,
+          "bank_after": 5.69
         }
       ]
     },
@@ -424,11 +424,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 185.19,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.06,
-          "ret": null,
-          "bank_after": 5.87
+          "ret": 0.0,
+          "bank_after": 5.63
         },
         {
           "horse": "Traprain Law",
@@ -440,11 +440,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 129.0,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.06,
-          "ret": null,
-          "bank_after": 5.87
+          "ret": 0.0,
+          "bank_after": 5.57
         },
         {
           "horse": "Hold The Serve",
@@ -456,11 +456,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 121.25,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.06,
-          "ret": null,
-          "bank_after": 5.87
+          "ret": 0.0,
+          "bank_after": 5.51
         }
       ]
     },
@@ -482,7 +482,7 @@
           "res": null,
           "stake": 0.06,
           "ret": null,
-          "bank_after": 5.87
+          "bank_after": 5.51
         },
         {
           "horse": "Newbridge",
@@ -498,26 +498,26 @@
           "res": null,
           "stake": 0.06,
           "ret": null,
-          "bank_after": 5.87
+          "bank_after": 5.51
         }
       ]
     }
   ],
   "score": {
     "bets": 26,
-    "settled": 18,
+    "settled": 24,
     "won": 3,
-    "placed": 6,
-    "lost": 9,
-    "pending": 8
+    "placed": 8,
+    "lost": 13,
+    "pending": 2
   },
-  "staked": 1.34,
+  "staked": 1.7,
   "returned": 1.3,
   "bank": {
     "start": 5.91,
-    "end": 5.87,
+    "end": 5.51,
     "next_stake": 0.06,
     "season_start": 10.0,
-    "season_end": 5.87
+    "season_end": 5.51
   }
 }
