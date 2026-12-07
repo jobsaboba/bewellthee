@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated": "2026-12-07T14:31:14+00:00",
+  "generated": "2026-12-07T15:01:15+00:00",
   "races": [
     {
       "time": "12:25",
@@ -225,10 +225,10 @@
           "reason": "medal",
           "score": 216.29,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.1,
-          "ret": null,
-          "bank_after": 5.15
+          "ret": 0.0,
+          "bank_after": 5.05
         },
         {
           "horse": "Nordic Glory",
@@ -240,11 +240,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 199.14,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.05,
-          "ret": null,
-          "bank_after": 5.15
+          "ret": 0.0,
+          "bank_after": 5.0
         }
       ]
     },
@@ -262,11 +262,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 124.18,
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.05,
-          "ret": null,
-          "bank_after": 5.15
+          "ret": 0.0,
+          "bank_after": 4.95
         }
       ]
     },
@@ -288,7 +288,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         },
         {
           "horse": "Jolie Baie",
@@ -304,7 +304,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         }
       ]
     },
@@ -326,7 +326,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         },
         {
           "horse": "Watcha Snoop",
@@ -342,7 +342,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         }
       ]
     },
@@ -364,7 +364,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         },
         {
           "horse": "Forever Sam",
@@ -380,7 +380,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         }
       ]
     },
@@ -403,7 +403,7 @@
           "res": null,
           "stake": 0.1,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         }
       ]
     },
@@ -426,7 +426,7 @@
           "res": null,
           "stake": 0.1,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         }
       ]
     },
@@ -448,7 +448,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         },
         {
           "horse": "Bold Suitor",
@@ -464,7 +464,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         }
       ]
     },
@@ -486,7 +486,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         },
         {
           "horse": "Manxman",
@@ -503,7 +503,7 @@
           "res": null,
           "stake": 0.1,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         },
         {
           "horse": "Sax Appeal",
@@ -519,7 +519,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         }
       ]
     },
@@ -542,7 +542,7 @@
           "res": null,
           "stake": 0.1,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         },
         {
           "horse": "Desert Falcon",
@@ -558,7 +558,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         },
         {
           "horse": "Makerstoun",
@@ -574,7 +574,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         }
       ]
     },
@@ -597,7 +597,7 @@
           "res": null,
           "stake": 0.1,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         },
         {
           "horse": "Karakula Dancer",
@@ -613,26 +613,26 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 5.15
+          "bank_after": 4.95
         }
       ]
     }
   ],
   "score": {
     "bets": 31,
-    "settled": 9,
+    "settled": 12,
     "won": 2,
     "placed": 1,
-    "lost": 6,
-    "pending": 22
+    "lost": 9,
+    "pending": 19
   },
-  "staked": 0.74,
+  "staked": 0.94,
   "returned": 0.5,
   "bank": {
     "start": 5.39,
-    "end": 5.15,
+    "end": 4.95,
     "next_stake": 0.05,
     "season_start": 10.0,
-    "season_end": 5.15
+    "season_end": 4.95
   }
 }
