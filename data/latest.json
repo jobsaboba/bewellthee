@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T20:31:19+00:00",
+  "generated": "2026-12-08T21:01:16+00:00",
   "races": [
     {
       "time": "13:00",
@@ -611,11 +611,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 193.88,
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.03,
-          "ret": null,
-          "bank_after": 3.3
+          "ret": 0.0,
+          "bank_after": 3.27
         },
         {
           "horse": "Fiddlers Green",
@@ -627,30 +627,30 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 106.11,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.03,
-          "ret": null,
-          "bank_after": 3.3
+          "ret": 0.0,
+          "bank_after": 3.24
         }
       ]
     }
   ],
   "score": {
     "bets": 32,
-    "settled": 30,
+    "settled": 32,
     "won": 2,
     "placed": 4,
-    "lost": 24,
-    "pending": 2
+    "lost": 26,
+    "pending": 0
   },
-  "staked": 1.59,
+  "staked": 1.65,
   "returned": 0.8,
   "bank": {
     "start": 4.09,
-    "end": 3.3,
+    "end": 3.24,
     "next_stake": 0.03,
     "season_start": 10.0,
-    "season_end": 3.3
+    "season_end": 3.24
   }
 }
