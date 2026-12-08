@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T19:01:30+00:00",
+  "generated": "2026-12-08T19:31:16+00:00",
   "races": [
     {
       "time": "13:00",
@@ -477,10 +477,10 @@
           "reason": "3-app medal",
           "score": 114.41,
           "pos": 0,
-          "res": null,
+          "res": "WIN",
           "stake": 0.1,
-          "ret": null,
-          "bank_after": 3.28
+          "ret": 0.5,
+          "bank_after": 3.68
         },
         {
           "horse": "Ridger",
@@ -492,11 +492,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 116.33,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.03,
-          "ret": null,
-          "bank_after": 3.28
+          "ret": 0.0,
+          "bank_after": 3.65
         }
       ]
     },
@@ -519,7 +519,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 3.28
+          "bank_after": 3.65
         },
         {
           "horse": "He's A Gentleman",
@@ -536,7 +536,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 3.28
+          "bank_after": 3.65
         },
         {
           "horse": "Cosmos Raj",
@@ -553,7 +553,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 3.28
+          "bank_after": 3.65
         }
       ]
     },
@@ -576,7 +576,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 3.28
+          "bank_after": 3.65
         },
         {
           "horse": "Rosenpur",
@@ -593,7 +593,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 3.28
+          "bank_after": 3.65
         }
       ]
     },
@@ -613,9 +613,9 @@
           "score": 193.88,
           "pos": 0,
           "res": null,
-          "stake": 0.03,
+          "stake": 0.04,
           "ret": null,
-          "bank_after": 3.28
+          "bank_after": 3.65
         },
         {
           "horse": "Fiddlers Green",
@@ -629,28 +629,28 @@
           "score": 106.11,
           "pos": 0,
           "res": null,
-          "stake": 0.03,
+          "stake": 0.04,
           "ret": null,
-          "bank_after": 3.28
+          "bank_after": 3.65
         }
       ]
     }
   ],
   "score": {
     "bets": 32,
-    "settled": 23,
-    "won": 1,
-    "placed": 3,
+    "settled": 25,
+    "won": 2,
+    "placed": 4,
     "lost": 19,
-    "pending": 9
+    "pending": 7
   },
-  "staked": 1.11,
-  "returned": 0.3,
+  "staked": 1.24,
+  "returned": 0.8,
   "bank": {
     "start": 4.09,
-    "end": 3.28,
-    "next_stake": 0.03,
+    "end": 3.65,
+    "next_stake": 0.04,
     "season_start": 10.0,
-    "season_end": 3.28
+    "season_end": 3.65
   }
 }
