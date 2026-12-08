@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T13:01:18+00:00",
+  "generated": "2026-12-08T13:31:29+00:00",
   "races": [
     {
       "time": "13:00",
@@ -16,11 +16,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 117.82,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 4.09
+          "ret": 0.0,
+          "bank_after": 4.05
         }
       ]
     },
@@ -38,11 +38,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 145.0,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 4.09
+          "ret": 0.0,
+          "bank_after": 4.01
         },
         {
           "horse": "Amaysmont",
@@ -55,10 +55,10 @@
           "reason": "banker ≥100",
           "score": 145.0,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 4.09
+          "ret": 0.0,
+          "bank_after": 3.97
         }
       ]
     },
@@ -81,7 +81,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         }
       ]
     },
@@ -104,7 +104,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         },
         {
           "horse": "Opal Storm",
@@ -120,7 +120,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         }
       ]
     },
@@ -142,7 +142,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         }
       ]
     },
@@ -164,7 +164,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         },
         {
           "horse": "Lawmans Blis",
@@ -180,7 +180,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         }
       ]
     },
@@ -204,7 +204,7 @@
           "res": null,
           "stake": 0.12,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         },
         {
           "horse": "Hitched",
@@ -220,7 +220,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         },
         {
           "horse": "Chalk Mountain",
@@ -236,7 +236,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         }
       ]
     },
@@ -258,7 +258,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         }
       ]
     },
@@ -280,7 +280,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         }
       ]
     },
@@ -302,7 +302,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         }
       ]
     },
@@ -324,7 +324,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         },
         {
           "horse": "Savannah Smiles",
@@ -340,7 +340,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         },
         {
           "horse": "Punchbowl Flyer",
@@ -356,7 +356,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         }
       ]
     },
@@ -379,7 +379,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         }
       ]
     },
@@ -401,7 +401,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         },
         {
           "horse": "Holbache",
@@ -417,7 +417,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         },
         {
           "horse": "Rye",
@@ -433,7 +433,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         }
       ]
     },
@@ -456,7 +456,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         }
       ]
     },
@@ -480,7 +480,7 @@
           "res": null,
           "stake": 0.12,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         },
         {
           "horse": "Ridger",
@@ -496,7 +496,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         }
       ]
     },
@@ -519,7 +519,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         },
         {
           "horse": "He's A Gentleman",
@@ -536,7 +536,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         },
         {
           "horse": "Cosmos Raj",
@@ -553,7 +553,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         }
       ]
     },
@@ -576,7 +576,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         },
         {
           "horse": "Rosenpur",
@@ -593,7 +593,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         }
       ]
     },
@@ -616,7 +616,7 @@
           "res": null,
           "stake": 0.08,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         },
         {
           "horse": "Sea Of Charm",
@@ -632,7 +632,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         },
         {
           "horse": "Fiddlers Green",
@@ -648,26 +648,26 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 4.09
+          "bank_after": 3.97
         }
       ]
     }
   ],
   "score": {
     "bets": 33,
-    "settled": 0,
+    "settled": 3,
     "won": 0,
-    "placed": 0,
-    "lost": 0,
-    "pending": 33
+    "placed": 1,
+    "lost": 2,
+    "pending": 30
   },
-  "staked": 0,
-  "returned": 0,
+  "staked": 0.12,
+  "returned": 0.0,
   "bank": {
     "start": 4.09,
-    "end": 4.09,
+    "end": 3.97,
     "next_stake": 0.04,
     "season_start": 10.0,
-    "season_end": 4.09
+    "season_end": 3.97
   }
 }
