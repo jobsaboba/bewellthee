@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T19:32:23+00:00",
+  "generated": "2026-12-09T20:01:41+00:00",
   "races": [
     {
       "time": "12:01",
@@ -819,11 +819,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 139.0,
-          "pos": 0,
-          "res": null,
+          "pos": 11,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.31
+          "ret": 0.0,
+          "bank_after": 2.29
         },
         {
           "horse": "Boatswain",
@@ -836,11 +836,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 127.81,
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.05,
-          "ret": null,
-          "bank_after": 2.31
+          "ret": 0.0,
+          "bank_after": 2.24
         }
       ]
     },
@@ -861,9 +861,9 @@
           "score": null,
           "pos": 0,
           "res": "NR",
-          "stake": 0.05,
-          "ret": 0.05,
-          "bank_after": 2.31
+          "stake": 0.04,
+          "ret": 0.04,
+          "bank_after": 2.24
         },
         {
           "horse": "Jackabi",
@@ -879,7 +879,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.31
+          "bank_after": 2.24
         },
         {
           "horse": "Silky Robin",
@@ -895,7 +895,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.31
+          "bank_after": 2.24
         }
       ]
     },
@@ -916,9 +916,9 @@
           "score": 126.58,
           "pos": 0,
           "res": null,
-          "stake": 0.05,
+          "stake": 0.04,
           "ret": null,
-          "bank_after": 2.31
+          "bank_after": 2.24
         },
         {
           "horse": "My Boy Harry",
@@ -934,7 +934,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.31
+          "bank_after": 2.24
         },
         {
           "horse": "Enough Already",
@@ -950,26 +950,26 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.31
+          "bank_after": 2.24
         }
       ]
     }
   ],
   "score": {
     "bets": 48,
-    "settled": 40,
+    "settled": 42,
     "won": 4,
     "placed": 15,
-    "lost": 21,
-    "pending": 8
+    "lost": 23,
+    "pending": 6
   },
-  "staked": 1.81,
+  "staked": 1.88,
   "returned": 0.88,
   "bank": {
     "start": 3.24,
-    "end": 2.31,
+    "end": 2.24,
     "next_stake": 0.02,
     "season_start": 10.0,
-    "season_end": 2.31
+    "season_end": 2.24
   }
 }
