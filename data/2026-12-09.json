@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T20:31:49+00:00",
+  "generated": "2026-12-09T21:01:39+00:00",
   "races": [
     {
       "time": "12:01",
@@ -915,10 +915,10 @@
           "reason": "medal",
           "score": 126.58,
           "pos": 0,
-          "res": null,
+          "res": "PLACE",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 2.2
+          "ret": 0.0,
+          "bank_after": 2.16
         },
         {
           "horse": "My Boy Harry",
@@ -930,11 +930,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 224.82,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.2
+          "ret": 0.0,
+          "bank_after": 2.14
         },
         {
           "horse": "Enough Already",
@@ -946,30 +946,30 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 130.11,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.2
+          "ret": 0.0,
+          "bank_after": 2.12
         }
       ]
     }
   ],
   "score": {
     "bets": 48,
-    "settled": 44,
+    "settled": 47,
     "won": 4,
-    "placed": 15,
-    "lost": 25,
-    "pending": 4
+    "placed": 16,
+    "lost": 27,
+    "pending": 1
   },
-  "staked": 1.92,
+  "staked": 2.0,
   "returned": 0.88,
   "bank": {
     "start": 3.24,
-    "end": 2.2,
+    "end": 2.12,
     "next_stake": 0.02,
     "season_start": 10.0,
-    "season_end": 2.2
+    "season_end": 2.12
   }
 }
