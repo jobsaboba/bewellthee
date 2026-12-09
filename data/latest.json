@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T17:31:51+00:00",
+  "generated": "2026-12-09T18:01:50+00:00",
   "races": [
     {
       "time": "12:01",
@@ -618,10 +618,10 @@
           "reason": "3-app medal",
           "score": 133.57999999999998,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.08,
-          "ret": null,
-          "bank_after": 2.53
+          "ret": 0.0,
+          "bank_after": 2.45
         },
         {
           "horse": "Superstorm",
@@ -633,11 +633,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 186.82,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.03,
-          "ret": null,
-          "bank_after": 2.53
+          "ret": 0.0,
+          "bank_after": 2.42
         },
         {
           "horse": "Whiteley Way",
@@ -649,11 +649,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 103.65,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.03,
-          "ret": null,
-          "bank_after": 2.53
+          "ret": 0.0,
+          "bank_after": 2.39
         }
       ]
     },
@@ -673,11 +673,11 @@
           "napps": 3,
           "reason": "3-app medal",
           "score": 153.0,
-          "pos": 0,
-          "res": null,
-          "stake": 0.08,
-          "ret": null,
-          "bank_after": 2.53
+          "pos": 4,
+          "res": "LOSE",
+          "stake": 0.07,
+          "ret": 0.0,
+          "bank_after": 2.32
         }
       ]
     },
@@ -697,9 +697,9 @@
           "score": 111.0,
           "pos": 0,
           "res": null,
-          "stake": 0.03,
+          "stake": 0.02,
           "ret": null,
-          "bank_after": 2.53
+          "bank_after": 2.32
         }
       ]
     },
@@ -721,9 +721,9 @@
           "score": 204.57999999999998,
           "pos": 0,
           "res": null,
-          "stake": 0.08,
+          "stake": 0.07,
           "ret": null,
-          "bank_after": 2.53
+          "bank_after": 2.32
         }
       ]
     },
@@ -743,9 +743,9 @@
           "score": 109.5,
           "pos": 0,
           "res": null,
-          "stake": 0.03,
+          "stake": 0.02,
           "ret": null,
-          "bank_after": 2.53
+          "bank_after": 2.32
         }
       ]
     },
@@ -768,7 +768,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 2.53
+          "bank_after": 2.32
         },
         {
           "horse": "Tyrrhenian Sea",
@@ -785,7 +785,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 2.53
+          "bank_after": 2.32
         },
         {
           "horse": "The Lost King",
@@ -799,9 +799,9 @@
           "score": 163.65,
           "pos": 0,
           "res": null,
-          "stake": 0.03,
+          "stake": 0.02,
           "ret": null,
-          "bank_after": 2.53
+          "bank_after": 2.32
         }
       ]
     },
@@ -821,9 +821,9 @@
           "score": 139.0,
           "pos": 0,
           "res": null,
-          "stake": 0.03,
+          "stake": 0.02,
           "ret": null,
-          "bank_after": 2.53
+          "bank_after": 2.32
         },
         {
           "horse": "Boatswain",
@@ -840,7 +840,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 2.53
+          "bank_after": 2.32
         }
       ]
     },
@@ -863,7 +863,7 @@
           "res": "NR",
           "stake": 0.05,
           "ret": 0.05,
-          "bank_after": 2.53
+          "bank_after": 2.32
         },
         {
           "horse": "Jackabi",
@@ -877,9 +877,9 @@
           "score": 156.0,
           "pos": 0,
           "res": null,
-          "stake": 0.03,
+          "stake": 0.02,
           "ret": null,
-          "bank_after": 2.53
+          "bank_after": 2.32
         },
         {
           "horse": "Silky Robin",
@@ -893,9 +893,9 @@
           "score": 137.26999999999998,
           "pos": 0,
           "res": null,
-          "stake": 0.03,
+          "stake": 0.02,
           "ret": null,
-          "bank_after": 2.53
+          "bank_after": 2.32
         }
       ]
     },
@@ -918,7 +918,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 2.53
+          "bank_after": 2.32
         },
         {
           "horse": "My Boy Harry",
@@ -932,9 +932,9 @@
           "score": 224.82,
           "pos": 0,
           "res": null,
-          "stake": 0.03,
+          "stake": 0.02,
           "ret": null,
-          "bank_after": 2.53
+          "bank_after": 2.32
         },
         {
           "horse": "Enough Already",
@@ -948,28 +948,28 @@
           "score": 130.11,
           "pos": 0,
           "res": null,
-          "stake": 0.03,
+          "stake": 0.02,
           "ret": null,
-          "bank_after": 2.53
+          "bank_after": 2.32
         }
       ]
     }
   ],
   "score": {
     "bets": 48,
-    "settled": 30,
+    "settled": 34,
     "won": 2,
-    "placed": 12,
-    "lost": 16,
-    "pending": 18
+    "placed": 13,
+    "lost": 19,
+    "pending": 14
   },
-  "staked": 1.37,
+  "staked": 1.58,
   "returned": 0.66,
   "bank": {
     "start": 3.24,
-    "end": 2.53,
-    "next_stake": 0.03,
+    "end": 2.32,
+    "next_stake": 0.02,
     "season_start": 10.0,
-    "season_end": 2.53
+    "season_end": 2.32
   }
 }
