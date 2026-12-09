@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T05:35:02+00:00",
+  "generated": "2026-12-09T13:01:22+00:00",
   "races": [
     {
       "time": "12:01",
@@ -16,11 +16,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 141.84,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.03,
-          "ret": null,
-          "bank_after": 3.24
+          "ret": 0.0,
+          "bank_after": 3.21
         },
         {
           "horse": "Lady Walk On Bye",
@@ -32,11 +32,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 132.22,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.03,
-          "ret": null,
-          "bank_after": 3.24
+          "ret": 0.0,
+          "bank_after": 3.18
         }
       ]
     },
@@ -55,11 +55,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 125.25999999999999,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.06,
-          "ret": null,
-          "bank_after": 3.24
+          "ret": 0.21,
+          "bank_after": 3.33
         },
         {
           "horse": "Orderly",
@@ -72,10 +72,10 @@
           "reason": "banker ≥100",
           "score": 106.22,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.03,
-          "ret": null,
-          "bank_after": 3.24
+          "ret": 0.0,
+          "bank_after": 3.3
         },
         {
           "horse": "Supreme Force",
@@ -88,10 +88,10 @@
           "napps": 2,
           "reason": "medal",
           "score": 79.42,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.06,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 3.24
         }
       ]
@@ -404,22 +404,6 @@
           "stake": 0.03,
           "ret": null,
           "bank_after": 3.24
-        },
-        {
-          "horse": "Storm Eric",
-          "stars": 3,
-          "odds": "14/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 112.53,
-          "pos": 0,
-          "res": null,
-          "stake": 0.03,
-          "ret": null,
-          "bank_after": 3.24
         }
       ]
     },
@@ -437,22 +421,6 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 138.22,
-          "pos": 0,
-          "res": null,
-          "stake": 0.03,
-          "ret": null,
-          "bank_after": 3.24
-        },
-        {
-          "horse": "Alidam",
-          "stars": 4,
-          "odds": "3/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 122.0,
           "pos": 0,
           "res": null,
           "stake": 0.03,
@@ -492,22 +460,6 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 136.03,
-          "pos": 0,
-          "res": null,
-          "stake": 0.03,
-          "ret": null,
-          "bank_after": 3.24
-        },
-        {
-          "horse": "Cancan In The Rain",
-          "stars": 5,
-          "odds": "10/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 107.0,
           "pos": 0,
           "res": null,
           "stake": 0.03,
@@ -874,23 +826,6 @@
           "bank_after": 3.24
         },
         {
-          "horse": "Zachary Hickes",
-          "stars": 3,
-          "odds": "5/1",
-          "apps": [
-            "G",
-            "J"
-          ],
-          "napps": 2,
-          "reason": "medal",
-          "score": 131.21,
-          "pos": 0,
-          "res": null,
-          "stake": 0.06,
-          "ret": null,
-          "bank_after": 3.24
-        },
-        {
           "horse": "Boatswain",
           "stars": 5,
           "odds": "4/1",
@@ -918,17 +853,16 @@
           "stars": 4,
           "odds": "7/2",
           "apps": [
-            "G",
             "J",
             "S"
           ],
-          "napps": 3,
-          "reason": "3-app medal",
-          "score": 129.8,
+          "napps": 2,
+          "reason": "medal",
+          "score": null,
           "pos": 0,
-          "res": null,
-          "stake": 0.1,
-          "ret": null,
+          "res": "NR",
+          "stake": 0.06,
+          "ret": 0.06,
           "bank_after": 3.24
         },
         {
@@ -1022,15 +956,15 @@
     }
   ],
   "score": {
-    "bets": 52,
-    "settled": 0,
-    "won": 0,
-    "placed": 0,
-    "lost": 0,
-    "pending": 52
+    "bets": 48,
+    "settled": 5,
+    "won": 1,
+    "placed": 3,
+    "lost": 1,
+    "pending": 43
   },
-  "staked": 0,
-  "returned": 0,
+  "staked": 0.21,
+  "returned": 0.21,
   "bank": {
     "start": 3.24,
     "end": 3.24,
