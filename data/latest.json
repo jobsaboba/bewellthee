@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T18:31:34+00:00",
+  "generated": "2026-12-10T19:01:43+00:00",
   "races": [
     {
       "time": "12:45",
@@ -303,11 +303,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 78.63,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 2.25
+          "ret": 0.0,
+          "bank_after": 2.21
         }
       ]
     },
@@ -329,7 +329,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.21
         },
         {
           "horse": "Super Hit",
@@ -345,7 +345,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.21
         },
         {
           "horse": "R P Mcmurphy",
@@ -362,7 +362,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.21
         }
       ]
     },
@@ -385,7 +385,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.21
         }
       ]
     },
@@ -408,7 +408,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.21
         },
         {
           "horse": "Asuka",
@@ -424,7 +424,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.21
         }
       ]
     },
@@ -447,7 +447,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.21
         },
         {
           "horse": "Thankuappreciate",
@@ -463,26 +463,26 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.21
         }
       ]
     }
   ],
   "score": {
     "bets": 23,
-    "settled": 14,
+    "settled": 15,
     "won": 3,
-    "placed": 1,
+    "placed": 2,
     "lost": 10,
-    "pending": 9
+    "pending": 8
   },
-  "staked": 0.44,
+  "staked": 0.48,
   "returned": 0.57,
   "bank": {
     "start": 2.12,
-    "end": 2.25,
+    "end": 2.21,
     "next_stake": 0.02,
     "season_start": 10.0,
-    "season_end": 2.25
+    "season_end": 2.21
   }
 }
