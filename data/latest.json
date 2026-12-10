@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T17:01:11+00:00",
+  "generated": "2026-12-10T17:31:18+00:00",
   "races": [
     {
       "time": "12:45",
@@ -263,11 +263,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 44.29,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 2.05
+          "ret": 0.0,
+          "bank_after": 2.01
         },
         {
           "horse": "Seathegulls",
@@ -280,11 +280,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 43.63,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 2.05
+          "ret": 0.28,
+          "bank_after": 2.25
         }
       ]
     },
@@ -307,7 +307,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.05
+          "bank_after": 2.25
         }
       ]
     },
@@ -329,7 +329,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.05
+          "bank_after": 2.25
         },
         {
           "horse": "Super Hit",
@@ -345,7 +345,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.05
+          "bank_after": 2.25
         },
         {
           "horse": "R P Mcmurphy",
@@ -362,7 +362,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.05
+          "bank_after": 2.25
         }
       ]
     },
@@ -385,7 +385,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.05
+          "bank_after": 2.25
         }
       ]
     },
@@ -408,7 +408,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.05
+          "bank_after": 2.25
         },
         {
           "horse": "Asuka",
@@ -424,7 +424,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.05
+          "bank_after": 2.25
         }
       ]
     },
@@ -447,7 +447,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.05
+          "bank_after": 2.25
         },
         {
           "horse": "Thankuappreciate",
@@ -463,26 +463,26 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.05
+          "bank_after": 2.25
         }
       ]
     }
   ],
   "score": {
     "bets": 23,
-    "settled": 12,
-    "won": 2,
+    "settled": 14,
+    "won": 3,
     "placed": 1,
-    "lost": 9,
-    "pending": 11
+    "lost": 10,
+    "pending": 9
   },
-  "staked": 0.36,
-  "returned": 0.29,
+  "staked": 0.44,
+  "returned": 0.57,
   "bank": {
     "start": 2.12,
-    "end": 2.05,
+    "end": 2.25,
     "next_stake": 0.02,
     "season_start": 10.0,
-    "season_end": 2.05
+    "season_end": 2.25
   }
 }
