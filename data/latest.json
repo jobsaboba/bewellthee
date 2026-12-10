@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T13:01:35+00:00",
+  "generated": "2026-12-10T13:31:27+00:00",
   "races": [
     {
       "time": "12:45",
@@ -57,11 +57,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 87.38,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 2.2
+          "ret": 0.0,
+          "bank_after": 2.16
         }
       ]
     },
@@ -81,10 +81,10 @@
           "reason": "medal",
           "score": 85.0,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 2.2
+          "ret": 0.0,
+          "bank_after": 2.12
         }
       ]
     },
@@ -107,7 +107,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         },
         {
           "horse": "El Gavilan",
@@ -123,7 +123,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         }
       ]
     },
@@ -145,7 +145,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         },
         {
           "horse": "Golden Maverick",
@@ -161,7 +161,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         }
       ]
     },
@@ -183,7 +183,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         }
       ]
     },
@@ -205,7 +205,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         },
         {
           "horse": "Geryville",
@@ -221,7 +221,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         }
       ]
     },
@@ -244,7 +244,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         }
       ]
     },
@@ -267,7 +267,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         },
         {
           "horse": "Seathegulls",
@@ -284,7 +284,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         }
       ]
     },
@@ -307,7 +307,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         }
       ]
     },
@@ -329,7 +329,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         },
         {
           "horse": "Super Hit",
@@ -345,7 +345,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         },
         {
           "horse": "R P Mcmurphy",
@@ -362,7 +362,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         }
       ]
     },
@@ -385,7 +385,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         }
       ]
     },
@@ -408,7 +408,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         },
         {
           "horse": "Asuka",
@@ -424,7 +424,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         }
       ]
     },
@@ -447,7 +447,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         },
         {
           "horse": "Thankuappreciate",
@@ -463,26 +463,26 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.2
+          "bank_after": 2.12
         }
       ]
     }
   ],
   "score": {
     "bets": 23,
-    "settled": 2,
+    "settled": 4,
     "won": 1,
     "placed": 0,
-    "lost": 1,
-    "pending": 21
+    "lost": 3,
+    "pending": 19
   },
-  "staked": 0.08,
+  "staked": 0.16,
   "returned": 0.16,
   "bank": {
     "start": 2.12,
-    "end": 2.2,
+    "end": 2.12,
     "next_stake": 0.02,
     "season_start": 10.0,
-    "season_end": 2.2
+    "season_end": 2.12
   }
 }
