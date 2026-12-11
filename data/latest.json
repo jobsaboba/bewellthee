@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T19:31:05+00:00",
+  "generated": "2026-12-11T20:01:06+00:00",
   "races": [
     {
       "time": "11:40",
@@ -556,11 +556,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 218.01999999999998,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 1.46
+          "ret": 0.0,
+          "bank_after": 1.45
         },
         {
           "horse": "Documenting",
@@ -572,11 +572,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 215.0,
-          "pos": 0,
-          "res": null,
+          "pos": 11,
+          "res": "LOSE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 1.46
+          "ret": 0.0,
+          "bank_after": 1.44
         }
       ]
     },
@@ -599,7 +599,7 @@
           "res": null,
           "stake": 0.03,
           "ret": null,
-          "bank_after": 1.46
+          "bank_after": 1.44
         },
         {
           "horse": "Walhaan",
@@ -615,7 +615,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 1.46
+          "bank_after": 1.44
         },
         {
           "horse": "Phlox",
@@ -631,7 +631,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 1.46
+          "bank_after": 1.44
         }
       ]
     },
@@ -655,7 +655,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 1.46
+          "bank_after": 1.44
         },
         {
           "horse": "North View",
@@ -671,26 +671,26 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 1.46
+          "bank_after": 1.44
         }
       ]
     }
   ],
   "score": {
     "bets": 34,
-    "settled": 27,
+    "settled": 29,
     "won": 2,
-    "placed": 9,
-    "lost": 16,
-    "pending": 7
+    "placed": 10,
+    "lost": 17,
+    "pending": 5
   },
-  "staked": 0.71,
+  "staked": 0.73,
   "returned": 0.2,
   "bank": {
     "start": 1.97,
-    "end": 1.46,
+    "end": 1.44,
     "next_stake": 0.01,
     "season_start": 10.0,
-    "season_end": 1.46
+    "season_end": 1.44
   }
 }
