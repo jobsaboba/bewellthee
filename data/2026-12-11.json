@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T13:01:02+00:00",
+  "generated": "2026-12-11T13:30:58+00:00",
   "races": [
     {
       "time": "11:40",
@@ -100,11 +100,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 114.89,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 1.85
+          "ret": 0.0,
+          "bank_after": 1.83
         }
       ]
     },
@@ -126,7 +126,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         },
         {
           "horse": "In The Trenches",
@@ -143,7 +143,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         },
         {
           "horse": "Jupiter Allen",
@@ -159,7 +159,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         }
       ]
     },
@@ -181,7 +181,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         }
       ]
     },
@@ -203,7 +203,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         },
         {
           "horse": "Tradecraft",
@@ -220,7 +220,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         }
       ]
     },
@@ -242,7 +242,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         },
         {
           "horse": "Copperhead",
@@ -258,7 +258,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         },
         {
           "horse": "Triple Trade",
@@ -274,7 +274,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         }
       ]
     },
@@ -296,7 +296,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         }
       ]
     },
@@ -318,7 +318,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         },
         {
           "horse": "Ace Of Spades",
@@ -334,7 +334,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         }
       ]
     },
@@ -356,9 +356,9 @@
           "score": 208.0,
           "pos": 0,
           "res": null,
-          "stake": 0.06,
+          "stake": 0.05,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         },
         {
           "horse": "Teardrops",
@@ -374,7 +374,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         }
       ]
     },
@@ -396,7 +396,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         }
       ]
     },
@@ -419,7 +419,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         },
         {
           "horse": "Hero Of The Hour",
@@ -435,7 +435,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         }
       ]
     },
@@ -458,7 +458,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         },
         {
           "horse": "Mr Fustic",
@@ -475,7 +475,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         },
         {
           "horse": "King Of York",
@@ -491,9 +491,9 @@
           "score": 148,
           "pos": 0,
           "res": null,
-          "stake": 0.06,
+          "stake": 0.05,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         }
       ]
     },
@@ -515,7 +515,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         }
       ]
     },
@@ -538,7 +538,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         }
       ]
     },
@@ -560,7 +560,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         },
         {
           "horse": "Documenting",
@@ -576,7 +576,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         }
       ]
     },
@@ -599,7 +599,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         },
         {
           "horse": "Walhaan",
@@ -615,7 +615,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         },
         {
           "horse": "Phlox",
@@ -631,7 +631,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         }
       ]
     },
@@ -653,9 +653,9 @@
           "score": 119,
           "pos": 0,
           "res": null,
-          "stake": 0.06,
+          "stake": 0.05,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         },
         {
           "horse": "North View",
@@ -671,26 +671,26 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.85
+          "bank_after": 1.83
         }
       ]
     }
   ],
   "score": {
     "bets": 34,
-    "settled": 4,
+    "settled": 5,
     "won": 0,
-    "placed": 2,
+    "placed": 3,
     "lost": 2,
-    "pending": 30
+    "pending": 29
   },
-  "staked": 0.12,
+  "staked": 0.14,
   "returned": 0.0,
   "bank": {
     "start": 1.97,
-    "end": 1.85,
+    "end": 1.83,
     "next_stake": 0.02,
     "season_start": 10.0,
-    "season_end": 1.85
+    "season_end": 1.83
   }
 }
