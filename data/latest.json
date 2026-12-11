@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T21:00:58+00:00",
+  "generated": "2026-12-11T21:30:48+00:00",
   "races": [
     {
       "time": "11:40",
@@ -651,7 +651,7 @@
           "napps": 3,
           "reason": "3-app medal",
           "score": 119,
-          "pos": 0,
+          "pos": 1,
           "res": "WIN",
           "stake": 0.04,
           "ret": 0.84,
