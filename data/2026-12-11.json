@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T20:01:06+00:00",
+  "generated": "2026-12-11T20:31:04+00:00",
   "races": [
     {
       "time": "11:40",
@@ -596,10 +596,10 @@
           "reason": "medal",
           "score": 118.14,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.03,
-          "ret": null,
-          "bank_after": 1.44
+          "ret": 0.0,
+          "bank_after": 1.41
         },
         {
           "horse": "Walhaan",
@@ -611,11 +611,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 124.0,
-          "pos": 0,
-          "res": null,
+          "pos": 9,
+          "res": "LOSE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 1.44
+          "ret": 0.0,
+          "bank_after": 1.4
         },
         {
           "horse": "Phlox",
@@ -627,11 +627,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 108.47999999999999,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 1.44
+          "ret": 0.0,
+          "bank_after": 1.39
         }
       ]
     },
@@ -655,7 +655,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 1.44
+          "bank_after": 1.39
         },
         {
           "horse": "North View",
@@ -671,26 +671,26 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 1.44
+          "bank_after": 1.39
         }
       ]
     }
   ],
   "score": {
     "bets": 34,
-    "settled": 29,
+    "settled": 32,
     "won": 2,
-    "placed": 10,
-    "lost": 17,
-    "pending": 5
+    "placed": 11,
+    "lost": 19,
+    "pending": 2
   },
-  "staked": 0.73,
+  "staked": 0.78,
   "returned": 0.2,
   "bank": {
     "start": 1.97,
-    "end": 1.44,
+    "end": 1.39,
     "next_stake": 0.01,
     "season_start": 10.0,
-    "season_end": 1.44
+    "season_end": 1.39
   }
 }
