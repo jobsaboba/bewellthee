@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T19:31:21+00:00",
+  "generated": "2026-12-12T20:01:18+00:00",
   "plan": {
     "name": "Bewellthee plan",
     "rules": [
@@ -131,11 +131,11 @@
         {
           "key": "6/1–11/1",
           "n": 457,
-          "settled": 439,
+          "settled": 441,
           "win%": 12,
           "place%": 23,
           "wp%": 35,
-          "roi": 4.4
+          "roi": 4.0
         }
       ],
       "G": [
