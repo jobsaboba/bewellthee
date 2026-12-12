@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated": "2026-12-12T15:01:20+00:00",
+  "generated": "2026-12-12T15:31:18+00:00",
   "races": [
     {
       "time": "11:30",
@@ -440,10 +440,10 @@
           "reason": "medal",
           "score": 154.0,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.05,
-          "ret": null,
-          "bank_after": 2.33
+          "ret": 0.0,
+          "bank_after": 2.28
         },
         {
           "horse": "Mr Moonshine",
@@ -455,11 +455,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 208.09,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.33
+          "ret": 0.12,
+          "bank_after": 2.38
         },
         {
           "horse": "Golspie",
@@ -471,11 +471,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 205.69,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.33
+          "ret": 0.0,
+          "bank_after": 2.36
         }
       ]
     },
@@ -495,10 +495,10 @@
           "reason": "medal",
           "score": 169.46,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.05,
-          "ret": null,
-          "bank_after": 2.33
+          "ret": 0.0,
+          "bank_after": 2.31
         }
       ]
     },
@@ -520,7 +520,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         },
         {
           "horse": "Nibras Rainbow",
@@ -536,7 +536,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         }
       ]
     },
@@ -558,7 +558,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         }
       ]
     },
@@ -581,7 +581,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         }
       ]
     },
@@ -604,7 +604,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         },
         {
           "horse": "The Gay Blade",
@@ -620,7 +620,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         }
       ]
     },
@@ -643,7 +643,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         },
         {
           "horse": "Intervention",
@@ -659,7 +659,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         },
         {
           "horse": "Beauzon",
@@ -675,7 +675,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         }
       ]
     },
@@ -698,7 +698,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         },
         {
           "horse": "Cayman Tai",
@@ -714,7 +714,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         },
         {
           "horse": "Hover On The Wind",
@@ -730,7 +730,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         }
       ]
     },
@@ -753,7 +753,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         }
       ]
     },
@@ -776,7 +776,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         },
         {
           "horse": "Grand Traverse",
@@ -793,7 +793,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         },
         {
           "horse": "Juan Les Pins",
@@ -810,7 +810,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         }
       ]
     },
@@ -833,7 +833,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         },
         {
           "horse": "Enola Grey",
@@ -850,7 +850,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         },
         {
           "horse": "Asian Journey",
@@ -867,26 +867,26 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 2.33
+          "bank_after": 2.31
         }
       ]
     }
   ],
   "score": {
     "bets": 45,
-    "settled": 22,
-    "won": 4,
+    "settled": 26,
+    "won": 5,
     "placed": 8,
-    "lost": 10,
-    "pending": 23
+    "lost": 13,
+    "pending": 19
   },
-  "staked": 0.54,
-  "returned": 0.69,
+  "staked": 0.68,
+  "returned": 0.81,
   "bank": {
     "start": 2.18,
-    "end": 2.33,
+    "end": 2.31,
     "next_stake": 0.02,
     "season_start": 10.0,
-    "season_end": 2.33
+    "season_end": 2.31
   }
 }
