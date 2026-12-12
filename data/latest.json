@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated": "2026-12-12T19:01:34+00:00",
+  "generated": "2026-12-12T19:31:21+00:00",
   "races": [
     {
       "time": "11:30",
@@ -772,7 +772,7 @@
           "napps": 2,
           "reason": "medal",
           "score": 107.0,
-          "pos": 0,
+          "pos": 3,
           "res": "PLACE",
           "stake": 0.05,
           "ret": 0.0,
@@ -789,7 +789,7 @@
           "napps": 2,
           "reason": "medal",
           "score": 114.43,
-          "pos": 0,
+          "pos": 5,
           "res": "LOSE",
           "stake": 0.05,
           "ret": 0.0,
@@ -830,10 +830,10 @@
           "reason": "medal",
           "score": 193.09,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 2.2
+          "ret": 0.0,
+          "bank_after": 2.16
         },
         {
           "horse": "Enola Grey",
@@ -847,10 +847,10 @@
           "reason": "medal",
           "score": 170.0,
           "pos": 0,
-          "res": null,
+          "res": "PLACE",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 2.2
+          "ret": 0.0,
+          "bank_after": 2.12
         },
         {
           "horse": "Asian Journey",
@@ -863,30 +863,30 @@
           "napps": 2,
           "reason": "medal",
           "score": 144.0,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 2.2
+          "ret": 0.18,
+          "bank_after": 2.26
         }
       ]
     }
   ],
   "score": {
     "bets": 45,
-    "settled": 42,
-    "won": 6,
-    "placed": 12,
-    "lost": 24,
-    "pending": 3
+    "settled": 45,
+    "won": 7,
+    "placed": 13,
+    "lost": 25,
+    "pending": 0
   },
-  "staked": 1.23,
-  "returned": 1.25,
+  "staked": 1.35,
+  "returned": 1.43,
   "bank": {
     "start": 2.18,
-    "end": 2.2,
+    "end": 2.26,
     "next_stake": 0.02,
     "season_start": 10.0,
-    "season_end": 2.2
+    "season_end": 2.26
   }
 }
