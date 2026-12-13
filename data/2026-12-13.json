@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated": "2026-12-13T14:00:48+00:00",
+  "generated": "2026-12-13T14:30:48+00:00",
   "races": [
     {
       "time": "12:02",
@@ -209,11 +209,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 165.89,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.24
+          "ret": 0.0,
+          "bank_after": 2.22
         },
         {
           "horse": "Alba Crus",
@@ -226,11 +226,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 114.0,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 2.24
+          "ret": 0.44,
+          "bank_after": 2.62
         },
         {
           "horse": "Castle Quarter",
@@ -242,11 +242,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 113.14,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.24
+          "ret": 0.0,
+          "bank_after": 2.6
         }
       ]
     },
@@ -265,10 +265,10 @@
           "reason": "banker ≥100",
           "score": 192.79,
           "pos": 0,
-          "res": null,
-          "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.24
+          "res": "LOSE",
+          "stake": 0.03,
+          "ret": 0.0,
+          "bank_after": 2.57
         },
         {
           "horse": "Heritier",
@@ -280,11 +280,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 118.93,
-          "pos": 0,
-          "res": null,
-          "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.24
+          "pos": 7,
+          "res": "LOSE",
+          "stake": 0.03,
+          "ret": 0.0,
+          "bank_after": 2.54
         }
       ]
     },
@@ -304,9 +304,9 @@
           "score": 240.89,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.03,
           "ret": null,
-          "bank_after": 2.24
+          "bank_after": 2.54
         },
         {
           "horse": "No Regrets",
@@ -320,9 +320,9 @@
           "score": 164.79,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.03,
           "ret": null,
-          "bank_after": 2.24
+          "bank_after": 2.54
         },
         {
           "horse": "Super Citizen",
@@ -336,9 +336,9 @@
           "score": 138.0,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.03,
           "ret": null,
-          "bank_after": 2.24
+          "bank_after": 2.54
         }
       ]
     },
@@ -358,9 +358,9 @@
           "score": 122.21000000000001,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.03,
           "ret": null,
-          "bank_after": 2.24
+          "bank_after": 2.54
         },
         {
           "horse": "Smallcraftwarning",
@@ -374,9 +374,9 @@
           "score": 118.07,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.03,
           "ret": null,
-          "bank_after": 2.24
+          "bank_after": 2.54
         }
       ]
     },
@@ -396,9 +396,9 @@
           "score": 119.0,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.03,
           "ret": null,
-          "bank_after": 2.24
+          "bank_after": 2.54
         },
         {
           "horse": "Greatness Awaits",
@@ -412,9 +412,9 @@
           "score": 118.0,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.03,
           "ret": null,
-          "bank_after": 2.24
+          "bank_after": 2.54
         },
         {
           "horse": "The Boss Bear",
@@ -428,9 +428,9 @@
           "score": 112.38,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.03,
           "ret": null,
-          "bank_after": 2.24
+          "bank_after": 2.54
         }
       ]
     },
@@ -450,9 +450,9 @@
           "score": 211.89,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.03,
           "ret": null,
-          "bank_after": 2.24
+          "bank_after": 2.54
         },
         {
           "horse": "Ilians Way",
@@ -466,28 +466,28 @@
           "score": 110.93,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.03,
           "ret": null,
-          "bank_after": 2.24
+          "bank_after": 2.54
         }
       ]
     }
   ],
   "score": {
     "bets": 25,
-    "settled": 10,
-    "won": 3,
-    "placed": 1,
-    "lost": 6,
-    "pending": 15
+    "settled": 15,
+    "won": 4,
+    "placed": 2,
+    "lost": 9,
+    "pending": 10
   },
-  "staked": 0.28,
-  "returned": 0.26,
+  "staked": 0.42,
+  "returned": 0.7,
   "bank": {
     "start": 2.26,
-    "end": 2.24,
-    "next_stake": 0.02,
+    "end": 2.54,
+    "next_stake": 0.03,
     "season_start": 10.0,
-    "season_end": 2.24
+    "season_end": 2.54
   }
 }
