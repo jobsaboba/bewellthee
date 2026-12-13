@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated": "2026-12-13T05:35:02+00:00",
+  "generated": "2026-12-13T13:00:51+00:00",
   "races": [
     {
       "time": "12:02",
@@ -16,11 +16,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 130.93,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.26
+          "ret": 0.05,
+          "bank_after": 2.29
         }
       ]
     },
@@ -38,11 +38,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 123.69,
-          "pos": 0,
-          "res": null,
+          "pos": 11,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.26
+          "ret": 0.0,
+          "bank_after": 2.27
         }
       ]
     },
@@ -62,10 +62,10 @@
           "reason": "medal",
           "score": 135.68,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.05,
-          "ret": null,
-          "bank_after": 2.26
+          "ret": 0.0,
+          "bank_after": 2.22
         },
         {
           "horse": "Pride Hill",
@@ -78,10 +78,10 @@
           "reason": "banker ≥100",
           "score": 122.89,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.26
+          "ret": 0.0,
+          "bank_after": 2.2
         },
         {
           "horse": "Mirage D'alene",
@@ -95,10 +95,10 @@
           "reason": "medal",
           "score": 104.0,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.05,
-          "ret": null,
-          "bank_after": 2.26
+          "ret": 0.0,
+          "bank_after": 2.15
         }
       ]
     },
@@ -120,7 +120,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         },
         {
           "horse": "Nab Wood",
@@ -136,7 +136,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         },
         {
           "horse": "Lihyan",
@@ -152,7 +152,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         }
       ]
     },
@@ -173,9 +173,9 @@
           "score": 145.68,
           "pos": 0,
           "res": null,
-          "stake": 0.05,
+          "stake": 0.04,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         },
         {
           "horse": "Golden Bouquet",
@@ -191,7 +191,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         }
       ]
     },
@@ -213,7 +213,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         },
         {
           "horse": "Alba Crus",
@@ -228,9 +228,9 @@
           "score": 114.0,
           "pos": 0,
           "res": null,
-          "stake": 0.05,
+          "stake": 0.04,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         },
         {
           "horse": "Castle Quarter",
@@ -246,7 +246,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         }
       ]
     },
@@ -268,7 +268,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         },
         {
           "horse": "Heritier",
@@ -284,7 +284,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         }
       ]
     },
@@ -306,7 +306,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         },
         {
           "horse": "No Regrets",
@@ -322,7 +322,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         },
         {
           "horse": "Super Citizen",
@@ -338,7 +338,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         }
       ]
     },
@@ -360,7 +360,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         },
         {
           "horse": "Smallcraftwarning",
@@ -376,7 +376,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         }
       ]
     },
@@ -398,7 +398,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         },
         {
           "horse": "Greatness Awaits",
@@ -414,7 +414,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         },
         {
           "horse": "The Boss Bear",
@@ -430,7 +430,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         }
       ]
     },
@@ -452,7 +452,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         },
         {
           "horse": "Ilians Way",
@@ -468,26 +468,26 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.26
+          "bank_after": 2.15
         }
       ]
     }
   ],
   "score": {
     "bets": 25,
-    "settled": 0,
-    "won": 0,
+    "settled": 5,
+    "won": 1,
     "placed": 0,
-    "lost": 0,
-    "pending": 25
+    "lost": 4,
+    "pending": 20
   },
-  "staked": 0,
-  "returned": 0,
+  "staked": 0.16,
+  "returned": 0.05,
   "bank": {
     "start": 2.26,
-    "end": 2.26,
+    "end": 2.15,
     "next_stake": 0.02,
     "season_start": 10.0,
-    "season_end": 2.26
+    "season_end": 2.15
   }
 }
