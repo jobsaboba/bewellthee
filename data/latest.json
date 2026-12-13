@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated": "2026-12-13T13:30:49+00:00",
+  "generated": "2026-12-13T14:00:48+00:00",
   "races": [
     {
       "time": "12:02",
@@ -171,11 +171,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 145.68,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 2.24
+          "ret": 0.06,
+          "bank_after": 2.26
         },
         {
           "horse": "Golden Bouquet",
@@ -187,10 +187,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 121.65,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 2.24
         }
       ]
@@ -475,14 +475,14 @@
   ],
   "score": {
     "bets": 25,
-    "settled": 8,
-    "won": 2,
+    "settled": 10,
+    "won": 3,
     "placed": 1,
-    "lost": 5,
-    "pending": 17
+    "lost": 6,
+    "pending": 15
   },
-  "staked": 0.22,
-  "returned": 0.2,
+  "staked": 0.28,
+  "returned": 0.26,
   "bank": {
     "start": 2.26,
     "end": 2.24,
