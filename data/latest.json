@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T13:31:03+00:00",
+  "generated": "2026-12-14T14:01:05+00:00",
   "races": [
     {
       "time": "11:50",
@@ -194,11 +194,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 136.74,
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.09
+          "ret": 0.0,
+          "bank_after": 2.07
         },
         {
           "horse": "Meetmebythelake",
@@ -210,10 +210,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 121.4,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.02,
-          "ret": null,
+          "ret": 0.04,
           "bank_after": 2.09
         },
         {
@@ -227,11 +227,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 56.7,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 2.09
+          "ret": 0.0,
+          "bank_after": 2.05
         }
       ]
     },
@@ -249,11 +249,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 144.57,
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.09
+          "ret": 0.0,
+          "bank_after": 2.03
         },
         {
           "horse": "Poke The Bear",
@@ -265,11 +265,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 119.9,
-          "pos": 0,
-          "res": null,
+          "pos": 9,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.09
+          "ret": 0.0,
+          "bank_after": 2.01
         },
         {
           "horse": "Thundering Breeze",
@@ -282,11 +282,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 76.33,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 2.09
+          "ret": 0.28,
+          "bank_after": 2.25
         }
       ]
     },
@@ -309,7 +309,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         },
         {
           "horse": "Killarney",
@@ -326,7 +326,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         },
         {
           "horse": "Helios Allen",
@@ -342,7 +342,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         }
       ]
     },
@@ -364,7 +364,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         },
         {
           "horse": "Alashos",
@@ -381,7 +381,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         }
       ]
     },
@@ -403,7 +403,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         }
       ]
     },
@@ -411,22 +411,6 @@
       "time": "14:50",
       "meeting": "Naas",
       "picks": [
-        {
-          "horse": "Kirsca De Thaix",
-          "stars": 4,
-          "odds": "5/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 198.48000000000002,
-          "pos": 0,
-          "res": null,
-          "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.09
-        },
         {
           "horse": "Latosca Du Houx",
           "stars": 3,
@@ -441,7 +425,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         }
       ]
     },
@@ -464,7 +448,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         },
         {
           "horse": "Cephalus",
@@ -480,7 +464,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         },
         {
           "horse": "Union Island",
@@ -497,7 +481,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         }
       ]
     },
@@ -519,7 +503,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         }
       ]
     },
@@ -541,7 +525,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         },
         {
           "horse": "Crystal Bee",
@@ -558,7 +542,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         },
         {
           "horse": "Longhouse Lady",
@@ -574,7 +558,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         }
       ]
     },
@@ -596,9 +580,9 @@
           "score": 297.11,
           "pos": 0,
           "res": null,
-          "stake": 0.06,
+          "stake": 0.07,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         },
         {
           "horse": "King Of Chaos",
@@ -615,7 +599,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         },
         {
           "horse": "Landlordtothestars",
@@ -631,7 +615,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         }
       ]
     },
@@ -653,7 +637,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         },
         {
           "horse": "Let's Go Hugo",
@@ -669,7 +653,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         },
         {
           "horse": "Far Too Fizzy",
@@ -686,7 +670,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         }
       ]
     },
@@ -708,9 +692,9 @@
           "score": 100.14,
           "pos": 0,
           "res": null,
-          "stake": 0.06,
+          "stake": 0.07,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         },
         {
           "horse": "Percy Jones",
@@ -726,9 +710,9 @@
           "score": 159.47,
           "pos": 0,
           "res": null,
-          "stake": 0.06,
+          "stake": 0.07,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         },
         {
           "horse": "Galahad Threepwood",
@@ -744,26 +728,26 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.09
+          "bank_after": 2.25
         }
       ]
     }
   ],
   "score": {
-    "bets": 39,
-    "settled": 8,
-    "won": 0,
-    "placed": 1,
-    "lost": 7,
-    "pending": 31
+    "bets": 38,
+    "settled": 14,
+    "won": 2,
+    "placed": 2,
+    "lost": 10,
+    "pending": 24
   },
-  "staked": 0.26,
-  "returned": 0.0,
+  "staked": 0.42,
+  "returned": 0.32,
   "bank": {
     "start": 2.35,
-    "end": 2.09,
+    "end": 2.25,
     "next_stake": 0.02,
     "season_start": 10.0,
-    "season_end": 2.09
+    "season_end": 2.25
   }
 }
