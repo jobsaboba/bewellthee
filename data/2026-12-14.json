@@ -1,0 +1,770 @@
+{
+  "date": "2026-12-14",
+  "generated": "2026-12-14T05:35:02+00:00",
+  "races": [
+    {
+      "time": "11:50",
+      "meeting": "Naas",
+      "picks": [
+        {
+          "horse": "Sortudo",
+          "stars": 5,
+          "odds": "11/4",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 252.48,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Jump Allen",
+          "stars": 4,
+          "odds": "12/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 176.6,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Espresso Milan",
+          "stars": 3,
+          "odds": "8/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 141.5,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        }
+      ]
+    },
+    {
+      "time": "12:30",
+      "meeting": "Plumpton",
+      "picks": [
+        {
+          "horse": "Quaviste",
+          "stars": 5,
+          "odds": "10/11",
+          "apps": [
+            "D",
+            "G"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 150.4,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.35
+        }
+      ]
+    },
+    {
+      "time": "12:42",
+      "meeting": "Lingfield",
+      "picks": [
+        {
+          "horse": "Alafdhal",
+          "stars": 3,
+          "odds": "7/1",
+          "apps": [
+            "G",
+            "S"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 218.57,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Coolagh Magic",
+          "stars": 3,
+          "odds": "8/1",
+          "apps": [
+            "G",
+            "S"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 174.94,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Colors Of Freedom",
+          "stars": 4,
+          "odds": "10/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 139.25,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        }
+      ]
+    },
+    {
+      "time": "12:50",
+      "meeting": "Naas",
+      "picks": [
+        {
+          "horse": "Glenageary",
+          "stars": 4,
+          "odds": "15/8",
+          "apps": [
+            "D",
+            "G"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 125.27,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.35
+        }
+      ]
+    },
+    {
+      "time": "13:20",
+      "meeting": "Naas",
+      "picks": [
+        {
+          "horse": "Mes Chers Freres",
+          "stars": 4,
+          "odds": "11/8",
+          "apps": [
+            "D",
+            "G"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 208.48000000000002,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.35
+        }
+      ]
+    },
+    {
+      "time": "13:30",
+      "meeting": "Plumpton",
+      "picks": [
+        {
+          "horse": "Treasure Born",
+          "stars": 4,
+          "odds": "6/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 136.74,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Meetmebythelake",
+          "stars": 5,
+          "odds": "6/5",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 121.4,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Fine Tuning",
+          "stars": 4,
+          "odds": "7/4",
+          "apps": [
+            "G",
+            "J"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 56.7,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.35
+        }
+      ]
+    },
+    {
+      "time": "13:42",
+      "meeting": "Lingfield",
+      "picks": [
+        {
+          "horse": "Uzincso",
+          "stars": 3,
+          "odds": "5/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 144.57,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Poke The Bear",
+          "stars": 5,
+          "odds": "6/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 119.9,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Thundering Breeze",
+          "stars": 3,
+          "odds": "6/1",
+          "apps": [
+            "G",
+            "J"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 76.33,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.35
+        }
+      ]
+    },
+    {
+      "time": "14:00",
+      "meeting": "Plumpton",
+      "picks": [
+        {
+          "horse": "Hard Stare",
+          "stars": 4,
+          "odds": "9/4",
+          "apps": [
+            "G",
+            "J"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 147.13,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Killarney",
+          "stars": 5,
+          "odds": "5/2",
+          "apps": [
+            "G",
+            "J"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 146.18,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Helios Allen",
+          "stars": 3,
+          "odds": "7/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 144.44,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        }
+      ]
+    },
+    {
+      "time": "14:12",
+      "meeting": "Lingfield",
+      "picks": [
+        {
+          "horse": "Southbank",
+          "stars": 2,
+          "odds": "25/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 151.13,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Alashos",
+          "stars": 3,
+          "odds": "9/2",
+          "apps": [
+            "G",
+            "J"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 106.65,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.35
+        }
+      ]
+    },
+    {
+      "time": "14:42",
+      "meeting": "Lingfield",
+      "picks": [
+        {
+          "horse": "My Boy Harry",
+          "stars": 3,
+          "odds": "5/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 171.9,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        }
+      ]
+    },
+    {
+      "time": "14:50",
+      "meeting": "Naas",
+      "picks": [
+        {
+          "horse": "Kirsca De Thaix",
+          "stars": 4,
+          "odds": "5/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 198.48000000000002,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Latosca Du Houx",
+          "stars": 3,
+          "odds": "10/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 124.5,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        }
+      ]
+    },
+    {
+      "time": "15:12",
+      "meeting": "Lingfield",
+      "picks": [
+        {
+          "horse": "Dandy Khan",
+          "stars": 5,
+          "odds": "6/1",
+          "apps": [
+            "G",
+            "S"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 127.33,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Cephalus",
+          "stars": 1,
+          "odds": "3/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 180.69,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Union Island",
+          "stars": 4,
+          "odds": "8/1",
+          "apps": [
+            "G",
+            "J"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 158.13,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.35
+        }
+      ]
+    },
+    {
+      "time": "15:20",
+      "meeting": "Naas",
+      "picks": [
+        {
+          "horse": "Gamigin",
+          "stars": 3,
+          "odds": "3/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 135.5,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        }
+      ]
+    },
+    {
+      "time": "15:30",
+      "meeting": "Plumpton",
+      "picks": [
+        {
+          "horse": "Pretty Fortunate",
+          "stars": 4,
+          "odds": "7/2",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 126.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Crystal Bee",
+          "stars": 3,
+          "odds": "10/1",
+          "apps": [
+            "G",
+            "J"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 125.18,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Longhouse Lady",
+          "stars": 4,
+          "odds": "9/4",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 116.4,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        }
+      ]
+    },
+    {
+      "time": "18:30",
+      "meeting": "Wolverhampton",
+      "picks": [
+        {
+          "horse": "Aberama Gold",
+          "stars": 5,
+          "odds": "4/1",
+          "apps": [
+            "D",
+            "G",
+            "S"
+          ],
+          "napps": 3,
+          "reason": "3-app medal",
+          "score": 297.11,
+          "pos": 0,
+          "res": null,
+          "stake": 0.07,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "King Of Chaos",
+          "stars": 3,
+          "odds": "10/1",
+          "apps": [
+            "J",
+            "S"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": null,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Landlordtothestars",
+          "stars": 4,
+          "odds": "7/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 103.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        }
+      ]
+    },
+    {
+      "time": "19:00",
+      "meeting": "Wolverhampton",
+      "picks": [
+        {
+          "horse": "Showtime Mahomes",
+          "stars": 3,
+          "odds": "4/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 164.25,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Let's Go Hugo",
+          "stars": 4,
+          "odds": "14/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 143.88,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Far Too Fizzy",
+          "stars": 3,
+          "odds": "5/1",
+          "apps": [
+            "G",
+            "J"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 117.92,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.35
+        }
+      ]
+    },
+    {
+      "time": "20:30",
+      "meeting": "Wolverhampton",
+      "picks": [
+        {
+          "horse": "Fleurman",
+          "stars": 3,
+          "odds": "8/1",
+          "apps": [
+            "G",
+            "J",
+            "S"
+          ],
+          "napps": 3,
+          "reason": "3-app medal",
+          "score": 100.14,
+          "pos": 0,
+          "res": null,
+          "stake": 0.07,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Percy Jones",
+          "stars": 2,
+          "odds": "14/1",
+          "apps": [
+            "G",
+            "J",
+            "S"
+          ],
+          "napps": 3,
+          "reason": "3-app medal",
+          "score": 159.47,
+          "pos": 0,
+          "res": null,
+          "stake": 0.07,
+          "ret": null,
+          "bank_after": 2.35
+        },
+        {
+          "horse": "Galahad Threepwood",
+          "stars": 4,
+          "odds": "4/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 110.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.35
+        }
+      ]
+    }
+  ],
+  "score": {
+    "bets": 39,
+    "settled": 0,
+    "won": 0,
+    "placed": 0,
+    "lost": 0,
+    "pending": 39
+  },
+  "staked": 0,
+  "returned": 0,
+  "bank": {
+    "start": 2.35,
+    "end": 2.35,
+    "next_stake": 0.02,
+    "season_start": 10.0,
+    "season_end": 2.35
+  }
+}
