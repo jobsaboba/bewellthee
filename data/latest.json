@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T14:01:05+00:00",
+  "generated": "2026-12-14T14:30:58+00:00",
   "races": [
     {
       "time": "11:50",
@@ -306,10 +306,10 @@
           "reason": "medal",
           "score": 147.13,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 2.25
+          "ret": 0.0,
+          "bank_after": 2.21
         },
         {
           "horse": "Killarney",
@@ -322,11 +322,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 146.18,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 2.25
+          "ret": 0.0,
+          "bank_after": 2.17
         },
         {
           "horse": "Helios Allen",
@@ -338,11 +338,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 144.44,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.25
+          "ret": 0.0,
+          "bank_after": 2.15
         }
       ]
     },
@@ -360,11 +360,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 151.13,
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.25
+          "ret": 0.0,
+          "bank_after": 2.13
         },
         {
           "horse": "Alashos",
@@ -377,11 +377,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 106.65,
-          "pos": 0,
-          "res": null,
+          "pos": 12,
+          "res": "LOSE",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 2.25
+          "ret": 0.0,
+          "bank_after": 2.09
         }
       ]
     },
@@ -403,7 +403,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         }
       ]
     },
@@ -425,7 +425,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         }
       ]
     },
@@ -448,7 +448,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         },
         {
           "horse": "Cephalus",
@@ -464,7 +464,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         },
         {
           "horse": "Union Island",
@@ -481,7 +481,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         }
       ]
     },
@@ -503,7 +503,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         }
       ]
     },
@@ -525,7 +525,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         },
         {
           "horse": "Crystal Bee",
@@ -542,7 +542,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         },
         {
           "horse": "Longhouse Lady",
@@ -558,7 +558,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         }
       ]
     },
@@ -580,9 +580,9 @@
           "score": 297.11,
           "pos": 0,
           "res": null,
-          "stake": 0.07,
+          "stake": 0.06,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         },
         {
           "horse": "King Of Chaos",
@@ -599,7 +599,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         },
         {
           "horse": "Landlordtothestars",
@@ -615,7 +615,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         }
       ]
     },
@@ -637,7 +637,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         },
         {
           "horse": "Let's Go Hugo",
@@ -653,7 +653,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         },
         {
           "horse": "Far Too Fizzy",
@@ -670,7 +670,7 @@
           "res": null,
           "stake": 0.04,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         }
       ]
     },
@@ -692,9 +692,9 @@
           "score": 100.14,
           "pos": 0,
           "res": null,
-          "stake": 0.07,
+          "stake": 0.06,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         },
         {
           "horse": "Percy Jones",
@@ -710,9 +710,9 @@
           "score": 159.47,
           "pos": 0,
           "res": null,
-          "stake": 0.07,
+          "stake": 0.06,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         },
         {
           "horse": "Galahad Threepwood",
@@ -728,26 +728,26 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.25
+          "bank_after": 2.09
         }
       ]
     }
   ],
   "score": {
     "bets": 38,
-    "settled": 14,
+    "settled": 19,
     "won": 2,
-    "placed": 2,
-    "lost": 10,
-    "pending": 24
+    "placed": 3,
+    "lost": 14,
+    "pending": 19
   },
-  "staked": 0.42,
+  "staked": 0.58,
   "returned": 0.32,
   "bank": {
     "start": 2.35,
-    "end": 2.25,
+    "end": 2.09,
     "next_stake": 0.02,
     "season_start": 10.0,
-    "season_end": 2.25
+    "season_end": 2.09
   }
 }
