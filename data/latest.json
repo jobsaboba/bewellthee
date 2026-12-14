@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T20:30:58+00:00",
+  "generated": "2026-12-14T21:01:05+00:00",
   "races": [
     {
       "time": "11:50",
@@ -691,10 +691,10 @@
           "reason": "3-app medal",
           "score": 100.14,
           "pos": 0,
-          "res": null,
+          "res": "WIN",
           "stake": 0.06,
-          "ret": null,
-          "bank_after": 2.06
+          "ret": 0.54,
+          "bank_after": 2.54
         },
         {
           "horse": "Percy Jones",
@@ -709,10 +709,10 @@
           "reason": "3-app medal",
           "score": 159.47,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.06,
-          "ret": null,
-          "bank_after": 2.06
+          "ret": 0.0,
+          "bank_after": 2.48
         },
         {
           "horse": "Galahad Threepwood",
@@ -724,30 +724,30 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 110.0,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.06
+          "ret": 0.0,
+          "bank_after": 2.46
         }
       ]
     }
   ],
   "score": {
     "bets": 38,
-    "settled": 33,
-    "won": 4,
-    "placed": 6,
-    "lost": 23,
-    "pending": 5
+    "settled": 36,
+    "won": 5,
+    "placed": 7,
+    "lost": 24,
+    "pending": 2
   },
-  "staked": 0.98,
-  "returned": 0.69,
+  "staked": 1.12,
+  "returned": 1.23,
   "bank": {
     "start": 2.35,
-    "end": 2.06,
+    "end": 2.46,
     "next_stake": 0.02,
     "season_start": 10.0,
-    "season_end": 2.06
+    "season_end": 2.46
   }
 }
