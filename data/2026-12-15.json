@@ -1,0 +1,359 @@
+{
+  "date": "2026-12-15",
+  "generated": "2026-12-15T05:35:02+00:00",
+  "races": [
+    {
+      "time": "18:00",
+      "meeting": "Wolverhampton",
+      "picks": [
+        {
+          "horse": "Abduction",
+          "stars": 3,
+          "odds": "3/1",
+          "apps": [
+            "D",
+            "G",
+            "S"
+          ],
+          "napps": 3,
+          "reason": "3-app medal",
+          "score": 241.26,
+          "pos": 0,
+          "res": null,
+          "stake": 0.07,
+          "ret": null,
+          "bank_after": 2.46
+        },
+        {
+          "horse": "Good Karma",
+          "stars": 4,
+          "odds": "9/2",
+          "apps": [
+            "G",
+            "S"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 95.55,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.46
+        }
+      ]
+    },
+    {
+      "time": "18:30",
+      "meeting": "Wolverhampton",
+      "picks": [
+        {
+          "horse": "Candy Warhol",
+          "stars": 2,
+          "odds": "25/1",
+          "apps": [
+            "G",
+            "J",
+            "S"
+          ],
+          "napps": 3,
+          "reason": "3-app medal",
+          "score": 130.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.07,
+          "ret": null,
+          "bank_after": 2.46
+        },
+        {
+          "horse": "Neptune Legend",
+          "stars": 2,
+          "odds": "33/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 174.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.46
+        },
+        {
+          "horse": "Romanovich",
+          "stars": 3,
+          "odds": "9/2",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 143.7,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.46
+        }
+      ]
+    },
+    {
+      "time": "19:00",
+      "meeting": "Wolverhampton",
+      "picks": [
+        {
+          "horse": "On Key",
+          "stars": 2,
+          "odds": "5/1",
+          "apps": [
+            "J",
+            "S"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": null,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.46
+        },
+        {
+          "horse": "Cloch Nua",
+          "stars": 2,
+          "odds": "16/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 122.5,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.46
+        },
+        {
+          "horse": "Macs Dilemma",
+          "stars": 2,
+          "odds": "66/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 110.63,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.46
+        }
+      ]
+    },
+    {
+      "time": "19:30",
+      "meeting": "Wolverhampton",
+      "picks": [
+        {
+          "horse": "Mister Moet",
+          "stars": 4,
+          "odds": "11/2",
+          "apps": [
+            "J",
+            "S"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": null,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.46
+        },
+        {
+          "horse": "Due Date",
+          "stars": 3,
+          "odds": "11/2",
+          "apps": [
+            "G",
+            "S"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 161.52,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.46
+        },
+        {
+          "horse": "Zoulu Warrior",
+          "stars": 5,
+          "odds": "11/4",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 181.64,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.46
+        },
+        {
+          "horse": "Pop Dancer",
+          "stars": 2,
+          "odds": "50/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 176.99,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.46
+        }
+      ]
+    },
+    {
+      "time": "20:00",
+      "meeting": "Wolverhampton",
+      "picks": [
+        {
+          "horse": "Book Of Life",
+          "stars": 3,
+          "odds": "11/2",
+          "apps": [
+            "G",
+            "J",
+            "S"
+          ],
+          "napps": 3,
+          "reason": "3-app medal",
+          "score": 130.2,
+          "pos": 0,
+          "res": null,
+          "stake": 0.07,
+          "ret": null,
+          "bank_after": 2.46
+        },
+        {
+          "horse": "King Of Speed",
+          "stars": 5,
+          "odds": "9/2",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 239.64,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.46
+        },
+        {
+          "horse": "Create",
+          "stars": 3,
+          "odds": "10/1",
+          "apps": [
+            "G",
+            "J"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 107.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.46
+        }
+      ]
+    },
+    {
+      "time": "20:30",
+      "meeting": "Wolverhampton",
+      "picks": [
+        {
+          "horse": "Cavalry Call",
+          "stars": 5,
+          "odds": "7/4",
+          "apps": [
+            "G",
+            "J"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 124.64,
+          "pos": 0,
+          "res": null,
+          "stake": 0.05,
+          "ret": null,
+          "bank_after": 2.46
+        },
+        {
+          "horse": "Virtual Hug",
+          "stars": 3,
+          "odds": "25/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 117,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.46
+        },
+        {
+          "horse": "Imola",
+          "stars": 3,
+          "odds": "13/2",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 111.86,
+          "pos": 0,
+          "res": null,
+          "stake": 0.02,
+          "ret": null,
+          "bank_after": 2.46
+        }
+      ]
+    }
+  ],
+  "score": {
+    "bets": 18,
+    "settled": 0,
+    "won": 0,
+    "placed": 0,
+    "lost": 0,
+    "pending": 18
+  },
+  "staked": 0,
+  "returned": 0,
+  "bank": {
+    "start": 2.46,
+    "end": 2.46,
+    "next_stake": 0.02,
+    "season_start": 10.0,
+    "season_end": 2.46
+  }
+}
