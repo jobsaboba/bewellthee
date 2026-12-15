@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T18:30:35+00:00",
+  "generated": "2026-12-15T19:00:33+00:00",
   "races": [
     {
       "time": "18:00",
@@ -18,7 +18,7 @@
           "napps": 3,
           "reason": "3-app medal",
           "score": 241.26,
-          "pos": 0,
+          "pos": 4,
           "res": "LOSE",
           "stake": 0.07,
           "ret": 0.0,
@@ -35,7 +35,7 @@
           "napps": 2,
           "reason": "medal",
           "score": 95.55,
-          "pos": 0,
+          "pos": 3,
           "res": "PLACE",
           "stake": 0.05,
           "ret": 0.0,
@@ -60,10 +60,10 @@
           "reason": "3-app medal",
           "score": 130.0,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.07,
-          "ret": null,
-          "bank_after": 2.34
+          "ret": 0.0,
+          "bank_after": 2.27
         },
         {
           "horse": "Neptune Legend",
@@ -75,11 +75,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 174.0,
-          "pos": 0,
-          "res": null,
+          "pos": 11,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.34
+          "ret": 0.0,
+          "bank_after": 2.25
         },
         {
           "horse": "Romanovich",
@@ -91,11 +91,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 143.7,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 2.34
+          "ret": 0.0,
+          "bank_after": 2.23
         }
       ]
     },
@@ -116,9 +116,9 @@
           "score": null,
           "pos": 0,
           "res": null,
-          "stake": 0.05,
+          "stake": 0.04,
           "ret": null,
-          "bank_after": 2.34
+          "bank_after": 2.23
         },
         {
           "horse": "Cloch Nua",
@@ -134,7 +134,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.34
+          "bank_after": 2.23
         },
         {
           "horse": "Macs Dilemma",
@@ -150,7 +150,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.34
+          "bank_after": 2.23
         }
       ]
     },
@@ -171,9 +171,9 @@
           "score": null,
           "pos": 0,
           "res": null,
-          "stake": 0.05,
+          "stake": 0.04,
           "ret": null,
-          "bank_after": 2.34
+          "bank_after": 2.23
         },
         {
           "horse": "Due Date",
@@ -188,9 +188,9 @@
           "score": 161.52,
           "pos": 0,
           "res": null,
-          "stake": 0.05,
+          "stake": 0.04,
           "ret": null,
-          "bank_after": 2.34
+          "bank_after": 2.23
         },
         {
           "horse": "Zoulu Warrior",
@@ -206,7 +206,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.34
+          "bank_after": 2.23
         },
         {
           "horse": "Pop Dancer",
@@ -222,7 +222,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.34
+          "bank_after": 2.23
         }
       ]
     },
@@ -246,7 +246,7 @@
           "res": null,
           "stake": 0.07,
           "ret": null,
-          "bank_after": 2.34
+          "bank_after": 2.23
         },
         {
           "horse": "King Of Speed",
@@ -262,7 +262,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.34
+          "bank_after": 2.23
         },
         {
           "horse": "Create",
@@ -277,9 +277,9 @@
           "score": 107.0,
           "pos": 0,
           "res": null,
-          "stake": 0.05,
+          "stake": 0.04,
           "ret": null,
-          "bank_after": 2.34
+          "bank_after": 2.23
         }
       ]
     },
@@ -300,9 +300,9 @@
           "score": 124.64,
           "pos": 0,
           "res": null,
-          "stake": 0.05,
+          "stake": 0.04,
           "ret": null,
-          "bank_after": 2.34
+          "bank_after": 2.23
         },
         {
           "horse": "Virtual Hug",
@@ -318,7 +318,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.34
+          "bank_after": 2.23
         },
         {
           "horse": "Imola",
@@ -334,26 +334,26 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 2.34
+          "bank_after": 2.23
         }
       ]
     }
   ],
   "score": {
     "bets": 18,
-    "settled": 2,
+    "settled": 5,
     "won": 0,
     "placed": 1,
-    "lost": 1,
-    "pending": 16
+    "lost": 4,
+    "pending": 13
   },
-  "staked": 0.12,
+  "staked": 0.23,
   "returned": 0.0,
   "bank": {
     "start": 2.46,
-    "end": 2.34,
+    "end": 2.23,
     "next_stake": 0.02,
     "season_start": 10.0,
-    "season_end": 2.34
+    "season_end": 2.23
   }
 }
