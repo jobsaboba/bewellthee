@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T20:30:33+00:00",
+  "generated": "2026-12-15T21:00:35+00:00",
   "races": [
     {
       "time": "18:00",
@@ -242,7 +242,7 @@
           "napps": 3,
           "reason": "3-app medal",
           "score": 130.2,
-          "pos": 0,
+          "pos": 2,
           "res": "PLACE",
           "stake": 0.06,
           "ret": 0.0,
@@ -298,11 +298,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 124.64,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.04,
-          "ret": null,
-          "bank_after": 1.95
+          "ret": 0.0,
+          "bank_after": 1.91
         },
         {
           "horse": "Virtual Hug",
@@ -314,11 +314,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 117,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 1.95
+          "ret": 0.0,
+          "bank_after": 1.89
         },
         {
           "horse": "Imola",
@@ -330,30 +330,30 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 111.86,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 1.95
+          "ret": 0.0,
+          "bank_after": 1.87
         }
       ]
     }
   ],
   "score": {
     "bets": 18,
-    "settled": 14,
+    "settled": 17,
     "won": 0,
-    "placed": 4,
-    "lost": 10,
-    "pending": 4
+    "placed": 6,
+    "lost": 11,
+    "pending": 1
   },
-  "staked": 0.51,
+  "staked": 0.59,
   "returned": 0.0,
   "bank": {
     "start": 2.46,
-    "end": 1.95,
+    "end": 1.87,
     "next_stake": 0.02,
     "season_start": 10.0,
-    "season_end": 1.95
+    "season_end": 1.87
   }
 }
