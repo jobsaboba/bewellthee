@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T18:31:28+00:00",
+  "generated": "2026-12-16T19:01:42+00:00",
   "races": [
     {
       "time": "12:00",
@@ -725,11 +725,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 162.88,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 1.53
+          "ret": 0.0,
+          "bank_after": 1.51
         },
         {
           "horse": "Tex",
@@ -741,10 +741,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 119.9,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.02,
-          "ret": null,
+          "ret": 0.04,
           "bank_after": 1.53
         }
       ]
@@ -869,14 +869,14 @@
   ],
   "score": {
     "bets": 45,
-    "settled": 36,
-    "won": 5,
+    "settled": 38,
+    "won": 6,
     "placed": 12,
-    "lost": 19,
-    "pending": 9
+    "lost": 20,
+    "pending": 7
   },
-  "staked": 0.89,
-  "returned": 0.55,
+  "staked": 0.93,
+  "returned": 0.59,
   "bank": {
     "start": 1.87,
     "end": 1.53,
