@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T19:01:42+00:00",
+  "generated": "2026-12-16T19:31:35+00:00",
   "races": [
     {
       "time": "12:00",
@@ -766,10 +766,10 @@
           "reason": "3-app medal",
           "score": 165.9,
           "pos": 0,
-          "res": null,
+          "res": "PLACE",
           "stake": 0.05,
-          "ret": null,
-          "bank_after": 1.53
+          "ret": 0.0,
+          "bank_after": 1.48
         },
         {
           "horse": "Fantastic Fox",
@@ -781,11 +781,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 144.39,
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 1.53
+          "ret": 0.0,
+          "bank_after": 1.46
         },
         {
           "horse": "Gincident",
@@ -797,11 +797,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 124.3,
-          "pos": 0,
-          "res": null,
+          "pos": 9,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 1.53
+          "ret": 0.0,
+          "bank_after": 1.44
         }
       ]
     },
@@ -824,7 +824,7 @@
           "res": null,
           "stake": 0.03,
           "ret": null,
-          "bank_after": 1.53
+          "bank_after": 1.44
         }
       ]
     },
@@ -844,9 +844,9 @@
           "score": 194.14,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.01,
           "ret": null,
-          "bank_after": 1.53
+          "bank_after": 1.44
         },
         {
           "horse": "Ferrous",
@@ -860,28 +860,28 @@
           "score": 123.0,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.01,
           "ret": null,
-          "bank_after": 1.53
+          "bank_after": 1.44
         }
       ]
     }
   ],
   "score": {
     "bets": 45,
-    "settled": 38,
+    "settled": 41,
     "won": 6,
-    "placed": 12,
-    "lost": 20,
-    "pending": 7
+    "placed": 13,
+    "lost": 22,
+    "pending": 4
   },
-  "staked": 0.93,
+  "staked": 1.02,
   "returned": 0.59,
   "bank": {
     "start": 1.87,
-    "end": 1.53,
-    "next_stake": 0.02,
+    "end": 1.44,
+    "next_stake": 0.01,
     "season_start": 10.0,
-    "season_end": 1.53
+    "season_end": 1.44
   }
 }
