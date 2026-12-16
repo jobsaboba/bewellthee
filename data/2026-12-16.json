@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T16:31:10+00:00",
+  "generated": "2026-12-16T17:01:19+00:00",
   "races": [
     {
       "time": "12:00",
@@ -474,11 +474,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 255.0,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 1.59
+          "ret": 0.0,
+          "bank_after": 1.57
         },
         {
           "horse": "Harry's Hill",
@@ -490,11 +490,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 158.12,
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 1.59
+          "ret": 0.0,
+          "bank_after": 1.55
         }
       ]
     },
@@ -515,10 +515,10 @@
           "reason": "3-app medal",
           "score": 173.0,
           "pos": 0,
-          "res": null,
+          "res": "PLACE",
           "stake": 0.05,
-          "ret": null,
-          "bank_after": 1.59
+          "ret": 0.0,
+          "bank_after": 1.5
         },
         {
           "horse": "Roaring Ralph",
@@ -532,10 +532,10 @@
           "reason": "medal",
           "score": 147.51,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.03,
-          "ret": null,
-          "bank_after": 1.59
+          "ret": 0.0,
+          "bank_after": 1.47
         },
         {
           "horse": "Fools Rush In",
@@ -547,11 +547,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 188.79,
-          "pos": 0,
-          "res": null,
+          "pos": 11,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 1.59
+          "ret": 0.0,
+          "bank_after": 1.45
         }
       ]
     },
@@ -570,11 +570,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 92.9,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.03,
-          "ret": null,
-          "bank_after": 1.59
+          "ret": 0.0,
+          "bank_after": 1.42
         },
         {
           "horse": "Drink Free",
@@ -587,11 +587,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 52.879999999999995,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.03,
-          "ret": null,
-          "bank_after": 1.59
+          "ret": 0.0,
+          "bank_after": 1.39
         }
       ]
     },
@@ -613,9 +613,9 @@
           "score": 182.0,
           "pos": 0,
           "res": null,
-          "stake": 0.05,
+          "stake": 0.04,
           "ret": null,
-          "bank_after": 1.59
+          "bank_after": 1.39
         },
         {
           "horse": "My Boy Jack",
@@ -629,9 +629,9 @@
           "score": 183.22,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.01,
           "ret": null,
-          "bank_after": 1.59
+          "bank_after": 1.39
         },
         {
           "horse": "Beauty Choice",
@@ -645,9 +645,9 @@
           "score": 180.0,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.01,
           "ret": null,
-          "bank_after": 1.59
+          "bank_after": 1.39
         }
       ]
     },
@@ -667,9 +667,9 @@
           "score": 267,
           "pos": 0,
           "res": "?",
-          "stake": 0.02,
+          "stake": 0.01,
           "ret": null,
-          "bank_after": 1.59
+          "bank_after": 1.39
         }
       ]
     },
@@ -689,9 +689,9 @@
           "score": 108.95,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.01,
           "ret": null,
-          "bank_after": 1.59
+          "bank_after": 1.39
         },
         {
           "horse": "Persian Spirit",
@@ -705,9 +705,9 @@
           "score": 108.0,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.01,
           "ret": null,
-          "bank_after": 1.59
+          "bank_after": 1.39
         }
       ]
     },
@@ -727,9 +727,9 @@
           "score": 162.88,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.01,
           "ret": null,
-          "bank_after": 1.59
+          "bank_after": 1.39
         },
         {
           "horse": "Tex",
@@ -743,9 +743,9 @@
           "score": 119.9,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.01,
           "ret": null,
-          "bank_after": 1.59
+          "bank_after": 1.39
         }
       ]
     },
@@ -767,9 +767,9 @@
           "score": 165.9,
           "pos": 0,
           "res": null,
-          "stake": 0.05,
+          "stake": 0.04,
           "ret": null,
-          "bank_after": 1.59
+          "bank_after": 1.39
         },
         {
           "horse": "Fantastic Fox",
@@ -783,9 +783,9 @@
           "score": 144.39,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.01,
           "ret": null,
-          "bank_after": 1.59
+          "bank_after": 1.39
         },
         {
           "horse": "Gincident",
@@ -799,9 +799,9 @@
           "score": 124.3,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.01,
           "ret": null,
-          "bank_after": 1.59
+          "bank_after": 1.39
         }
       ]
     },
@@ -824,7 +824,7 @@
           "res": null,
           "stake": 0.03,
           "ret": null,
-          "bank_after": 1.59
+          "bank_after": 1.39
         }
       ]
     },
@@ -844,9 +844,9 @@
           "score": 194.14,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.01,
           "ret": null,
-          "bank_after": 1.59
+          "bank_after": 1.39
         },
         {
           "horse": "Ferrous",
@@ -860,28 +860,28 @@
           "score": 123.0,
           "pos": 0,
           "res": null,
-          "stake": 0.02,
+          "stake": 0.01,
           "ret": null,
-          "bank_after": 1.59
+          "bank_after": 1.39
         }
       ]
     }
   ],
   "score": {
     "bets": 45,
-    "settled": 24,
+    "settled": 31,
     "won": 4,
-    "placed": 8,
-    "lost": 12,
-    "pending": 21
+    "placed": 11,
+    "lost": 16,
+    "pending": 14
   },
-  "staked": 0.59,
+  "staked": 0.79,
   "returned": 0.31,
   "bank": {
     "start": 1.87,
-    "end": 1.59,
-    "next_stake": 0.02,
+    "end": 1.39,
+    "next_stake": 0.01,
     "season_start": 10.0,
-    "season_end": 1.59
+    "season_end": 1.39
   }
 }
