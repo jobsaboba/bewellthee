@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T17:31:34+00:00",
+  "generated": "2026-12-16T18:01:16+00:00",
   "races": [
     {
       "time": "12:00",
@@ -611,7 +611,7 @@
           "napps": 3,
           "reason": "3-app medal",
           "score": 182.0,
-          "pos": 0,
+          "pos": 1,
           "res": "WIN",
           "stake": 0.04,
           "ret": 0.24,
@@ -687,11 +687,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 108.95,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 1.57
+          "ret": 0.0,
+          "bank_after": 1.55
         },
         {
           "horse": "Persian Spirit",
@@ -703,11 +703,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 108.0,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 1.57
+          "ret": 0.0,
+          "bank_after": 1.53
         }
       ]
     },
@@ -729,7 +729,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.57
+          "bank_after": 1.53
         },
         {
           "horse": "Tex",
@@ -745,7 +745,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.57
+          "bank_after": 1.53
         }
       ]
     },
@@ -769,7 +769,7 @@
           "res": null,
           "stake": 0.05,
           "ret": null,
-          "bank_after": 1.57
+          "bank_after": 1.53
         },
         {
           "horse": "Fantastic Fox",
@@ -785,7 +785,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.57
+          "bank_after": 1.53
         },
         {
           "horse": "Gincident",
@@ -801,7 +801,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.57
+          "bank_after": 1.53
         }
       ]
     },
@@ -824,7 +824,7 @@
           "res": null,
           "stake": 0.03,
           "ret": null,
-          "bank_after": 1.57
+          "bank_after": 1.53
         }
       ]
     },
@@ -846,7 +846,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.57
+          "bank_after": 1.53
         },
         {
           "horse": "Ferrous",
@@ -862,26 +862,26 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 1.57
+          "bank_after": 1.53
         }
       ]
     }
   ],
   "score": {
     "bets": 45,
-    "settled": 34,
+    "settled": 36,
     "won": 5,
     "placed": 12,
-    "lost": 17,
-    "pending": 11
+    "lost": 19,
+    "pending": 9
   },
-  "staked": 0.85,
+  "staked": 0.89,
   "returned": 0.55,
   "bank": {
     "start": 1.87,
-    "end": 1.57,
+    "end": 1.53,
     "next_stake": 0.02,
     "season_start": 10.0,
-    "season_end": 1.57
+    "season_end": 1.53
   }
 }
