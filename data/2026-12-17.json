@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T20:01:08+00:00",
+  "generated": "2026-12-17T20:31:32+00:00",
   "races": [
     {
       "time": "11:10",
@@ -577,10 +577,10 @@
           "reason": "medal",
           "score": 260.40999999999997,
           "pos": 0,
-          "res": null,
+          "res": "PLACE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 1.12
+          "ret": 0.0,
+          "bank_after": 1.1
         },
         {
           "horse": "Mick's Spirit",
@@ -594,10 +594,10 @@
           "reason": "medal",
           "score": 189.55,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.02,
-          "ret": null,
-          "bank_after": 1.12
+          "ret": 0.0,
+          "bank_after": 1.08
         },
         {
           "horse": "Shalaa Asker",
@@ -609,11 +609,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 229.23,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 1.12
+          "ret": 0.0,
+          "bank_after": 1.07
         }
       ]
     },
@@ -635,7 +635,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 1.12
+          "bank_after": 1.07
         },
         {
           "horse": "Expound",
@@ -651,26 +651,26 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 1.12
+          "bank_after": 1.07
         }
       ]
     }
   ],
   "score": {
     "bets": 33,
-    "settled": 28,
+    "settled": 31,
     "won": 4,
-    "placed": 8,
-    "lost": 16,
-    "pending": 5
+    "placed": 10,
+    "lost": 17,
+    "pending": 2
   },
-  "staked": 0.44,
+  "staked": 0.49,
   "returned": 0.14,
   "bank": {
     "start": 1.42,
-    "end": 1.12,
+    "end": 1.07,
     "next_stake": 0.01,
     "season_start": 10.0,
-    "season_end": 1.12
+    "season_end": 1.07
   }
 }
