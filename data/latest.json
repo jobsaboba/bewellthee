@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T14:01:10+00:00",
+  "generated": "2026-12-18T14:31:15+00:00",
   "races": [
     {
       "time": "11:35",
@@ -223,10 +223,10 @@
           "reason": "banker ≥100",
           "score": 182.67,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.99
+          "ret": 0.0,
+          "bank_after": 0.98
         },
         {
           "horse": "Star Of Affinity",
@@ -238,11 +238,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 174.69,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.99
+          "ret": 0.0,
+          "bank_after": 0.97
         },
         {
           "horse": "Dig Deep",
@@ -254,11 +254,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 167.32999999999998,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.99
+          "ret": 0.04,
+          "bank_after": 1.0
         }
       ]
     },
@@ -280,7 +280,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -302,7 +302,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Prince Phil",
@@ -319,7 +319,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -341,7 +341,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Moves Like Mason",
@@ -357,7 +357,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -380,7 +380,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Back From Dubai",
@@ -396,7 +396,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Double Time",
@@ -412,7 +412,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -434,7 +434,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Kap Boy",
@@ -450,7 +450,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Kamaxos",
@@ -467,7 +467,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -489,7 +489,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -511,7 +511,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Ballycrystal Boy",
@@ -528,7 +528,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Orderly Watch",
@@ -545,7 +545,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -569,7 +569,7 @@
           "res": null,
           "stake": 0.03,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -591,7 +591,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Mini Mac",
@@ -607,7 +607,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Bay Breeze",
@@ -623,7 +623,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -646,7 +646,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Gallo Dell Cielo",
@@ -662,7 +662,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Zoffman",
@@ -678,7 +678,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -701,7 +701,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "I'm Spartacus",
@@ -717,7 +717,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -740,7 +740,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Mayo County",
@@ -758,7 +758,7 @@
           "res": null,
           "stake": 0.03,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Sibyl Charm",
@@ -774,7 +774,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -796,7 +796,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Moyassr",
@@ -812,7 +812,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Carrigans Grove",
@@ -828,7 +828,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -850,7 +850,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Midnight Lion",
@@ -866,7 +866,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Cavallo Pazzo",
@@ -882,7 +882,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -906,7 +906,7 @@
           "res": null,
           "stake": 0.03,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -928,7 +928,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Just Typical",
@@ -944,7 +944,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -966,7 +966,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Lough Leane",
@@ -982,7 +982,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Booyea",
@@ -998,7 +998,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -1021,7 +1021,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Berkshire Phantom",
@@ -1037,7 +1037,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -1059,7 +1059,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Doctor Grace",
@@ -1075,7 +1075,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Desert Friend",
@@ -1091,7 +1091,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -1113,7 +1113,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Our Absent Friends",
@@ -1129,7 +1129,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     },
@@ -1152,7 +1152,7 @@
           "res": null,
           "stake": 0.02,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         },
         {
           "horse": "Star Harbour",
@@ -1168,26 +1168,26 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.99
+          "bank_after": 1.0
         }
       ]
     }
   ],
   "score": {
     "bets": 62,
-    "settled": 11,
-    "won": 2,
-    "placed": 2,
-    "lost": 7,
-    "pending": 51
+    "settled": 14,
+    "won": 3,
+    "placed": 3,
+    "lost": 8,
+    "pending": 48
   },
-  "staked": 0.11,
-  "returned": 0.05,
+  "staked": 0.14,
+  "returned": 0.09,
   "bank": {
     "start": 1.05,
-    "end": 0.99,
+    "end": 1.0,
     "next_stake": 0.01,
     "season_start": 10.0,
-    "season_end": 0.99
+    "season_end": 1.0
   }
 }
