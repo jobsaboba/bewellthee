@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T19:01:20+00:00",
+  "generated": "2026-12-19T19:31:53+00:00",
   "races": [
     {
       "time": "11:32",
@@ -1213,7 +1213,7 @@
           "napps": 2,
           "reason": "medal",
           "score": 154.64,
-          "pos": 0,
+          "pos": 9,
           "res": "LOSE",
           "stake": 0.01,
           "ret": 0.0,
@@ -1253,10 +1253,10 @@
           "reason": "medal",
           "score": 247.75,
           "pos": 0,
-          "res": null,
+          "res": "PLACE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.4
+          "ret": 0.0,
+          "bank_after": 0.39
         },
         {
           "horse": "Ganesha",
@@ -1270,10 +1270,10 @@
           "reason": "medal",
           "score": 101.33,
           "pos": 0,
-          "res": null,
+          "res": "PLACE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.4
+          "ret": 0.0,
+          "bank_after": 0.38
         },
         {
           "horse": "Uncle Sam",
@@ -1285,30 +1285,30 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 126.64,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.4
+          "ret": 0.0,
+          "bank_after": 0.38
         }
       ]
     }
   ],
   "score": {
     "bets": 67,
-    "settled": 64,
-    "won": 6,
-    "placed": 16,
+    "settled": 67,
+    "won": 7,
+    "placed": 18,
     "lost": 42,
-    "pending": 3
+    "pending": 0
   },
-  "staked": 0.16,
+  "staked": 0.18,
   "returned": 0.08,
   "bank": {
     "start": 0.48,
-    "end": 0.4,
+    "end": 0.38,
     "next_stake": 0.0,
     "season_start": 10.0,
-    "season_end": 0.4
+    "season_end": 0.38
   }
 }
