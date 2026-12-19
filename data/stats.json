@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T19:31:53+00:00",
+  "generated": "2026-12-19T20:02:04+00:00",
   "plan": {
     "name": "Bewellthee plan",
     "rules": [
@@ -83,11 +83,11 @@
       {
         "key": "6/1–11/1",
         "n": 1607,
-        "settled": 1475,
+        "settled": 1476,
         "win%": 12,
         "place%": 22,
         "wp%": 35,
-        "roi": 5.1
+        "roi": 5.0
       },
       {
         "key": "odds-on/evs",
@@ -122,20 +122,20 @@
         {
           "key": "3/1–6/1",
           "n": 469,
-          "settled": 456,
+          "settled": 457,
           "win%": 16,
           "place%": 31,
           "wp%": 47,
-          "roi": -20.1
+          "roi": -20.3
         },
         {
           "key": "6/1–11/1",
           "n": 491,
-          "settled": 467,
+          "settled": 469,
           "win%": 12,
           "place%": 23,
           "wp%": 35,
-          "roi": 4.2
+          "roi": 3.7
         }
       ],
       "G": [
@@ -346,11 +346,11 @@
         {
           "key": "6/1–11/1",
           "n": 1607,
-          "settled": 1475,
+          "settled": 1476,
           "win%": 12,
           "place%": 22,
           "wp%": 35,
-          "roi": 5.1
+          "roi": 5.0
         },
         {
           "key": "odds-on/evs",
@@ -367,7 +367,7 @@
       {
         "key": "1 apps",
         "n": 6130,
-        "settled": 5651,
+        "settled": 5652,
         "win%": 16,
         "place%": 24,
         "wp%": 40,

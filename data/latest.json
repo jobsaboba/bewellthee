@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T19:31:53+00:00",
+  "generated": "2026-12-19T20:02:04+00:00",
   "races": [
     {
       "time": "11:32",
@@ -1252,7 +1252,7 @@
           "napps": 2,
           "reason": "medal",
           "score": 247.75,
-          "pos": 0,
+          "pos": 2,
           "res": "PLACE",
           "stake": 0.01,
           "ret": 0.0,
@@ -1269,7 +1269,7 @@
           "napps": 2,
           "reason": "medal",
           "score": 101.33,
-          "pos": 0,
+          "pos": 3,
           "res": "PLACE",
           "stake": 0.01,
           "ret": 0.0,
