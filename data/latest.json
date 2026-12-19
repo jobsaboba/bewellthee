@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T18:01:17+00:00",
+  "generated": "2026-12-19T18:31:17+00:00",
   "races": [
     {
       "time": "11:32",
@@ -1137,10 +1137,10 @@
           "reason": "3-app medal",
           "score": 115.26,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.42
+          "ret": 0.0,
+          "bank_after": 0.41
         }
       ]
     },
@@ -1158,11 +1158,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 237.35,
-          "pos": 0,
-          "res": null,
+          "pos": 9,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.42
+          "ret": 0.0,
+          "bank_after": 0.41
         },
         {
           "horse": "Brazen Idol",
@@ -1174,11 +1174,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 136.54,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.42
+          "ret": 0.0,
+          "bank_after": 0.41
         },
         {
           "horse": "Lord Abama",
@@ -1190,11 +1190,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 135.79000000000002,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.42
+          "ret": 0.0,
+          "bank_after": 0.41
         }
       ]
     },
@@ -1217,7 +1217,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         },
         {
           "horse": "Blazing Son",
@@ -1233,7 +1233,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         }
       ]
     },
@@ -1256,7 +1256,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         },
         {
           "horse": "Ganesha",
@@ -1273,7 +1273,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         },
         {
           "horse": "Uncle Sam",
@@ -1289,26 +1289,26 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         }
       ]
     }
   ],
   "score": {
     "bets": 67,
-    "settled": 58,
+    "settled": 62,
     "won": 6,
-    "placed": 14,
-    "lost": 38,
-    "pending": 9
+    "placed": 15,
+    "lost": 41,
+    "pending": 5
   },
-  "staked": 0.14,
+  "staked": 0.15,
   "returned": 0.08,
   "bank": {
     "start": 0.48,
-    "end": 0.42,
+    "end": 0.41,
     "next_stake": 0.0,
     "season_start": 10.0,
-    "season_end": 0.42
+    "season_end": 0.41
   }
 }
