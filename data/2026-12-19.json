@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T13:31:14+00:00",
+  "generated": "2026-12-19T14:01:10+00:00",
   "races": [
     {
       "time": "11:32",
@@ -377,10 +377,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 103.09,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.46
         }
       ]
@@ -399,10 +399,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 119.31,
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.46
         }
       ]
@@ -422,9 +422,9 @@
           "reason": "banker ≥100",
           "score": 107.0,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.46
         },
         {
@@ -439,10 +439,10 @@
           "reason": "medal",
           "score": 99.14,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.46
+          "ret": 0.0,
+          "bank_after": 0.45
         }
       ]
     },
@@ -464,7 +464,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -487,7 +487,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -509,7 +509,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Strong Leader",
@@ -525,7 +525,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Ma Shantou",
@@ -541,7 +541,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -564,7 +564,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -587,7 +587,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Howaya Now",
@@ -603,7 +603,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -625,7 +625,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Zoulu Chief",
@@ -641,7 +641,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -663,7 +663,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "First Confession",
@@ -679,7 +679,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Victtorino",
@@ -695,7 +695,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -718,7 +718,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Maneuver",
@@ -734,7 +734,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Silent City",
@@ -750,7 +750,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -773,7 +773,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Beauzon",
@@ -789,7 +789,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Jax Edge",
@@ -805,7 +805,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -827,7 +827,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Trustintimes",
@@ -843,7 +843,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -865,7 +865,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Sandal's Song",
@@ -882,7 +882,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Atomic Force",
@@ -898,7 +898,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -920,7 +920,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -942,7 +942,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Ghisa",
@@ -958,7 +958,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Lexington Jet",
@@ -974,7 +974,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -997,7 +997,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Typeface",
@@ -1014,7 +1014,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -1038,7 +1038,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Starliner",
@@ -1054,7 +1054,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -1076,7 +1076,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Mister Moet",
@@ -1093,7 +1093,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -1116,7 +1116,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -1140,7 +1140,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -1162,7 +1162,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Brazen Idol",
@@ -1178,7 +1178,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Lord Abama",
@@ -1194,7 +1194,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -1217,7 +1217,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Blazing Son",
@@ -1233,7 +1233,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     },
@@ -1256,7 +1256,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Ganesha",
@@ -1273,7 +1273,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         },
         {
           "horse": "Uncle Sam",
@@ -1289,26 +1289,26 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.46
+          "bank_after": 0.45
         }
       ]
     }
   ],
   "score": {
     "bets": 67,
-    "settled": 19,
+    "settled": 23,
     "won": 1,
     "placed": 4,
-    "lost": 14,
-    "pending": 48
+    "lost": 18,
+    "pending": 44
   },
-  "staked": 0.02,
+  "staked": 0.03,
   "returned": 0.0,
   "bank": {
     "start": 0.48,
-    "end": 0.46,
+    "end": 0.45,
     "next_stake": 0.0,
     "season_start": 10.0,
-    "season_end": 0.46
+    "season_end": 0.45
   }
 }
