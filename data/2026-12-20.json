@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generated": "2026-12-20T05:35:01+00:00",
+  "generated": "2026-12-20T13:00:33+00:00",
   "races": [
     {
       "time": "11:33",
@@ -18,10 +18,10 @@
           "reason": "medal",
           "score": 322.32,
           "pos": 0,
-          "res": null,
+          "res": "PLACE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.38
+          "ret": 0.0,
+          "bank_after": 0.37
         },
         {
           "horse": "Nordic Glory",
@@ -35,10 +35,10 @@
           "reason": "medal",
           "score": 204.65,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.38
+          "ret": 0.0,
+          "bank_after": 0.36
         },
         {
           "horse": "Porfin",
@@ -50,11 +50,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 216.0,
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.38
+          "ret": 0.0,
+          "bank_after": 0.36
         }
       ]
     },
@@ -74,10 +74,10 @@
           "reason": "medal",
           "score": 181.65,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.38
+          "ret": 0.0,
+          "bank_after": 0.35
         },
         {
           "horse": "Em Jay Kay",
@@ -89,11 +89,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 141.0,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.38
+          "ret": 0.0,
+          "bank_after": 0.35
         },
         {
           "horse": "Conquest Of Power",
@@ -105,11 +105,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 109,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.38
+          "ret": 0.0,
+          "bank_after": 0.35
         }
       ]
     },
@@ -127,27 +127,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 199.53,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.38
-        },
-        {
-          "horse": "Lets Go Mo",
-          "stars": 5,
-          "odds": "11/4",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 113.77,
-          "pos": 0,
-          "res": null,
-          "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.38
+          "ret": 0.0,
+          "bank_after": 0.35
         }
       ]
     },
@@ -169,7 +153,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.38
+          "bank_after": 0.35
         },
         {
           "horse": "Nubough",
@@ -185,7 +169,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.38
+          "bank_after": 0.35
         }
       ]
     },
@@ -208,7 +192,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.38
+          "bank_after": 0.35
         },
         {
           "horse": "Mister Mojito",
@@ -224,7 +208,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.38
+          "bank_after": 0.35
         },
         {
           "horse": "On The Inlet",
@@ -240,7 +224,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.38
+          "bank_after": 0.35
         }
       ]
     },
@@ -262,26 +246,26 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.38
+          "bank_after": 0.35
         }
       ]
     }
   ],
   "score": {
-    "bets": 14,
-    "settled": 0,
+    "bets": 13,
+    "settled": 7,
     "won": 0,
-    "placed": 0,
-    "lost": 0,
-    "pending": 14
+    "placed": 3,
+    "lost": 4,
+    "pending": 6
   },
-  "staked": 0,
-  "returned": 0,
+  "staked": 0.03,
+  "returned": 0.0,
   "bank": {
     "start": 0.38,
-    "end": 0.38,
+    "end": 0.35,
     "next_stake": 0.0,
     "season_start": 10.0,
-    "season_end": 0.38
+    "season_end": 0.35
   }
 }
