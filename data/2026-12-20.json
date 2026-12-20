@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generated": "2026-12-20T14:00:30+00:00",
+  "generated": "2026-12-20T14:30:33+00:00",
   "races": [
     {
       "time": "11:33",
@@ -189,10 +189,10 @@
           "reason": "medal",
           "score": 150.06,
           "pos": 0,
-          "res": null,
+          "res": "PLACE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.35
+          "ret": 0.0,
+          "bank_after": 0.34
         },
         {
           "horse": "Mister Mojito",
@@ -204,11 +204,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 105.79,
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.35
+          "ret": 0.0,
+          "bank_after": 0.34
         },
         {
           "horse": "On The Inlet",
@@ -220,11 +220,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 103.53,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.35
+          "ret": 0.0,
+          "bank_after": 0.34
         }
       ]
     },
@@ -246,26 +246,26 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.35
+          "bank_after": 0.34
         }
       ]
     }
   ],
   "score": {
     "bets": 13,
-    "settled": 9,
-    "won": 0,
-    "placed": 3,
-    "lost": 6,
-    "pending": 4
+    "settled": 12,
+    "won": 1,
+    "placed": 4,
+    "lost": 7,
+    "pending": 1
   },
-  "staked": 0.03,
+  "staked": 0.04,
   "returned": 0.0,
   "bank": {
     "start": 0.38,
-    "end": 0.35,
+    "end": 0.34,
     "next_stake": 0.0,
     "season_start": 10.0,
-    "season_end": 0.35
+    "season_end": 0.34
   }
 }
