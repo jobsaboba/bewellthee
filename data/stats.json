@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T18:00:43+00:00",
+  "generated": "2026-12-21T18:31:10+00:00",
   "plan": {
     "name": "Bewellthee plan",
     "rules": [
@@ -55,7 +55,7 @@
       },
       {
         "key": "2/1–3/1",
-        "n": 1120,
+        "n": 1119,
         "settled": 1097,
         "win%": 30,
         "place%": 32,
@@ -150,7 +150,7 @@
         },
         {
           "key": "2/1–3/1",
-          "n": 1010,
+          "n": 1009,
           "settled": 1005,
           "win%": 29,
           "place%": 34,
@@ -318,7 +318,7 @@
         },
         {
           "key": "2/1–3/1",
-          "n": 1120,
+          "n": 1119,
           "settled": 1097,
           "win%": 30,
           "place%": 32,
@@ -366,7 +366,7 @@
     "medals_by_n": [
       {
         "key": "1 apps",
-        "n": 6212,
+        "n": 6211,
         "settled": 5720,
         "win%": 16,
         "place%": 24,
@@ -545,7 +545,7 @@
   },
   "sources": {
     "Sandstorm": 1698,
-    "Holy Grail": 4695,
+    "Holy Grail": 4694,
     "Jacobs Ladder": 1025,
     "Double Bubble": 222,
     "Bollox (medals)": 0
