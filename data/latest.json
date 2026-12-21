@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T16:30:52+00:00",
+  "generated": "2026-12-21T17:00:53+00:00",
   "races": [
     {
       "time": "12:20",
@@ -323,10 +323,10 @@
           "reason": "medal",
           "score": 122.94,
           "pos": 0,
-          "res": null,
+          "res": "WIN",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.33
+          "ret": 0.11,
+          "bank_after": 0.43
         },
         {
           "horse": "Cavalry Call",
@@ -339,11 +339,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 90.71000000000001,
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.33
+          "ret": 0.0,
+          "bank_after": 0.42
         }
       ]
     },
@@ -366,7 +366,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.33
+          "bank_after": 0.42
         }
       ]
     },
@@ -389,7 +389,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.33
+          "bank_after": 0.42
         },
         {
           "horse": "Jenever",
@@ -405,7 +405,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.33
+          "bank_after": 0.42
         },
         {
           "horse": "King Of War",
@@ -421,7 +421,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.33
+          "bank_after": 0.42
         },
         {
           "horse": "Magna",
@@ -437,7 +437,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.33
+          "bank_after": 0.42
         }
       ]
     },
@@ -460,7 +460,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.33
+          "bank_after": 0.42
         },
         {
           "horse": "King Of Speed",
@@ -476,7 +476,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.33
+          "bank_after": 0.42
         },
         {
           "horse": "Book Of Life",
@@ -493,7 +493,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.33
+          "bank_after": 0.42
         }
       ]
     },
@@ -516,26 +516,26 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.33
+          "bank_after": 0.42
         }
       ]
     }
   ],
   "score": {
     "bets": 27,
-    "settled": 16,
-    "won": 3,
+    "settled": 18,
+    "won": 4,
     "placed": 4,
-    "lost": 9,
-    "pending": 11
+    "lost": 10,
+    "pending": 9
   },
-  "staked": 0.01,
-  "returned": 0.0,
+  "staked": 0.03,
+  "returned": 0.11,
   "bank": {
     "start": 0.34,
-    "end": 0.33,
+    "end": 0.42,
     "next_stake": 0.0,
     "season_start": 10.0,
-    "season_end": 0.33
+    "season_end": 0.42
   }
 }
