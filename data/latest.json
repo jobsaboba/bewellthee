@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated": "2026-12-22T05:35:02+00:00",
+  "generated": "2026-12-22T13:00:39+00:00",
   "races": [
     {
       "time": "13:30",
@@ -92,22 +92,6 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 226.09,
-          "pos": 0,
-          "res": null,
-          "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.4
-        },
-        {
-          "horse": "My Gift To You",
-          "stars": 4,
-          "odds": "9/2",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 203.94,
           "pos": 0,
           "res": null,
           "stake": 0.0,
@@ -483,12 +467,12 @@
     }
   ],
   "score": {
-    "bets": 25,
+    "bets": 24,
     "settled": 0,
     "won": 0,
     "placed": 0,
     "lost": 0,
-    "pending": 25
+    "pending": 24
   },
   "staked": 0,
   "returned": 0,
