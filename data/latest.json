@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated": "2026-12-22T19:30:47+00:00",
+  "generated": "2026-12-22T20:00:44+00:00",
   "races": [
     {
       "time": "13:30",
@@ -366,10 +366,10 @@
           "reason": "medal",
           "score": 243.91,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.38
+          "ret": 0.0,
+          "bank_after": 0.37
         },
         {
           "horse": "Giorgio M",
@@ -381,11 +381,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 156.67000000000002,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.38
+          "ret": 0.0,
+          "bank_after": 0.37
         }
       ]
     },
@@ -407,7 +407,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.38
+          "bank_after": 0.37
         },
         {
           "horse": "A Lott Of Kane",
@@ -423,7 +423,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.38
+          "bank_after": 0.37
         }
       ]
     },
@@ -445,7 +445,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.38
+          "bank_after": 0.37
         },
         {
           "horse": "Stitching Wheel",
@@ -461,26 +461,26 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.38
+          "bank_after": 0.37
         }
       ]
     }
   ],
   "score": {
     "bets": 24,
-    "settled": 18,
+    "settled": 20,
     "won": 3,
-    "placed": 6,
-    "lost": 9,
-    "pending": 6
+    "placed": 7,
+    "lost": 10,
+    "pending": 4
   },
-  "staked": 0.05,
+  "staked": 0.06,
   "returned": 0.03,
   "bank": {
     "start": 0.4,
-    "end": 0.38,
+    "end": 0.37,
     "next_stake": 0.0,
     "season_start": 10.0,
-    "season_end": 0.38
+    "season_end": 0.37
   }
 }
