@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated": "2026-12-22T16:30:44+00:00",
+  "generated": "2026-12-22T17:00:42+00:00",
   "races": [
     {
       "time": "13:30",
@@ -155,11 +155,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 60.11,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.42
+          "ret": 0.0,
+          "bank_after": 0.41
         }
       ]
     },
@@ -182,7 +182,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         },
         {
           "horse": "Way Of Life",
@@ -198,7 +198,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         },
         {
           "horse": "Charlie's Choice",
@@ -214,7 +214,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         }
       ]
     },
@@ -236,7 +236,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         },
         {
           "horse": "Monsieur Patat",
@@ -252,7 +252,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         },
         {
           "horse": "Far Too Fizzy",
@@ -268,7 +268,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         }
       ]
     },
@@ -291,7 +291,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         },
         {
           "horse": "Evocative Spark",
@@ -307,7 +307,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         }
       ]
     },
@@ -330,7 +330,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         },
         {
           "horse": "Artagnan",
@@ -346,7 +346,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         }
       ]
     },
@@ -369,7 +369,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         },
         {
           "horse": "Giorgio M",
@@ -385,7 +385,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         }
       ]
     },
@@ -407,7 +407,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         },
         {
           "horse": "A Lott Of Kane",
@@ -423,7 +423,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         }
       ]
     },
@@ -445,7 +445,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         },
         {
           "horse": "Stitching Wheel",
@@ -461,26 +461,26 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.42
+          "bank_after": 0.41
         }
       ]
     }
   ],
   "score": {
     "bets": 24,
-    "settled": 7,
+    "settled": 8,
     "won": 2,
-    "placed": 2,
+    "placed": 3,
     "lost": 3,
-    "pending": 17
+    "pending": 16
   },
-  "staked": 0.01,
+  "staked": 0.02,
   "returned": 0.03,
   "bank": {
     "start": 0.4,
-    "end": 0.42,
+    "end": 0.41,
     "next_stake": 0.0,
     "season_start": 10.0,
-    "season_end": 0.42
+    "season_end": 0.41
   }
 }
