@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T17:01:35+00:00",
+  "generated": "2026-12-26T17:31:36+00:00",
   "races": [
     {
       "time": "11:15",
@@ -1064,7 +1064,7 @@
           "napps": 2,
           "reason": "medal",
           "score": null,
-          "pos": 0,
+          "pos": 3,
           "res": "LOSE",
           "stake": 0.01,
           "ret": 0.0,
