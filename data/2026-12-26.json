@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T15:01:30+00:00",
+  "generated": "2026-12-26T15:31:51+00:00",
   "races": [
     {
       "time": "11:15",
@@ -765,9 +765,9 @@
           "reason": "banker ≥100",
           "score": 156.24,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.34
         },
         {
@@ -780,10 +780,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 110.58,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.34
         },
         {
@@ -796,10 +796,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 102.67,
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.34
         }
       ]
@@ -819,9 +819,9 @@
           "reason": "banker ≥100",
           "score": 166.67000000000002,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.34
         },
         {
@@ -835,11 +835,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 141.46,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.34
+          "ret": 0.0,
+          "bank_after": 0.33
         }
       ]
     },
@@ -857,11 +857,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 130.0,
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.34
+          "ret": 0.0,
+          "bank_after": 0.33
         }
       ]
     },
@@ -880,11 +880,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 44.33,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.34
+          "ret": 0.0,
+          "bank_after": 0.32
         }
       ]
     },
@@ -904,10 +904,10 @@
           "reason": "medal",
           "score": 99.0,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.34
+          "ret": 0.0,
+          "bank_after": 0.31
         }
       ]
     },
@@ -929,7 +929,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.34
+          "bank_after": 0.31
         },
         {
           "horse": "Teofimo",
@@ -945,7 +945,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.34
+          "bank_after": 0.31
         },
         {
           "horse": "Ballygeary",
@@ -961,7 +961,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.34
+          "bank_after": 0.31
         }
       ]
     },
@@ -984,7 +984,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.34
+          "bank_after": 0.31
         }
       ]
     },
@@ -1006,7 +1006,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.34
+          "bank_after": 0.31
         },
         {
           "horse": "Take No Chances",
@@ -1022,7 +1022,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.34
+          "bank_after": 0.31
         }
       ]
     },
@@ -1045,7 +1045,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.34
+          "bank_after": 0.31
         }
       ]
     },
@@ -1068,7 +1068,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.34
+          "bank_after": 0.31
         }
       ]
     },
@@ -1092,7 +1092,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.34
+          "bank_after": 0.31
         },
         {
           "horse": "Outrace",
@@ -1108,26 +1108,26 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.34
+          "bank_after": 0.31
         }
       ]
     }
   ],
   "score": {
     "bets": 56,
-    "settled": 38,
+    "settled": 46,
     "won": 6,
     "placed": 8,
-    "lost": 24,
-    "pending": 18
+    "lost": 32,
+    "pending": 10
   },
-  "staked": 0.07,
+  "staked": 0.1,
   "returned": 0.04,
   "bank": {
     "start": 0.37,
-    "end": 0.34,
+    "end": 0.31,
     "next_stake": 0.0,
     "season_start": 10.0,
-    "season_end": 0.34
+    "season_end": 0.31
   }
 }
