@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T14:01:30+00:00",
+  "generated": "2026-12-26T14:31:56+00:00",
   "races": [
     {
       "time": "11:15",
@@ -476,10 +476,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 156.35,
-          "pos": 0,
-          "res": null,
+          "pos": 9,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.34
         },
         {
@@ -492,10 +492,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 123.0,
-          "pos": 0,
-          "res": null,
+          "pos": 10,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.34
         }
       ]
@@ -514,10 +514,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 140.0,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.34
         },
         {
@@ -531,9 +531,9 @@
           "reason": "banker ≥100",
           "score": 128.11,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.34
         }
       ]
@@ -552,10 +552,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 110.8,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.34
         },
         {
@@ -568,10 +568,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 100.75999999999999,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.34
         }
       ]
@@ -591,9 +591,9 @@
           "reason": "banker ≥100",
           "score": 161.0,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.34
         },
         {
@@ -607,9 +607,9 @@
           "reason": "banker ≥100",
           "score": 112.11,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.34
         }
       ]
@@ -672,22 +672,6 @@
       "time": "14:38",
       "meeting": "Wincanton",
       "picks": [
-        {
-          "horse": "Gata Ban",
-          "stars": 4,
-          "odds": "10/3",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 152.9,
-          "pos": 0,
-          "res": null,
-          "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.34
-        },
         {
           "horse": "Neon Moon",
           "stars": 2,
@@ -1130,12 +1114,12 @@
     }
   ],
   "score": {
-    "bets": 57,
-    "settled": 23,
+    "bets": 56,
+    "settled": 31,
     "won": 5,
-    "placed": 6,
-    "lost": 12,
-    "pending": 34
+    "placed": 8,
+    "lost": 18,
+    "pending": 25
   },
   "staked": 0.07,
   "returned": 0.04,
