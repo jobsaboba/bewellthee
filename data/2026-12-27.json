@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generated": "2026-12-27T14:31:22+00:00",
+  "generated": "2026-12-27T15:01:15+00:00",
   "races": [
     {
       "time": "11:45",
@@ -489,9 +489,9 @@
           "reason": "banker ≥100",
           "score": 126.33,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.25
         },
         {
@@ -504,10 +504,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 102.57,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.25
         }
       ]
@@ -527,9 +527,9 @@
           "reason": "banker ≥100",
           "score": 132.0,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.25
         },
         {
@@ -542,10 +542,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 105.69,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.25
         }
       ]
@@ -565,9 +565,9 @@
           "reason": "banker ≥100",
           "score": 192.11,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.25
         },
         {
@@ -581,9 +581,9 @@
           "reason": "banker ≥100",
           "score": 157.97,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.25
         },
         {
@@ -597,9 +597,9 @@
           "reason": "banker ≥100",
           "score": 154.75,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.25
         }
       ]
@@ -1039,11 +1039,11 @@
   ],
   "score": {
     "bets": 54,
-    "settled": 24,
-    "won": 6,
+    "settled": 31,
+    "won": 7,
     "placed": 8,
-    "lost": 10,
-    "pending": 30
+    "lost": 16,
+    "pending": 23
   },
   "staked": 0.08,
   "returned": 0.03,
