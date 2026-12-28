@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T16:31:27+00:00",
+  "generated": "2026-12-28T17:01:08+00:00",
   "plan": {
     "name": "Bewellthee plan",
     "rules": [
@@ -19,14 +19,14 @@
     "start": 10.0,
     "end": 0.24,
     "bets": 1919,
-    "settled": 1898,
+    "settled": 1901,
     "staked": 469.73,
     "returned": 459.97,
     "roi": -2.1,
     "win_rate": 18,
     "won": 341,
-    "placed": 485,
-    "lost": 1072
+    "placed": 487,
+    "lost": 1073
   },
   "monthly": {
     "2026-01": 1.63,
@@ -74,20 +74,20 @@
       {
         "key": "3/1–6/1",
         "n": 2299,
-        "settled": 2240,
+        "settled": 2242,
         "win%": 18,
         "place%": 29,
         "wp%": 48,
-        "roi": -8.4
+        "roi": -8.5
       },
       {
         "key": "6/1–11/1",
         "n": 1728,
-        "settled": 1578,
+        "settled": 1579,
         "win%": 12,
         "place%": 23,
         "wp%": 35,
-        "roi": 2.5
+        "roi": 2.4
       },
       {
         "key": "odds-on/evs",
@@ -169,20 +169,20 @@
         {
           "key": "3/1–6/1",
           "n": 1714,
-          "settled": 1711,
+          "settled": 1713,
           "win%": 19,
           "place%": 29,
           "wp%": 48,
-          "roi": -5.5
+          "roi": -5.6
         },
         {
           "key": "6/1–11/1",
           "n": 1073,
-          "settled": 1071,
+          "settled": 1072,
           "win%": 11,
           "place%": 24,
           "wp%": 36,
-          "roi": -2.3
+          "roi": -2.4
         },
         {
           "key": "odds-on/evs",
@@ -337,20 +337,20 @@
         {
           "key": "3/1–6/1",
           "n": 2299,
-          "settled": 2240,
+          "settled": 2242,
           "win%": 18,
           "place%": 29,
           "wp%": 48,
-          "roi": -8.4
+          "roi": -8.5
         },
         {
           "key": "6/1–11/1",
           "n": 1728,
-          "settled": 1578,
+          "settled": 1579,
           "win%": 12,
           "place%": 23,
           "wp%": 35,
-          "roi": 2.5
+          "roi": 2.4
         },
         {
           "key": "odds-on/evs",
@@ -367,7 +367,7 @@
       {
         "key": "1 apps",
         "n": 6563,
-        "settled": 6036,
+        "settled": 6039,
         "win%": 16,
         "place%": 24,
         "wp%": 40,
@@ -432,20 +432,20 @@
       {
         "key": "3/1–6/1",
         "n": 515,
-        "settled": 513,
+        "settled": 515,
         "win%": 19,
         "place%": 26,
         "wp%": 44,
-        "roi": -6.2
+        "roi": -6.5
       },
       {
         "key": "6/1–11/1",
         "n": 413,
-        "settled": 411,
+        "settled": 412,
         "win%": 7,
         "place%": 26,
         "wp%": 33,
-        "roi": -39.1
+        "roi": -39.2
       },
       {
         "key": "odds-on/evs",
@@ -488,20 +488,20 @@
       {
         "key": "3/1–6/1",
         "n": 586,
-        "settled": 580,
+        "settled": 582,
         "win%": 18,
         "place%": 27,
         "wp%": 45,
-        "roi": -8.6
+        "roi": -9.0
       },
       {
         "key": "6/1–11/1",
         "n": 470,
-        "settled": 466,
+        "settled": 467,
         "win%": 7,
         "place%": 26,
         "wp%": 33,
-        "roi": -38.6
+        "roi": -38.8
       },
       {
         "key": "odds-on/evs",
@@ -526,11 +526,11 @@
       {
         "key": "banker ≥100",
         "n": 1331,
-        "settled": 1316,
+        "settled": 1319,
         "win%": 15,
         "place%": 24,
         "wp%": 39,
-        "roi": -22.0
+        "roi": -22.2
       },
       {
         "key": "medal",
