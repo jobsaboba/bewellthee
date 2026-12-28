@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generated": "2026-12-28T05:35:02+00:00",
+  "generated": "2026-12-28T13:01:08+00:00",
   "races": [
     {
       "time": "11:40",
@@ -17,10 +17,10 @@
           "napps": 2,
           "reason": "medal",
           "score": 124.98,
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.24
         }
       ]
@@ -40,10 +40,10 @@
           "napps": 2,
           "reason": "medal",
           "score": 87.33,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.24
         }
       ]
@@ -62,10 +62,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 132.82,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.24
         }
       ]
@@ -86,11 +86,11 @@
           "napps": 3,
           "reason": "3-app medal",
           "score": 230.82999999999998,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.24
+          "ret": 0.02,
+          "bank_after": 0.25
         }
       ]
     },
@@ -108,11 +108,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 105.33,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.24
+          "ret": 0.0,
+          "bank_after": 0.25
         }
       ]
     },
@@ -131,10 +131,10 @@
           "reason": "banker ≥100",
           "score": 138.82,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.24
+          "ret": 0.0,
+          "bank_after": 0.25
         },
         {
           "horse": "Knight Templar",
@@ -146,11 +146,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 127.33,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.24
+          "ret": 0.0,
+          "bank_after": 0.25
         }
       ]
     },
@@ -168,11 +168,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 162.98000000000002,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.24
+          "ret": 0.0,
+          "bank_after": 0.25
         },
         {
           "horse": "Ballyfad",
@@ -184,11 +184,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 106.18,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.24
+          "ret": 0.0,
+          "bank_after": 0.25
         }
       ]
     },
@@ -210,7 +210,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Doctor Steinberg",
@@ -226,7 +226,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Ballygunner Castle",
@@ -242,7 +242,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     },
@@ -264,7 +264,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Pure Carbon",
@@ -279,9 +279,9 @@
           "score": 121.35000000000001,
           "pos": 0,
           "res": null,
-          "stake": 0.0,
+          "stake": 0.01,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     },
@@ -303,7 +303,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Teahupoo",
@@ -319,7 +319,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Home By The Lee",
@@ -335,7 +335,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     },
@@ -357,7 +357,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Wondering Why",
@@ -373,7 +373,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Tintintin",
@@ -389,7 +389,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     },
@@ -411,7 +411,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     },
@@ -433,7 +433,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "More Coko",
@@ -449,7 +449,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Pure Steel",
@@ -465,7 +465,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     },
@@ -487,7 +487,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Midnight Jet",
@@ -503,7 +503,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Jabbar",
@@ -519,7 +519,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     },
@@ -541,23 +541,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "Croagh Patrick",
-          "stars": 2,
-          "odds": "20/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 101.15,
-          "pos": 0,
-          "res": null,
-          "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     },
@@ -579,7 +563,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Fact To File",
@@ -595,7 +579,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Final Demand",
@@ -611,7 +595,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     },
@@ -633,7 +617,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "My Mate Aj",
@@ -649,7 +633,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     },
@@ -671,7 +655,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Better Times Ahead",
@@ -687,7 +671,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Sequoiaspirit",
@@ -703,7 +687,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     },
@@ -725,7 +709,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Be Aware",
@@ -741,7 +725,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "L'Homme Presse",
@@ -757,7 +741,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     },
@@ -779,7 +763,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Max Of Stars",
@@ -795,7 +779,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Bathgate",
@@ -811,7 +795,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     },
@@ -833,7 +817,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     },
@@ -854,9 +838,9 @@
           "score": 101.5,
           "pos": 0,
           "res": null,
-          "stake": 0.0,
+          "stake": 0.01,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     },
@@ -878,7 +862,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "King Of York",
@@ -894,7 +878,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "King Of Ithaca",
@@ -910,7 +894,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     },
@@ -931,9 +915,9 @@
           "score": 147.74,
           "pos": 0,
           "res": null,
-          "stake": 0.0,
+          "stake": 0.01,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Dashing Donkey",
@@ -949,7 +933,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         },
         {
           "horse": "Rambuso Creek",
@@ -965,7 +949,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     },
@@ -978,52 +962,35 @@
           "stars": 5,
           "odds": "5/2",
           "apps": [
-            "D",
-            "G"
-          ],
-          "napps": 2,
-          "reason": "medal",
-          "score": 223.11,
-          "pos": 0,
-          "res": null,
-          "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "Son Of Astar",
-          "stars": 3,
-          "odds": "10/1",
-          "apps": [
-            "G"
+            "D"
           ],
           "napps": 1,
           "reason": "banker ≥100",
-          "score": 107.0,
+          "score": 223.11,
           "pos": 0,
-          "res": null,
+          "res": "?",
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.24
+          "bank_after": 0.25
         }
       ]
     }
   ],
   "score": {
-    "bets": 53,
-    "settled": 0,
-    "won": 0,
-    "placed": 0,
-    "lost": 0,
-    "pending": 53
+    "bets": 51,
+    "settled": 9,
+    "won": 4,
+    "placed": 1,
+    "lost": 4,
+    "pending": 42
   },
-  "staked": 0,
-  "returned": 0,
+  "staked": 0.01,
+  "returned": 0.02,
   "bank": {
     "start": 0.24,
-    "end": 0.24,
+    "end": 0.25,
     "next_stake": 0.0,
     "season_start": 10.0,
-    "season_end": 0.24
+    "season_end": 0.25
   }
 }
