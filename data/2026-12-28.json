@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generated": "2026-12-28T16:01:03+00:00",
+  "generated": "2026-12-28T16:31:27+00:00",
   "races": [
     {
       "time": "11:40",
@@ -836,10 +836,10 @@
           "napps": 2,
           "reason": "medal",
           "score": 101.5,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.24
         }
       ]
@@ -978,11 +978,11 @@
   ],
   "score": {
     "bets": 51,
-    "settled": 43,
+    "settled": 44,
     "won": 9,
-    "placed": 9,
+    "placed": 10,
     "lost": 25,
-    "pending": 8
+    "pending": 7
   },
   "staked": 0.02,
   "returned": 0.02,
