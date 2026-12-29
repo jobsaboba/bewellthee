@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated": "2026-12-29T13:31:10+00:00",
+  "generated": "2026-12-29T14:01:09+00:00",
   "races": [
     {
       "time": "11:40",
@@ -218,10 +218,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 113.89,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.24
         }
       ]
@@ -240,10 +240,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 173.05,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.24
         },
         {
@@ -256,10 +256,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 138.75,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.24
         }
       ]
@@ -278,10 +278,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 125.14,
-          "pos": 0,
-          "res": null,
+          "pos": 11,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.24
         }
       ]
@@ -300,10 +300,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 179.0,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.24
         }
       ]
@@ -567,11 +567,11 @@
   ],
   "score": {
     "bets": 27,
-    "settled": 9,
-    "won": 0,
-    "placed": 2,
-    "lost": 7,
-    "pending": 18
+    "settled": 14,
+    "won": 1,
+    "placed": 3,
+    "lost": 10,
+    "pending": 13
   },
   "staked": 0.0,
   "returned": 0.0,
