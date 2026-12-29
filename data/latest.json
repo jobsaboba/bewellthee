@@ -1,143 +1,275 @@
 {
-  "date": "2026-12-28",
-  "generated": "2026-12-28T23:32:21+00:00",
+  "date": "2026-12-29",
+  "generated": "2026-12-29T05:35:02+00:00",
   "races": [
     {
       "time": "11:40",
-      "meeting": "Leopardstown",
+      "meeting": "Limerick",
       "picks": [
         {
-          "horse": "Our Trigger",
-          "stars": 3,
-          "odds": "2/1",
+          "horse": "Hunt Away",
+          "stars": 5,
+          "odds": "5/2",
           "apps": [
             "D",
             "G"
           ],
           "napps": 2,
           "reason": "medal",
-          "score": 124.98,
-          "pos": 6,
-          "res": "LOSE",
+          "score": 43,
+          "pos": 0,
+          "res": null,
           "stake": 0.0,
-          "ret": 0.0,
+          "ret": null,
           "bank_after": 0.24
         }
       ]
     },
     {
       "time": "11:45",
-      "meeting": "Leicester",
+      "meeting": "Doncaster",
       "picks": [
         {
-          "horse": "Louxor De Grugy",
-          "stars": 5,
-          "odds": "2/1",
+          "horse": "Imperial Trooper",
+          "stars": 4,
+          "odds": "15/8",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 152.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.0,
+          "ret": null,
+          "bank_after": 0.24
+        }
+      ]
+    },
+    {
+      "time": "12:00",
+      "meeting": "Leopardstown",
+      "picks": [
+        {
+          "horse": "Quatre Saison",
+          "stars": 4,
+          "odds": "7/2",
+          "apps": [
+            "D",
+            "G"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 76.33,
+          "pos": 0,
+          "res": null,
+          "stake": 0.0,
+          "ret": null,
+          "bank_after": 0.24
+        }
+      ]
+    },
+    {
+      "time": "12:20",
+      "meeting": "Doncaster",
+      "picks": [
+        {
+          "horse": "Princess Of Habo",
+          "stars": 3,
+          "odds": "6/1",
           "apps": [
             "G",
             "J"
           ],
           "napps": 2,
           "reason": "medal",
-          "score": 87.33,
-          "pos": 1,
-          "res": "WIN",
+          "score": 105.0,
+          "pos": 0,
+          "res": null,
           "stake": 0.0,
-          "ret": 0.0,
+          "ret": null,
           "bank_after": 0.24
         }
       ]
     },
     {
-      "time": "12:05",
-      "meeting": "Chepstow",
+      "time": "12:30",
+      "meeting": "Leopardstown",
       "picks": [
         {
-          "horse": "Kaiser Ball",
+          "horse": "Green Splendour",
           "stars": 4,
-          "odds": "5/4",
+          "odds": "5/1",
           "apps": [
             "G"
           ],
           "napps": 1,
           "reason": "banker ≥100",
-          "score": 132.82,
-          "pos": 1,
-          "res": "WIN",
+          "score": 122.08000000000001,
+          "pos": 0,
+          "res": null,
           "stake": 0.0,
-          "ret": 0.0,
+          "ret": null,
           "bank_after": 0.24
         }
       ]
     },
     {
-      "time": "12:10",
-      "meeting": "Catterick",
+      "time": "12:37",
+      "meeting": "Kelso",
       "picks": [
         {
-          "horse": "A Real Banter",
+          "horse": "Vino Victrix",
           "stars": 5,
-          "odds": "8/11",
+          "odds": "11/4",
           "apps": [
-            "D",
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 130.89,
+          "pos": 0,
+          "res": null,
+          "stake": 0.0,
+          "ret": null,
+          "bank_after": 0.24
+        }
+      ]
+    },
+    {
+      "time": "12:43",
+      "meeting": "Newbury",
+      "picks": [
+        {
+          "horse": "Fern Gully",
+          "stars": 5,
+          "odds": "9/4",
+          "apps": [
             "G",
             "J"
           ],
-          "napps": 3,
-          "reason": "3-app medal",
-          "score": 230.82999999999998,
-          "pos": 1,
-          "res": "WIN",
-          "stake": 0.01,
-          "ret": 0.02,
-          "bank_after": 0.25
-        }
-      ]
-    },
-    {
-      "time": "12:20",
-      "meeting": "Leicester",
-      "picks": [
-        {
-          "horse": "Hunting Call",
-          "stars": 4,
-          "odds": "7/2",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 105.33,
-          "pos": 5,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.25
-        }
-      ]
-    },
-    {
-      "time": "12:35",
-      "meeting": "Chepstow",
-      "picks": [
-        {
-          "horse": "Quaviste",
-          "stars": 4,
-          "odds": "7/2",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 138.82,
+          "napps": 2,
+          "reason": "medal",
+          "score": 76.0,
           "pos": 0,
-          "res": "LOSE",
+          "res": null,
           "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.25
+          "ret": null,
+          "bank_after": 0.24
+        }
+      ]
+    },
+    {
+      "time": "13:05",
+      "meeting": "Leopardstown",
+      "picks": [
+        {
+          "horse": "Beckistine",
+          "stars": 3,
+          "odds": "5/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 108.93,
+          "pos": 0,
+          "res": null,
+          "stake": 0.0,
+          "ret": null,
+          "bank_after": 0.24
+        }
+      ]
+    },
+    {
+      "time": "13:15",
+      "meeting": "Newbury",
+      "picks": [
+        {
+          "horse": "Helnwein",
+          "stars": 3,
+          "odds": "4/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 117.67,
+          "pos": 0,
+          "res": null,
+          "stake": 0.0,
+          "ret": null,
+          "bank_after": 0.24
+        }
+      ]
+    },
+    {
+      "time": "13:25",
+      "meeting": "Limerick",
+      "picks": [
+        {
+          "horse": "Qaasid",
+          "stars": 4,
+          "odds": "16/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 113.89,
+          "pos": 0,
+          "res": null,
+          "stake": 0.0,
+          "ret": null,
+          "bank_after": 0.24
+        }
+      ]
+    },
+    {
+      "time": "13:30",
+      "meeting": "Doncaster",
+      "picks": [
+        {
+          "horse": "Poets Whisper",
+          "stars": 4,
+          "odds": "3/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 173.05,
+          "pos": 0,
+          "res": null,
+          "stake": 0.0,
+          "ret": null,
+          "bank_after": 0.24
         },
         {
-          "horse": "Knight Templar",
+          "horse": "Geissler",
+          "stars": 4,
+          "odds": "9/4",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 138.75,
+          "pos": 0,
+          "res": null,
+          "stake": 0.0,
+          "ret": null,
+          "bank_after": 0.24
+        }
+      ]
+    },
+    {
+      "time": "13:37",
+      "meeting": "Leopardstown",
+      "picks": [
+        {
+          "horse": "Clonbury Bridge",
           "stars": 2,
           "odds": "33/1",
           "apps": [
@@ -145,612 +277,37 @@
           ],
           "napps": 1,
           "reason": "banker ≥100",
-          "score": 127.33,
-          "pos": 7,
-          "res": "LOSE",
+          "score": 125.14,
+          "pos": 0,
+          "res": null,
           "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.25
-        }
-      ]
-    },
-    {
-      "time": "12:50",
-      "meeting": "Leopardstown",
-      "picks": [
-        {
-          "horse": "King Rasko Grey",
-          "stars": 5,
-          "odds": "4/7",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 162.98000000000002,
-          "pos": 1,
-          "res": "WIN",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.25
+          "ret": null,
+          "bank_after": 0.24
         },
         {
-          "horse": "Ballyfad",
-          "stars": 4,
-          "odds": "5/2",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 106.18,
-          "pos": 2,
-          "res": "PLACE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.25
-        }
-      ]
-    },
-    {
-      "time": "13:05",
-      "meeting": "Limerick",
-      "picks": [
-        {
-          "horse": "Narciso Has",
-          "stars": 5,
-          "odds": "8/13",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 196.03,
-          "pos": 1,
-          "res": "WIN",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.25
-        },
-        {
-          "horse": "Doctor Steinberg",
-          "stars": 4,
-          "odds": "4/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 132.70999999999998,
-          "pos": 5,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.25
-        },
-        {
-          "horse": "Ballygunner Castle",
+          "horse": "Will Do",
           "stars": 2,
-          "odds": "25/1",
+          "odds": "20/1",
           "apps": [
             "G"
           ],
           "napps": 1,
           "reason": "banker ≥100",
-          "score": 120.6,
-          "pos": 3,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.25
-        }
-      ]
-    },
-    {
-      "time": "13:10",
-      "meeting": "Chepstow",
-      "picks": [
-        {
-          "horse": "Albie Littlewood",
-          "stars": 5,
-          "odds": "9/2",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 123.82,
-          "pos": 1,
-          "res": "WIN",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.25
-        },
-        {
-          "horse": "Pure Carbon",
-          "stars": 3,
-          "odds": "11/2",
-          "apps": [
-            "G",
-            "J"
-          ],
-          "napps": 2,
-          "reason": "medal",
-          "score": 121.35000000000001,
-          "pos": 10,
-          "res": "LOSE",
-          "stake": 0.01,
-          "ret": 0.0,
-          "bank_after": 0.24
-        }
-      ]
-    },
-    {
-      "time": "13:25",
-      "meeting": "Leopardstown",
-      "picks": [
-        {
-          "horse": "Wodhooh",
-          "stars": 5,
-          "odds": "13/8",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 194.18,
+          "score": 107.0,
           "pos": 0,
-          "res": "LOSE",
+          "res": null,
           "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "Teahupoo",
-          "stars": 4,
-          "odds": "4/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 192.39,
-          "pos": 3,
-          "res": "PLACE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "Home By The Lee",
-          "stars": 3,
-          "odds": "14/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 184.42000000000002,
-          "pos": 6,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
+          "ret": null,
           "bank_after": 0.24
         }
       ]
     },
     {
-      "time": "13:30",
-      "meeting": "Leicester",
+      "time": "13:45",
+      "meeting": "Kelso",
       "picks": [
         {
-          "horse": "Faivoir",
-          "stars": 5,
-          "odds": "9/2",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 190.0,
-          "pos": 1,
-          "res": "WIN",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "Wondering Why",
-          "stars": 3,
-          "odds": "7/2",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 162.32999999999998,
-          "pos": 0,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "Tintintin",
-          "stars": 4,
-          "odds": "6/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 150.76,
-          "pos": 3,
-          "res": "PLACE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        }
-      ]
-    },
-    {
-      "time": "13:38",
-      "meeting": "Southwell",
-      "picks": [
-        {
-          "horse": "Eighty Eight",
-          "stars": 5,
-          "odds": "5/4",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 197.5,
-          "pos": 4,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        }
-      ]
-    },
-    {
-      "time": "13:40",
-      "meeting": "Limerick",
-      "picks": [
-        {
-          "horse": "Ballybawn Belter",
-          "stars": 3,
-          "odds": "9/2",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 135.63,
-          "pos": 7,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "More Coko",
-          "stars": 3,
-          "odds": "9/2",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 121.6,
-          "pos": 12,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "Pure Steel",
-          "stars": 5,
-          "odds": "5/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 107.43,
-          "pos": 5,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        }
-      ]
-    },
-    {
-      "time": "14:00",
-      "meeting": "Leopardstown",
-      "picks": [
-        {
-          "horse": "Samui",
-          "stars": 5,
-          "odds": "12/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 151.18,
-          "pos": 13,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "Midnight Jet",
-          "stars": 3,
-          "odds": "11/2",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 113.5,
-          "pos": 4,
-          "res": "PLACE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "Jabbar",
-          "stars": 2,
-          "odds": "100/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 108.0,
-          "pos": 0,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        }
-      ]
-    },
-    {
-      "time": "14:27",
-      "meeting": "Catterick",
-      "picks": [
-        {
-          "horse": "Halfway House Lad",
-          "stars": 4,
-          "odds": "7/2",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 153.0,
-          "pos": 7,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        }
-      ]
-    },
-    {
-      "time": "14:35",
-      "meeting": "Leopardstown",
-      "picks": [
-        {
-          "horse": "Gaelic Warrior",
-          "stars": 5,
-          "odds": "7/4",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 277.98,
-          "pos": 3,
-          "res": "PLACE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "Fact To File",
-          "stars": 4,
-          "odds": "3/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 160.64,
-          "pos": 2,
-          "res": "PLACE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "Final Demand",
-          "stars": 4,
-          "odds": "5/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 150.26999999999998,
-          "pos": 1,
-          "res": "WIN",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        }
-      ]
-    },
-    {
-      "time": "14:40",
-      "meeting": "Leicester",
-      "picks": [
-        {
-          "horse": "Teorie",
-          "stars": 3,
-          "odds": "5/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 122.06,
-          "pos": 6,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "My Mate Aj",
-          "stars": 4,
-          "odds": "5/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 114.33,
-          "pos": 0,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        }
-      ]
-    },
-    {
-      "time": "14:45",
-      "meeting": "Limerick",
-      "picks": [
-        {
-          "horse": "Fenway Park",
-          "stars": 2,
-          "odds": "10/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 219.0,
-          "pos": 0,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "Better Times Ahead",
-          "stars": 4,
-          "odds": "5/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 153.43,
-          "pos": 0,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "Sequoiaspirit",
-          "stars": 2,
-          "odds": "14/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 125.0,
-          "pos": 0,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        }
-      ]
-    },
-    {
-      "time": "15:00",
-      "meeting": "Chepstow",
-      "picks": [
-        {
-          "horse": "Isaac Des Obeaux",
-          "stars": 4,
-          "odds": "4/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 172.75,
-          "pos": 0,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "Be Aware",
-          "stars": 2,
-          "odds": "10/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 126.82,
-          "pos": 3,
-          "res": "PLACE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "L'Homme Presse",
-          "stars": 2,
-          "odds": "10/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 121.42,
-          "pos": 7,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        }
-      ]
-    },
-    {
-      "time": "15:05",
-      "meeting": "Catterick",
-      "picks": [
-        {
-          "horse": "Spot On Soph",
+          "horse": "Gintime",
           "stars": 3,
           "odds": "6/1",
           "apps": [
@@ -758,15 +315,75 @@
           ],
           "napps": 1,
           "reason": "banker ≥100",
-          "score": 166.0,
-          "pos": 9,
-          "res": "LOSE",
+          "score": 179.0,
+          "pos": 0,
+          "res": null,
           "stake": 0.0,
-          "ret": 0.0,
+          "ret": null,
+          "bank_after": 0.24
+        }
+      ]
+    },
+    {
+      "time": "14:10",
+      "meeting": "Leopardstown",
+      "picks": [
+        {
+          "horse": "Majolique",
+          "stars": 4,
+          "odds": "7/2",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 132.08,
+          "pos": 0,
+          "res": null,
+          "stake": 0.0,
+          "ret": null,
           "bank_after": 0.24
         },
         {
-          "horse": "Max Of Stars",
+          "horse": "Millstream Lady",
+          "stars": 3,
+          "odds": "13/2",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 114.26,
+          "pos": 0,
+          "res": null,
+          "stake": 0.0,
+          "ret": null,
+          "bank_after": 0.24
+        },
+        {
+          "horse": "Air Of Entitlement",
+          "stars": 5,
+          "odds": "2/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 104.43,
+          "pos": 0,
+          "res": null,
+          "stake": 0.0,
+          "ret": null,
+          "bank_after": 0.24
+        }
+      ]
+    },
+    {
+      "time": "14:22",
+      "meeting": "Newbury",
+      "picks": [
+        {
+          "horse": "Outlaw Peter",
           "stars": 3,
           "odds": "8/1",
           "apps": [
@@ -774,59 +391,15 @@
           ],
           "napps": 1,
           "reason": "banker ≥100",
-          "score": 156.0,
-          "pos": 2,
-          "res": "PLACE",
+          "score": 175.69,
+          "pos": 0,
+          "res": null,
           "stake": 0.0,
-          "ret": 0.0,
+          "ret": null,
           "bank_after": 0.24
         },
         {
-          "horse": "Bathgate",
-          "stars": 5,
-          "odds": "3/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 128.88,
-          "pos": 3,
-          "res": "PLACE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        }
-      ]
-    },
-    {
-      "time": "15:15",
-      "meeting": "Leicester",
-      "picks": [
-        {
-          "horse": "Saccary",
-          "stars": 4,
-          "odds": "7/2",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 112.33,
-          "pos": 1,
-          "res": "WIN",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        }
-      ]
-    },
-    {
-      "time": "16:00",
-      "meeting": "Southwell",
-      "picks": [
-        {
-          "horse": "Miss Mmmmm",
+          "horse": "Laurens Bay",
           "stars": 3,
           "odds": "7/1",
           "apps": [
@@ -835,140 +408,188 @@
           ],
           "napps": 2,
           "reason": "medal",
-          "score": 101.5,
-          "pos": 3,
-          "res": "PLACE",
+          "score": 170.67000000000002,
+          "pos": 0,
+          "res": null,
           "stake": 0.0,
-          "ret": 0.0,
+          "ret": null,
+          "bank_after": 0.24
+        },
+        {
+          "horse": "Double Powerful",
+          "stars": 4,
+          "odds": "5/2",
+          "apps": [
+            "G",
+            "J"
+          ],
+          "napps": 2,
+          "reason": "medal",
+          "score": 143.3,
+          "pos": 0,
+          "res": null,
+          "stake": 0.0,
+          "ret": null,
           "bank_after": 0.24
         }
       ]
     },
     {
-      "time": "16:30",
-      "meeting": "Southwell",
+      "time": "14:57",
+      "meeting": "Newbury",
       "picks": [
         {
-          "horse": "Abduction",
+          "horse": "Smokehouse",
           "stars": 3,
-          "odds": "5/1",
+          "odds": "10/1",
           "apps": [
-            "G"
+            "G",
+            "J"
           ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 220.11,
-          "pos": 9,
-          "res": "LOSE",
+          "napps": 2,
+          "reason": "medal",
+          "score": 137.67000000000002,
+          "pos": 0,
+          "res": null,
           "stake": 0.0,
-          "ret": 0.0,
+          "ret": null,
           "bank_after": 0.24
-        },
+        }
+      ]
+    },
+    {
+      "time": "15:14",
+      "meeting": "Leopardstown",
+      "picks": [
         {
-          "horse": "King Of York",
-          "stars": 4,
-          "odds": "7/2",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 218.7,
-          "pos": 3,
-          "res": "PLACE",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "King Of Ithaca",
-          "stars": 4,
+          "horse": "Ragmans Corner",
+          "stars": 3,
           "odds": "10/1",
           "apps": [
             "G"
           ],
           "napps": 1,
           "reason": "banker ≥100",
-          "score": 159.92000000000002,
-          "pos": 2,
-          "res": "PLACE",
+          "score": 139.32999999999998,
+          "pos": 0,
+          "res": null,
           "stake": 0.0,
-          "ret": 0.0,
+          "ret": null,
+          "bank_after": 0.24
+        },
+        {
+          "horse": "Matt Connor",
+          "stars": 3,
+          "odds": "12/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 125.93,
+          "pos": 0,
+          "res": null,
+          "stake": 0.0,
+          "ret": null,
+          "bank_after": 0.24
+        },
+        {
+          "horse": "Maxxum",
+          "stars": 4,
+          "odds": "33/1",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 120.38,
+          "pos": 0,
+          "res": null,
+          "stake": 0.0,
+          "ret": null,
           "bank_after": 0.24
         }
       ]
     },
     {
-      "time": "17:30",
-      "meeting": "Southwell",
+      "time": "15:30",
+      "meeting": "Newbury",
       "picks": [
         {
-          "horse": "Jesse Luc",
-          "stars": 4,
-          "odds": "6/1",
+          "horse": "Red Acres Max",
+          "stars": 3,
+          "odds": "7/2",
           "apps": [
             "G",
-            "S"
+            "J"
           ],
           "napps": 2,
           "reason": "medal",
-          "score": 147.74,
-          "pos": 3,
-          "res": "PLACE",
+          "score": 171.67000000000002,
+          "pos": 0,
+          "res": null,
           "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "Dashing Donkey",
-          "stars": 4,
-          "odds": "7/4",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 154.7,
-          "pos": 1,
-          "res": "WIN",
-          "stake": 0.0,
-          "ret": 0.0,
-          "bank_after": 0.24
-        },
-        {
-          "horse": "Rambuso Creek",
-          "stars": 3,
-          "odds": "14/1",
-          "apps": [
-            "G"
-          ],
-          "napps": 1,
-          "reason": "banker ≥100",
-          "score": 123.38,
-          "pos": 4,
-          "res": "LOSE",
-          "stake": 0.0,
-          "ret": 0.0,
+          "ret": null,
           "bank_after": 0.24
         }
       ]
     },
     {
       "time": "18:00",
-      "meeting": "Southwell",
+      "meeting": "Wolverhampton",
       "picks": [
         {
-          "horse": "Delagate This Lord",
+          "horse": "Raslan",
           "stars": 5,
-          "odds": "5/2",
+          "odds": "9/4",
           "apps": [
-            "D"
+            "G"
           ],
           "napps": 1,
           "reason": "banker ≥100",
-          "score": 223.11,
+          "score": 128.32999999999998,
           "pos": 0,
-          "res": "?",
+          "res": null,
+          "stake": 0.0,
+          "ret": null,
+          "bank_after": 0.24
+        }
+      ]
+    },
+    {
+      "time": "20:30",
+      "meeting": "Wolverhampton",
+      "picks": [
+        {
+          "horse": "Cosmos Raj",
+          "stars": 3,
+          "odds": "12/1",
+          "apps": [
+            "D",
+            "G",
+            "S"
+          ],
+          "napps": 3,
+          "reason": "3-app medal",
+          "score": 259.0,
+          "pos": 0,
+          "res": null,
+          "stake": 0.01,
+          "ret": null,
+          "bank_after": 0.24
+        },
+        {
+          "horse": "Mr Nugget",
+          "stars": 5,
+          "odds": "9/2",
+          "apps": [
+            "G"
+          ],
+          "napps": 1,
+          "reason": "banker ≥100",
+          "score": 129.2,
+          "pos": 0,
+          "res": null,
           "stake": 0.0,
           "ret": null,
           "bank_after": 0.24
@@ -977,15 +598,15 @@
     }
   ],
   "score": {
-    "bets": 51,
-    "settled": 50,
-    "won": 10,
-    "placed": 13,
-    "lost": 27,
-    "pending": 1
+    "bets": 29,
+    "settled": 0,
+    "won": 0,
+    "placed": 0,
+    "lost": 0,
+    "pending": 29
   },
-  "staked": 0.02,
-  "returned": 0.02,
+  "staked": 0,
+  "returned": 0,
   "bank": {
     "start": 0.24,
     "end": 0.24,
