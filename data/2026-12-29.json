@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated": "2026-12-29T15:00:51+00:00",
+  "generated": "2026-12-29T16:01:30+00:00",
   "races": [
     {
       "time": "11:40",
@@ -433,10 +433,10 @@
           "napps": 2,
           "reason": "medal",
           "score": 137.67000000000002,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.24
         }
       ]
@@ -455,10 +455,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 139.32999999999998,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.24
         },
         {
@@ -471,10 +471,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 125.93,
-          "pos": 0,
-          "res": null,
+          "pos": 11,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.24
         }
       ]
@@ -494,10 +494,10 @@
           "napps": 2,
           "reason": "medal",
           "score": 171.67000000000002,
-          "pos": 0,
-          "res": null,
+          "pos": 11,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.24
         }
       ]
@@ -567,11 +567,11 @@
   ],
   "score": {
     "bets": 27,
-    "settled": 20,
-    "won": 2,
+    "settled": 24,
+    "won": 3,
     "placed": 3,
-    "lost": 15,
-    "pending": 7
+    "lost": 18,
+    "pending": 3
   },
   "staked": 0.0,
   "returned": 0.0,
