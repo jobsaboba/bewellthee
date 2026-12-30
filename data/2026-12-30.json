@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generated": "2026-12-30T13:30:46+00:00",
+  "generated": "2026-12-30T14:00:46+00:00",
   "races": [
     {
       "time": "13:00",
@@ -72,10 +72,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 123.63,
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.23
         },
         {
@@ -88,10 +88,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 108.38,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.23
         }
       ]
@@ -554,11 +554,11 @@
   ],
   "score": {
     "bets": 29,
-    "settled": 3,
+    "settled": 5,
     "won": 1,
     "placed": 1,
-    "lost": 1,
-    "pending": 26
+    "lost": 3,
+    "pending": 24
   },
   "staked": 0.0,
   "returned": 0.0,
