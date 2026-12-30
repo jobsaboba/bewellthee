@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generated": "2026-12-30T17:31:02+00:00",
+  "generated": "2026-12-30T18:00:54+00:00",
   "races": [
     {
       "time": "13:00",
@@ -418,9 +418,9 @@
           "reason": "medal",
           "score": 207.01,
           "pos": 0,
-          "res": null,
+          "res": "WIN",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.23
         },
         {
@@ -435,9 +435,9 @@
           "reason": "medal",
           "score": 207.85,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.23
         },
         {
@@ -452,9 +452,9 @@
           "reason": "medal",
           "score": 104.07,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.23
         }
       ]
@@ -554,11 +554,11 @@
   ],
   "score": {
     "bets": 29,
-    "settled": 21,
-    "won": 3,
+    "settled": 24,
+    "won": 4,
     "placed": 5,
-    "lost": 13,
-    "pending": 8
+    "lost": 15,
+    "pending": 5
   },
   "staked": 0.0,
   "returned": 0.0,
