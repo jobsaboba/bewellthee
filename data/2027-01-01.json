@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated": "2027-01-01T13:31:24+00:00",
+  "generated": "2027-01-01T14:01:16+00:00",
   "races": [
     {
       "time": "12:02",
@@ -193,10 +193,10 @@
           "napps": 2,
           "reason": "medal",
           "score": 66.22,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.22
         }
       ]
@@ -215,10 +215,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 135.61,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.22
         }
       ]
@@ -896,11 +896,11 @@
   ],
   "score": {
     "bets": 45,
-    "settled": 7,
-    "won": 1,
-    "placed": 1,
+    "settled": 9,
+    "won": 2,
+    "placed": 2,
     "lost": 5,
-    "pending": 38
+    "pending": 36
   },
   "staked": 0.01,
   "returned": 0.0,
