@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated": "2027-01-01T14:31:26+00:00",
+  "generated": "2027-01-01T15:01:21+00:00",
   "races": [
     {
       "time": "12:02",
@@ -259,10 +259,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 116.65,
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.22
         }
       ]
@@ -390,10 +390,10 @@
           "napps": 2,
           "reason": "medal",
           "score": 171.05,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.22
         },
         {
@@ -406,10 +406,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 113.14,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.22
         }
       ]
@@ -428,10 +428,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 120.09,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.22
         }
       ]
@@ -474,10 +474,10 @@
           "napps": 2,
           "reason": "medal",
           "score": 42.38,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.22
         }
       ]
@@ -896,11 +896,11 @@
   ],
   "score": {
     "bets": 45,
-    "settled": 16,
+    "settled": 21,
     "won": 2,
-    "placed": 3,
-    "lost": 11,
-    "pending": 29
+    "placed": 4,
+    "lost": 15,
+    "pending": 24
   },
   "staked": 0.01,
   "returned": 0.0,
