@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated": "2027-01-01T15:31:27+00:00",
+  "generated": "2027-01-01T16:01:21+00:00",
   "races": [
     {
       "time": "12:02",
@@ -550,10 +550,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 202.0,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.22
         },
         {
@@ -566,10 +566,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 189.2,
-          "pos": 0,
-          "res": null,
+          "pos": 9,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.22
         },
         {
@@ -582,10 +582,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 172.52,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.22
         }
       ]
@@ -604,10 +604,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 121.33,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.22
         }
       ]
@@ -626,10 +626,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 210.88,
-          "pos": 0,
-          "res": null,
+          "pos": 10,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.22
         },
         {
@@ -642,10 +642,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 178.46,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.22
         },
         {
@@ -658,10 +658,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 132.73000000000002,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.22
         }
       ]
@@ -896,11 +896,11 @@
   ],
   "score": {
     "bets": 45,
-    "settled": 25,
+    "settled": 32,
     "won": 2,
-    "placed": 5,
-    "lost": 18,
-    "pending": 20
+    "placed": 7,
+    "lost": 23,
+    "pending": 13
   },
   "staked": 0.01,
   "returned": 0.0,
