@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated": "2027-01-01T16:31:40+00:00",
+  "generated": "2027-01-01T17:01:17+00:00",
   "races": [
     {
       "time": "12:02",
@@ -758,9 +758,9 @@
           "reason": "medal",
           "score": 213.2,
           "pos": 0,
-          "res": null,
+          "res": "PLACE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.22
         },
         {
@@ -775,9 +775,9 @@
           "reason": "medal",
           "score": 195.51,
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.22
         }
       ]
@@ -799,10 +799,10 @@
           "reason": "3-app medal",
           "score": 191.61,
           "pos": 0,
-          "res": null,
+          "res": "WIN",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.22
+          "ret": 0.07,
+          "bank_after": 0.28
         },
         {
           "horse": "Rhythm N Hooves",
@@ -814,11 +814,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 220.0,
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.22
+          "ret": 0.0,
+          "bank_after": 0.28
         },
         {
           "horse": "Fivethousandtoone",
@@ -830,11 +830,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 127.26,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.22
+          "ret": 0.0,
+          "bank_after": 0.28
         }
       ]
     },
@@ -855,9 +855,9 @@
           "score": 212.0,
           "pos": 0,
           "res": null,
-          "stake": 0.0,
+          "stake": 0.01,
           "ret": null,
-          "bank_after": 0.22
+          "bank_after": 0.28
         },
         {
           "horse": "Devil's Angel",
@@ -873,7 +873,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.22
+          "bank_after": 0.28
         },
         {
           "horse": "Henery Hawk",
@@ -889,26 +889,26 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.22
+          "bank_after": 0.28
         }
       ]
     }
   ],
   "score": {
     "bets": 45,
-    "settled": 36,
-    "won": 2,
-    "placed": 8,
-    "lost": 26,
-    "pending": 9
+    "settled": 41,
+    "won": 3,
+    "placed": 10,
+    "lost": 28,
+    "pending": 4
   },
-  "staked": 0.01,
-  "returned": 0.0,
+  "staked": 0.02,
+  "returned": 0.07,
   "bank": {
     "start": 0.23,
-    "end": 0.22,
+    "end": 0.28,
     "next_stake": 0.0,
     "season_start": 10.0,
-    "season_end": 0.22
+    "season_end": 0.28
   }
 }
