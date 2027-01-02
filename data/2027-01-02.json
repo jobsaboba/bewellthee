@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generated": "2027-01-02T05:35:02+00:00",
+  "generated": "2027-01-02T13:00:46+00:00",
   "races": [
     {
       "time": "11:35",
@@ -16,10 +16,10 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 134.5,
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
+          "ret": 0.0,
           "bank_after": 0.27
         }
       ]
@@ -39,11 +39,11 @@
           "napps": 2,
           "reason": "medal",
           "score": 179.41,
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.01,
-          "ret": null,
-          "bank_after": 0.27
+          "ret": 0.02,
+          "bank_after": 0.28
         }
       ]
     },
@@ -61,11 +61,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 159.92000000000002,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.27
+          "ret": 0.0,
+          "bank_after": 0.28
         },
         {
           "horse": "Align The Stars",
@@ -77,11 +77,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 145.26999999999998,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.27
+          "ret": 0.0,
+          "bank_after": 0.28
         },
         {
           "horse": "Hot Fuss",
@@ -93,11 +93,11 @@
           "napps": 1,
           "reason": "banker ≥100",
           "score": 128.32999999999998,
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 0.0,
-          "ret": null,
-          "bank_after": 0.27
+          "ret": 0.0,
+          "bank_after": 0.28
         }
       ]
     },
@@ -119,7 +119,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         }
       ]
     },
@@ -141,7 +141,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Ferrous",
@@ -157,7 +157,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Uncle Don",
@@ -174,7 +174,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         }
       ]
     },
@@ -196,7 +196,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         }
       ]
     },
@@ -218,7 +218,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Kel Histoire",
@@ -234,7 +234,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         }
       ]
     },
@@ -256,7 +256,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Superposition",
@@ -272,7 +272,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Valvano",
@@ -288,7 +288,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         }
       ]
     },
@@ -311,7 +311,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Red Hat Eagle",
@@ -327,7 +327,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         }
       ]
     },
@@ -349,7 +349,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Dancing Jeremy",
@@ -365,7 +365,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Happy Dreams",
@@ -381,7 +381,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         }
       ]
     },
@@ -403,7 +403,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Handle With Care",
@@ -419,7 +419,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Zooella",
@@ -435,7 +435,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         }
       ]
     },
@@ -457,7 +457,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Two Tempting",
@@ -473,7 +473,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Roi De Coeur",
@@ -489,7 +489,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         }
       ]
     },
@@ -511,7 +511,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Shaw Park",
@@ -527,7 +527,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Lessay",
@@ -543,7 +543,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         }
       ]
     },
@@ -565,7 +565,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         }
       ]
     },
@@ -588,7 +588,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         }
       ]
     },
@@ -610,7 +610,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Lion Ring",
@@ -626,7 +626,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Khabib",
@@ -642,7 +642,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         }
       ]
     },
@@ -664,7 +664,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Punchbowl Flyer",
@@ -680,7 +680,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         }
       ]
     },
@@ -703,7 +703,7 @@
           "res": null,
           "stake": 0.01,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Dion Baker",
@@ -719,7 +719,7 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         },
         {
           "horse": "Secret Guest",
@@ -735,26 +735,26 @@
           "res": null,
           "stake": 0.0,
           "ret": null,
-          "bank_after": 0.27
+          "bank_after": 0.28
         }
       ]
     }
   ],
   "score": {
     "bets": 39,
-    "settled": 0,
-    "won": 0,
-    "placed": 0,
-    "lost": 0,
-    "pending": 39
+    "settled": 5,
+    "won": 1,
+    "placed": 1,
+    "lost": 3,
+    "pending": 34
   },
-  "staked": 0,
-  "returned": 0,
+  "staked": 0.01,
+  "returned": 0.02,
   "bank": {
     "start": 0.27,
-    "end": 0.27,
+    "end": 0.28,
     "next_stake": 0.0,
     "season_start": 10.0,
-    "season_end": 0.27
+    "season_end": 0.28
   }
 }
